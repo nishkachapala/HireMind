@@ -1,0 +1,254 @@
+{
+  "model": "LogisticRegression",
+  "features": [
+    "skill_match_ratio",
+    "experience_gap",
+    "project_similarity"
+  ],
+  "train_rows": 280,
+  "test_rows": 70,
+  "train_class_counts": {
+    "Strong Fit": 56,
+    "Moderate Fit": 56,
+    "Borderline": 56,
+    "Weak Fit": 56,
+    "Mismatch": 56
+  },
+  "test_class_counts": {
+    "Strong Fit": 14,
+    "Moderate Fit": 14,
+    "Borderline": 14,
+    "Weak Fit": 14,
+    "Mismatch": 14
+  },
+  "oof_validation": {
+    "n_splits": 5,
+    "all_train_rows_covered": true,
+    "max_candidate_overlap_across_folds": 0,
+    "folds": [
+      {
+        "fold": 0,
+        "train_rows": 226,
+        "val_rows": 54,
+        "train_candidates": 89,
+        "val_candidates": 23,
+        "candidate_overlap": []
+      },
+      {
+        "fold": 1,
+        "train_rows": 225,
+        "val_rows": 55,
+        "train_candidates": 90,
+        "val_candidates": 22,
+        "candidate_overlap": []
+      },
+      {
+        "fold": 2,
+        "train_rows": 224,
+        "val_rows": 56,
+        "train_candidates": 89,
+        "val_candidates": 23,
+        "candidate_overlap": []
+      },
+      {
+        "fold": 3,
+        "train_rows": 221,
+        "val_rows": 59,
+        "train_candidates": 89,
+        "val_candidates": 23,
+        "candidate_overlap": []
+      },
+      {
+        "fold": 4,
+        "train_rows": 224,
+        "val_rows": 56,
+        "train_candidates": 91,
+        "val_candidates": 21,
+        "candidate_overlap": []
+      }
+    ],
+    "oof_rows_written_to_interview_train": 280,
+    "train_lr_rows_written_to_interview_test": 70
+  },
+  "artifacts": {
+    "model_path": "C:\\Users\\NISHKA\\OneDrive\\Desktop\\HireMind\\artifacts\\logreg_fit.joblib",
+    "scaler_path": "C:\\Users\\NISHKA\\OneDrive\\Desktop\\HireMind\\artifacts\\lr_scaler.joblib",
+    "interview_oof_path": "C:\\Users\\NISHKA\\OneDrive\\Desktop\\HireMind\\artifacts\\interview_feedback_oof.csv"
+  },
+  "test_evaluation": {
+    "logistic_regression": {
+      "accuracy": 0.9,
+      "macro_precision": 0.8997,
+      "macro_recall": 0.9,
+      "macro_f1": 0.8994,
+      "weighted_f1": 0.8994,
+      "per_class": {
+        "Strong Fit": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 14
+        },
+        "Moderate Fit": {
+          "precision": 0.8667,
+          "recall": 0.9286,
+          "f1_score": 0.8966,
+          "support": 14
+        },
+        "Borderline": {
+          "precision": 0.8462,
+          "recall": 0.7857,
+          "f1_score": 0.8148,
+          "support": 14
+        },
+        "Weak Fit": {
+          "precision": 0.8571,
+          "recall": 0.8571,
+          "f1_score": 0.8571,
+          "support": 14
+        },
+        "Mismatch": {
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1_score": 0.9286,
+          "support": 14
+        }
+      },
+      "confusion_matrix_labels": [
+        "Strong Fit",
+        "Moderate Fit",
+        "Borderline",
+        "Weak Fit",
+        "Mismatch"
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          11,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          12,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          13
+        ]
+      ],
+      "avg_latency_ms_per_sample": 0.009117,
+      "peak_memory_kb": 12.057,
+      "measurement_method": "time.perf_counter() averaged over 200x70 predictions; tracemalloc peak traced memory during batch inference",
+      "artifact_size_bytes": 1886
+    },
+    "skill_ratio_baseline": {
+      "accuracy": 0.7,
+      "macro_precision": 0.717,
+      "macro_recall": 0.7,
+      "macro_f1": 0.6955,
+      "weighted_f1": 0.6955,
+      "per_class": {
+        "Strong Fit": {
+          "precision": 0.8235,
+          "recall": 1.0,
+          "f1_score": 0.9032,
+          "support": 14
+        },
+        "Moderate Fit": {
+          "precision": 0.875,
+          "recall": 0.5,
+          "f1_score": 0.6364,
+          "support": 14
+        },
+        "Borderline": {
+          "precision": 0.7143,
+          "recall": 0.7143,
+          "f1_score": 0.7143,
+          "support": 14
+        },
+        "Weak Fit": {
+          "precision": 0.5294,
+          "recall": 0.6429,
+          "f1_score": 0.5806,
+          "support": 14
+        },
+        "Mismatch": {
+          "precision": 0.6429,
+          "recall": 0.6429,
+          "f1_score": 0.6429,
+          "support": 14
+        }
+      },
+      "confusion_matrix_labels": [
+        "Strong Fit",
+        "Moderate Fit",
+        "Borderline",
+        "Weak Fit",
+        "Mismatch"
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          7,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          10,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          9
+        ]
+      ],
+      "avg_latency_ms_per_sample": 0.000443,
+      "peak_memory_kb": 0.979,
+      "measurement_method": "time.perf_counter() averaged over 200x70 predictions; tracemalloc peak traced memory during batch inference",
+      "artifact_size_bytes": 0
+    }
+  }
+}

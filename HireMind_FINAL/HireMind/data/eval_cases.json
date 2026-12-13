@@ -1,0 +1,146 @@
+[
+  {
+    "case_id": "E01",
+    "record_id": "C145",
+    "difficulty": "easy",
+    "job_id": "J001",
+    "expected_decision": "Hire",
+    "similar_group": "G1",
+    "why": "Matches 5/5 Data Scientist skills, 4 years experience (+2 gap), strong ML projects."
+  },
+  {
+    "case_id": "E02",
+    "record_id": "C146",
+    "difficulty": "easy",
+    "job_id": "J001",
+    "expected_decision": "Hire",
+    "similar_group": "G1",
+    "why": "Similar profile to C145: 5/5 Data Scientist skills, 4 years experience, strong churn/fraud ML projects."
+  },
+  {
+    "case_id": "E03",
+    "record_id": "C147",
+    "difficulty": "borderline",
+    "job_id": "J002",
+    "expected_decision": "Hold",
+    "similar_group": "G2",
+    "why": "Matches 3/5 Backend Python skills; missing FastAPI and Docker production depth."
+  },
+  {
+    "case_id": "E04",
+    "record_id": "C148",
+    "difficulty": "borderline",
+    "job_id": "J002",
+    "expected_decision": "Hold",
+    "similar_group": "G2",
+    "why": "Similar profile to C147: 3/5 Backend Python skills; lacks FastAPI and Docker experience."
+  },
+  {
+    "case_id": "E05",
+    "record_id": "C149",
+    "difficulty": "easy",
+    "job_id": "J003",
+    "expected_decision": "Reject",
+    "similar_group": "G3",
+    "why": "0/5 ML Engineer required skills, 1 year experience (-2 gap), unrelated static HTML project."
+  },
+  {
+    "case_id": "E06",
+    "record_id": "C150",
+    "difficulty": "easy",
+    "job_id": "J003",
+    "expected_decision": "Reject",
+    "similar_group": "G3",
+    "why": "Similar profile to C149: 0/5 ML Engineer skills, 1 year experience, unrelated reporting project."
+  },
+  {
+    "case_id": "E07",
+    "record_id": "C151",
+    "difficulty": "easy",
+    "job_id": "J008",
+    "expected_decision": "Hire",
+    "similar_group": "G4",
+    "why": "Matches 5/5 Data Engineer skills, 3 years experience (+1 gap), streaming ETL and data quality projects."
+  },
+  {
+    "case_id": "E08",
+    "record_id": "C152",
+    "difficulty": "easy",
+    "job_id": "J008",
+    "expected_decision": "Hire",
+    "similar_group": "G4",
+    "why": "Similar profile to C151: 5/5 Data Engineer skills, 3 years experience, warehouse migration and ETL."
+  },
+  {
+    "case_id": "E09",
+    "record_id": "C153",
+    "difficulty": "borderline",
+    "job_id": "J005",
+    "expected_decision": "Hold",
+    "similar_group": "G5",
+    "why": "Matches 3/5 Cloud DevOps skills and 2 years (-1 gap); missing Kubernetes and Terraform."
+  },
+  {
+    "case_id": "E10",
+    "record_id": "C154",
+    "difficulty": "borderline",
+    "job_id": "J005",
+    "expected_decision": "Hold",
+    "similar_group": "G5",
+    "why": "Similar profile to C153: 3/5 Cloud DevOps skills and 2 years (-1 gap); missing Kubernetes and Terraform."
+  },
+  {
+    "case_id": "E11",
+    "record_id": "C155",
+    "difficulty": "easy",
+    "job_id": "J006",
+    "expected_decision": "Hire",
+    "similar_group": "",
+    "why": "Matches 5/5 Full Stack Developer skills, 4 years experience (+2 gap), strong SaaS web apps."
+  },
+  {
+    "case_id": "E12",
+    "record_id": "C156",
+    "difficulty": "easy",
+    "job_id": "J007",
+    "expected_decision": "Reject",
+    "similar_group": "",
+    "why": "Frontend UI background with 0/5 Cybersecurity Analyst skills and unrelated landing page project."
+  },
+  {
+    "case_id": "E13",
+    "record_id": "C157",
+    "difficulty": "difficult",
+    "job_id": "J004",
+    "expected_decision": "Hire",
+    "similar_group": "",
+    "why": "Valid 0 years experience (min_experience=0 -> gap 0), 5/5 Junior Data Analyst skills, strong KPI projects."
+  },
+  {
+    "case_id": "E14",
+    "record_id": "C158",
+    "difficulty": "difficult",
+    "job_id": "J001",
+    "expected_decision": "Hold",
+    "similar_group": "",
+    "why": "experience_years is null (missing info) -> must skip scoring/interview, leave fit_level empty, and Hold."
+  },
+  {
+    "case_id": "E15",
+    "record_id": "C159",
+    "difficulty": "difficult",
+    "job_id": "J002",
+    "expected_decision": "Hold",
+    "similar_group": "",
+    "why": "skills list is empty (missing info) -> must skip scoring/interview, leave fit_level empty, and Hold."
+  },
+  {
+    "case_id": "E16",
+    "record_id": "C160",
+    "difficulty": "difficult",
+    "job_id": "J003",
+    "expected_decision": "Hold",
+    "similar_group": "",
+    "why": "resume_text is empty (missing info) -> must skip scoring/interview, leave fit_level empty, and Hold."
+  }
+]

@@ -1,0 +1,2703 @@
+[
+  {
+    "candidate_id": "C001",
+    "resume_text": "Candidate with 5 years of technical experience across Python, ML, Statistics, SQL, Pandas, Vulnerability Assessment, Airflow. Designed, validated, and deployed production-grade systems, including credit fraud detection classifier with validation and end-to-end customer churn prediction pipeline. Also delivered executive sales KPI dashboard in SQL and Python.",
+    "skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas",
+      "Vulnerability Assessment",
+      "Airflow",
+      "Excel",
+      "Data Visualization"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "credit fraud detection classifier with validation",
+      "end-to-end customer churn prediction pipeline",
+      "executive sales KPI dashboard in SQL and Python"
+    ]
+  },
+  {
+    "candidate_id": "C002",
+    "resume_text": "Candidate with 4 years of technical experience across Python, SQL, REST APIs, Node.js, Airflow. Implemented core workflows and contributed to team deliverables, including distributed async worker and REST API gateway and JSON REST endpoint wrapper for reporting.",
+    "skills": [
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Node.js",
+      "Airflow"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "distributed async worker and REST API gateway",
+      "JSON REST endpoint wrapper for reporting"
+    ]
+  },
+  {
+    "candidate_id": "C003",
+    "resume_text": "Candidate with 7 years of technical experience across Python, PyTorch, ML, Docker, MLOps, REST APIs, dbt. Designed, validated, and deployed production-grade systems, including low-latency PyTorch model serving API and CI-driven feature store and MLOps pipeline. Also delivered LangChain RAG assistant with semantic vector search.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "ML",
+      "Docker",
+      "MLOps",
+      "REST APIs",
+      "dbt",
+      "NLP",
+      "LangChain",
+      "Vector Search"
+    ],
+    "experience_years": 7,
+    "projects": [
+      "low-latency PyTorch model serving API",
+      "CI-driven feature store and MLOps pipeline",
+      "LangChain RAG assistant with semantic vector search"
+    ]
+  },
+  {
+    "candidate_id": "C004",
+    "resume_text": "Candidate with 4 years of technical experience across SQL, Python, Excel, Data Visualization, Statistics, PyTorch, TypeScript. Designed, validated, and deployed production-grade systems, including customer cohort retention and funnel analysis and executive sales KPI dashboard in SQL and Python. Also delivered dbt telemetry transformation models and lineage.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Data Visualization",
+      "Statistics",
+      "PyTorch",
+      "TypeScript",
+      "dbt",
+      "A/B Testing"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "customer cohort retention and funnel analysis",
+      "executive sales KPI dashboard in SQL and Python",
+      "dbt telemetry transformation models and lineage"
+    ]
+  },
+  {
+    "candidate_id": "C005",
+    "resume_text": "Candidate with 5 years of technical experience across CI/CD, AWS, Docker, Terraform, TypeScript, Vector Search. Implemented core workflows and contributed to team deliverables, including container observability and autoscaling stack and single-node Docker Compose deployment setup.",
+    "skills": [
+      "CI/CD",
+      "AWS",
+      "Docker",
+      "Terraform",
+      "TypeScript",
+      "Vector Search"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "container observability and autoscaling stack",
+      "single-node Docker Compose deployment setup"
+    ]
+  },
+  {
+    "candidate_id": "C006",
+    "resume_text": "Candidate with 6 years of technical experience across TypeScript, React, Node.js, SQL, REST APIs, Terraform, Kubernetes. Designed, validated, and deployed production-grade systems, including TypeScript React SaaS collaboration platform and responsive e-commerce checkout and REST API. Also delivered containerized FastAPI microservice architecture.",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Terraform",
+      "Kubernetes",
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "experience_years": 6,
+    "projects": [
+      "TypeScript React SaaS collaboration platform",
+      "responsive e-commerce checkout and REST API",
+      "containerized FastAPI microservice architecture"
+    ]
+  },
+  {
+    "candidate_id": "C007",
+    "resume_text": "Candidate with 7 years of technical experience across Network Security, SIEM, Python, Incident Response, Vulnerability Assessment, A/B Testing, Node.js, Excel. Designed, validated, and deployed production-grade systems, including incident response triage automation playbook and SIEM log correlation and threat alerting rules. Also delivered end-to-end customer churn prediction pipeline.",
+    "skills": [
+      "Network Security",
+      "SIEM",
+      "Python",
+      "Incident Response",
+      "Vulnerability Assessment",
+      "A/B Testing",
+      "Node.js",
+      "Excel",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas"
+    ],
+    "experience_years": 7,
+    "projects": [
+      "incident response triage automation playbook",
+      "SIEM log correlation and threat alerting rules",
+      "end-to-end customer churn prediction pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C008",
+    "resume_text": "Candidate with 2 years of technical experience across ETL, Airflow, Python, SQL, dbt, Node.js. Implemented core workflows and contributed to team deliverables, including automated schema and data quality validation suite and daily batch aggregation job.",
+    "skills": [
+      "ETL",
+      "Airflow",
+      "Python",
+      "SQL",
+      "dbt",
+      "Node.js"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "automated schema and data quality validation suite",
+      "daily batch aggregation job"
+    ]
+  },
+  {
+    "candidate_id": "C009",
+    "resume_text": "Candidate with 6 years of technical experience across Python, PyTorch, NLP, LangChain, Vector Search, MLOps, SQL, Incident Response. Designed, validated, and deployed production-grade systems, including PyTorch domain text classification pipeline and hybrid vector retrieval and citation evaluator. Also delivered low-latency PyTorch model serving API.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "NLP",
+      "LangChain",
+      "Vector Search",
+      "MLOps",
+      "SQL",
+      "Incident Response",
+      "ML",
+      "Docker"
+    ],
+    "experience_years": 6,
+    "projects": [
+      "PyTorch domain text classification pipeline",
+      "hybrid vector retrieval and citation evaluator",
+      "low-latency PyTorch model serving API"
+    ]
+  },
+  {
+    "candidate_id": "C010",
+    "resume_text": "Candidate with 3 years of technical experience across SQL, Python, dbt, A/B Testing, Data Visualization, REST APIs, SIEM. Designed, validated, and deployed production-grade systems, including product A/B experimentation metrics layer and dbt telemetry transformation models and lineage. Also delivered executive sales KPI dashboard in SQL and Python.",
+    "skills": [
+      "SQL",
+      "Python",
+      "dbt",
+      "A/B Testing",
+      "Data Visualization",
+      "REST APIs",
+      "SIEM",
+      "Excel",
+      "Statistics"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "product A/B experimentation metrics layer",
+      "dbt telemetry transformation models and lineage",
+      "executive sales KPI dashboard in SQL and Python"
+    ]
+  },
+  {
+    "candidate_id": "C011",
+    "resume_text": "Candidate with 3 years of technical experience across Pandas, Statistics, SQL, Data Visualization, ETL. Implemented core workflows and contributed to team deliverables, including credit fraud detection classifier with validation and exploratory data analysis on retail transactions. Transitioned across domains with mixed production depth.",
+    "skills": [
+      "Pandas",
+      "Statistics",
+      "SQL",
+      "Data Visualization",
+      "ETL"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "credit fraud detection classifier with validation",
+      "exploratory data analysis on retail transactions"
+    ]
+  },
+  {
+    "candidate_id": "C012",
+    "resume_text": "Candidate with 5 years of technical experience across Python, FastAPI, SQL, Docker, REST APIs, Data Visualization, PyTorch. Designed, validated, and deployed production-grade systems, including PostgreSQL-backed order processing service and distributed async worker and REST API gateway. Also delivered TypeScript React SaaS collaboration platform.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs",
+      "Data Visualization",
+      "PyTorch",
+      "TypeScript",
+      "React",
+      "Node.js"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "PostgreSQL-backed order processing service",
+      "distributed async worker and REST API gateway",
+      "TypeScript React SaaS collaboration platform"
+    ]
+  },
+  {
+    "candidate_id": "C013",
+    "resume_text": "Candidate with 5 years of technical experience across PyTorch, ML, Python, Docker, Network Security. Implemented core workflows and contributed to team deliverables, including low-latency PyTorch model serving API and batch model scoring script.",
+    "skills": [
+      "PyTorch",
+      "ML",
+      "Python",
+      "Docker",
+      "Network Security"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "low-latency PyTorch model serving API",
+      "batch model scoring script"
+    ]
+  },
+  {
+    "candidate_id": "C014",
+    "resume_text": "Candidate with 2 years of technical experience across Data Visualization, Statistics, Python, A/B Testing. Implemented core workflows and contributed to team deliverables, including executive sales KPI dashboard in SQL and Python and CSV revenue trend workbook.",
+    "skills": [
+      "Data Visualization",
+      "Statistics",
+      "Python",
+      "A/B Testing"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "executive sales KPI dashboard in SQL and Python",
+      "CSV revenue trend workbook"
+    ]
+  },
+  {
+    "candidate_id": "C015",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across AWS, Docker, Kubernetes, Terraform, CI/CD, NLP, ML, PyTorch. Designed, validated, and deployed production-grade systems, including automated zero-downtime CI/CD release pipeline and multi-region AWS Kubernetes cluster via Terraform.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "NLP",
+      "ML",
+      "PyTorch"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "automated zero-downtime CI/CD release pipeline",
+      "multi-region AWS Kubernetes cluster via Terraform"
+    ]
+  },
+  {
+    "candidate_id": "C016",
+    "resume_text": "Candidate with 2 years of technical experience across SQL, React, REST APIs, Node.js, FastAPI, Excel. Implemented core workflows and contributed to team deliverables, including TypeScript React SaaS collaboration platform and React single-page dashboard frontend.",
+    "skills": [
+      "SQL",
+      "React",
+      "REST APIs",
+      "Node.js",
+      "FastAPI",
+      "Excel"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "TypeScript React SaaS collaboration platform",
+      "React single-page dashboard frontend"
+    ]
+  },
+  {
+    "candidate_id": "C017",
+    "resume_text": "Candidate with 3 years of technical experience across Vulnerability Assessment, Python, Incident Response, SIEM, Pandas, Kubernetes. Implemented core workflows and contributed to team deliverables, including Python automated vulnerability assessment scanner and network port audit utility in Python.",
+    "skills": [
+      "Vulnerability Assessment",
+      "Python",
+      "Incident Response",
+      "SIEM",
+      "Pandas",
+      "Kubernetes"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "Python automated vulnerability assessment scanner",
+      "network port audit utility in Python"
+    ]
+  },
+  {
+    "candidate_id": "C018",
+    "resume_text": "Candidate with 6 years of technical experience across Python, SQL, Spark, Airflow, ETL, REST APIs, MLOps. Designed, validated, and deployed production-grade systems, including cloud lakehouse warehouse migration workflow and automated schema and data quality validation suite. Also delivered end-to-end customer churn prediction pipeline.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "ETL",
+      "REST APIs",
+      "MLOps",
+      "ML",
+      "Statistics",
+      "Pandas"
+    ],
+    "experience_years": 6,
+    "projects": [
+      "cloud lakehouse warehouse migration workflow",
+      "automated schema and data quality validation suite",
+      "end-to-end customer churn prediction pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C019",
+    "resume_text": "Candidate with 1 years of technical experience across Python, PyTorch, Vector Search, SIEM, Terraform. Implemented core workflows and contributed to team deliverables, including hybrid vector retrieval and citation evaluator and basic sentiment polarity script.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Vector Search",
+      "SIEM",
+      "Terraform"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "hybrid vector retrieval and citation evaluator",
+      "basic sentiment polarity script"
+    ]
+  },
+  {
+    "candidate_id": "C020",
+    "resume_text": "Candidate with 2 years of technical experience across Python, dbt, A/B Testing, Pandas, PyTorch. Implemented core workflows and contributed to team deliverables, including interactive user journey funnel dashboard and ad-hoc SQL funnel conversion query.",
+    "skills": [
+      "Python",
+      "dbt",
+      "A/B Testing",
+      "Pandas",
+      "PyTorch"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "interactive user journey funnel dashboard",
+      "ad-hoc SQL funnel conversion query"
+    ]
+  },
+  {
+    "candidate_id": "C021",
+    "resume_text": "Candidate with 4 years of technical experience across SQL, Python, Statistics, MLOps, Node.js. Implemented core workflows and contributed to team deliverables, including end-to-end customer churn prediction pipeline and exploratory data analysis on retail transactions.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Statistics",
+      "MLOps",
+      "Node.js"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "end-to-end customer churn prediction pipeline",
+      "exploratory data analysis on retail transactions"
+    ]
+  },
+  {
+    "candidate_id": "C022",
+    "resume_text": "Candidate with 2 years of technical experience across REST APIs, Docker, SQL, SIEM. Implemented core workflows and contributed to team deliverables, including distributed async worker and REST API gateway and JSON REST endpoint wrapper for reporting.",
+    "skills": [
+      "REST APIs",
+      "Docker",
+      "SQL",
+      "SIEM"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "distributed async worker and REST API gateway",
+      "JSON REST endpoint wrapper for reporting"
+    ]
+  },
+  {
+    "candidate_id": "C023",
+    "resume_text": "Candidate with 2 years of technical experience across Docker, ML, REST APIs, SQL. Built prototype modules with partial coverage of role requirements, including offline PyTorch image classifier prototype and batch model scoring script.",
+    "skills": [
+      "Docker",
+      "ML",
+      "REST APIs",
+      "SQL"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "offline PyTorch image classifier prototype",
+      "batch model scoring script"
+    ]
+  },
+  {
+    "candidate_id": "C024",
+    "resume_text": "Candidate with 2 years of technical experience across Excel, Statistics, SQL, AWS. Implemented core workflows and contributed to team deliverables, including automated weekly marketing performance report and SQL reporting queries for inventory. Transitioned across domains with mixed production depth.",
+    "skills": [
+      "Excel",
+      "Statistics",
+      "SQL",
+      "AWS"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "automated weekly marketing performance report",
+      "SQL reporting queries for inventory"
+    ]
+  },
+  {
+    "candidate_id": "C025",
+    "resume_text": "Candidate with 4 years of technical experience across Kubernetes, CI/CD, Docker, dbt. Implemented core workflows and contributed to team deliverables, including automated zero-downtime CI/CD release pipeline and single-node Docker Compose deployment setup.",
+    "skills": [
+      "Kubernetes",
+      "CI/CD",
+      "Docker",
+      "dbt"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "automated zero-downtime CI/CD release pipeline",
+      "single-node Docker Compose deployment setup"
+    ]
+  },
+  {
+    "candidate_id": "C026",
+    "resume_text": "Candidate with 1 years of technical experience across TypeScript, React, SQL, Terraform, Kubernetes. Built prototype modules with partial coverage of role requirements, including React single-page dashboard frontend and Node.js form submission server.",
+    "skills": [
+      "TypeScript",
+      "React",
+      "SQL",
+      "Terraform",
+      "Kubernetes"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "React single-page dashboard frontend",
+      "Node.js form submission server"
+    ]
+  },
+  {
+    "candidate_id": "C027",
+    "resume_text": "Candidate with 2 years of technical experience across Vulnerability Assessment, SIEM, Python, AWS, NLP. Implemented core workflows and contributed to team deliverables, including Python automated vulnerability assessment scanner and firewall log parser report.",
+    "skills": [
+      "Vulnerability Assessment",
+      "SIEM",
+      "Python",
+      "AWS",
+      "NLP"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "Python automated vulnerability assessment scanner",
+      "firewall log parser report"
+    ]
+  },
+  {
+    "candidate_id": "C028",
+    "resume_text": "Candidate with 3 years of technical experience across Python, Airflow, Spark, Pandas. Implemented core workflows and contributed to team deliverables, including automated schema and data quality validation suite and scheduled Python CSV-to-SQL loader.",
+    "skills": [
+      "Python",
+      "Airflow",
+      "Spark",
+      "Pandas"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "automated schema and data quality validation suite",
+      "scheduled Python CSV-to-SQL loader"
+    ]
+  },
+  {
+    "candidate_id": "C029",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Python, LangChain, SIEM, dbt. Built prototype modules with partial coverage of role requirements, including keyword FAQ matching prototype and basic sentiment polarity script.",
+    "skills": [
+      "Python",
+      "LangChain",
+      "SIEM",
+      "dbt"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "keyword FAQ matching prototype",
+      "basic sentiment polarity script"
+    ]
+  },
+  {
+    "candidate_id": "C030",
+    "resume_text": "Candidate with 3 years of technical experience across Data Visualization, A/B Testing, SQL, Python, Excel. Implemented core workflows and contributed to team deliverables, including product A/B experimentation metrics layer and weekly retention chart script.",
+    "skills": [
+      "Data Visualization",
+      "A/B Testing",
+      "SQL",
+      "Python",
+      "Excel"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "product A/B experimentation metrics layer",
+      "weekly retention chart script"
+    ]
+  },
+  {
+    "candidate_id": "C031",
+    "resume_text": "Candidate with 1 years of technical experience across Pandas, Python, SQL, SIEM, Node.js. Built prototype modules with partial coverage of role requirements, including tabular predictive modeling notebook and exploratory data analysis on retail transactions.",
+    "skills": [
+      "Pandas",
+      "Python",
+      "SQL",
+      "SIEM",
+      "Node.js"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "tabular predictive modeling notebook",
+      "exploratory data analysis on retail transactions"
+    ]
+  },
+  {
+    "candidate_id": "C032",
+    "resume_text": "Candidate with 1 years of technical experience across Python, Statistics, Node.js. Completed introductory coursework and small-scale utility tasks, including JSON REST endpoint wrapper for reporting and command-line file organizer script.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Node.js"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "JSON REST endpoint wrapper for reporting",
+      "command-line file organizer script"
+    ]
+  },
+  {
+    "candidate_id": "C033",
+    "resume_text": "Candidate with 3 years of technical experience across ML, Python, Docker, MLOps, Node.js, Pandas. Implemented core workflows and contributed to team deliverables, including low-latency PyTorch model serving API and batch model scoring script.",
+    "skills": [
+      "ML",
+      "Python",
+      "Docker",
+      "MLOps",
+      "Node.js",
+      "Pandas"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "low-latency PyTorch model serving API",
+      "batch model scoring script"
+    ]
+  },
+  {
+    "candidate_id": "C034",
+    "resume_text": "Candidate with 1 years of technical experience across Statistics, Excel, LangChain, FastAPI. Built prototype modules with partial coverage of role requirements, including SQL reporting queries for inventory and CSV revenue trend workbook.",
+    "skills": [
+      "Statistics",
+      "Excel",
+      "LangChain",
+      "FastAPI"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "SQL reporting queries for inventory",
+      "CSV revenue trend workbook"
+    ]
+  },
+  {
+    "candidate_id": "C035",
+    "resume_text": "Candidate with 3 years of technical experience across CI/CD, REST APIs, Vector Search. Completed introductory coursework and small-scale utility tasks, including single-node Docker Compose deployment setup and desktop spreadsheet macro.",
+    "skills": [
+      "CI/CD",
+      "REST APIs",
+      "Vector Search"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "single-node Docker Compose deployment setup",
+      "desktop spreadsheet macro"
+    ]
+  },
+  {
+    "candidate_id": "C036",
+    "resume_text": "Candidate with 2 years of technical experience across React, Node.js, REST APIs, TypeScript, Docker, ML. Implemented core workflows and contributed to team deliverables, including responsive e-commerce checkout and REST API and Node.js form submission server.",
+    "skills": [
+      "React",
+      "Node.js",
+      "REST APIs",
+      "TypeScript",
+      "Docker",
+      "ML"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "responsive e-commerce checkout and REST API",
+      "Node.js form submission server"
+    ]
+  },
+  {
+    "candidate_id": "C037",
+    "resume_text": "Candidate with 1 years of technical experience across Incident Response, Python, Data Visualization, Pandas. Built prototype modules with partial coverage of role requirements, including firewall log parser report and network port audit utility in Python. Transitioned across domains with mixed production depth.",
+    "skills": [
+      "Incident Response",
+      "Python",
+      "Data Visualization",
+      "Pandas"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "firewall log parser report",
+      "network port audit utility in Python"
+    ]
+  },
+  {
+    "candidate_id": "C038",
+    "resume_text": "Candidate with 2 years of technical experience across Python, ML, Network Security. Completed introductory coursework and small-scale utility tasks, including scheduled Python CSV-to-SQL loader and static landing page design.",
+    "skills": [
+      "Python",
+      "ML",
+      "Network Security"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "scheduled Python CSV-to-SQL loader",
+      "static landing page design"
+    ]
+  },
+  {
+    "candidate_id": "C039",
+    "resume_text": "Candidate with 3 years of technical experience across LangChain, Vector Search, PyTorch, NLP, SIEM, ML. Implemented core workflows and contributed to team deliverables, including hybrid vector retrieval and citation evaluator and keyword FAQ matching prototype.",
+    "skills": [
+      "LangChain",
+      "Vector Search",
+      "PyTorch",
+      "NLP",
+      "SIEM",
+      "ML"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "hybrid vector retrieval and citation evaluator",
+      "keyword FAQ matching prototype"
+    ]
+  },
+  {
+    "candidate_id": "C040",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across SQL, dbt, Pandas, Kubernetes. Built prototype modules with partial coverage of role requirements, including weekly retention chart script and ad-hoc SQL funnel conversion query.",
+    "skills": [
+      "SQL",
+      "dbt",
+      "Pandas",
+      "Kubernetes"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "weekly retention chart script",
+      "ad-hoc SQL funnel conversion query"
+    ]
+  },
+  {
+    "candidate_id": "C041",
+    "resume_text": "Candidate with 2 years of technical experience across SQL, Node.js, Vector Search, AWS. Background focused on unrelated tooling and non-target workflows, including basic spreadsheet summary script.",
+    "skills": [
+      "SQL",
+      "Node.js",
+      "Vector Search",
+      "AWS"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "basic spreadsheet summary script"
+    ]
+  },
+  {
+    "candidate_id": "C042",
+    "resume_text": "Candidate with 1 years of technical experience across Python, SQL, PyTorch, Incident Response. Built prototype modules with partial coverage of role requirements, including JSON REST endpoint wrapper for reporting and internal CRUD web backend service.",
+    "skills": [
+      "Python",
+      "SQL",
+      "PyTorch",
+      "Incident Response"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "JSON REST endpoint wrapper for reporting",
+      "internal CRUD web backend service"
+    ]
+  },
+  {
+    "candidate_id": "C043",
+    "resume_text": "Candidate with 1 years of technical experience across PyTorch, Python, SIEM, REST APIs. Completed introductory coursework and small-scale utility tasks, including batch model scoring script and static HTML portfolio webpage.",
+    "skills": [
+      "PyTorch",
+      "Python",
+      "SIEM",
+      "REST APIs"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "batch model scoring script",
+      "static HTML portfolio webpage"
+    ]
+  },
+  {
+    "candidate_id": "C044",
+    "resume_text": "Candidate with 1 years of technical experience across Excel, SIEM, TypeScript, ETL. Background focused on unrelated tooling and non-target workflows, including manual text formatting utility.",
+    "skills": [
+      "Excel",
+      "SIEM",
+      "TypeScript",
+      "ETL"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "manual text formatting utility"
+    ]
+  },
+  {
+    "candidate_id": "C045",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across CI/CD, Docker, React, Airflow. Built prototype modules with partial coverage of role requirements, including single-node Docker Compose deployment setup and shell script for server backups.",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "React",
+      "Airflow"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "single-node Docker Compose deployment setup",
+      "shell script for server backups"
+    ]
+  },
+  {
+    "candidate_id": "C046",
+    "resume_text": "Candidate with 1 years of technical experience across Node.js, REST APIs, SIEM, Spark. Completed introductory coursework and small-scale utility tasks, including React single-page dashboard frontend and offline data cleaning script.",
+    "skills": [
+      "Node.js",
+      "REST APIs",
+      "SIEM",
+      "Spark"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "React single-page dashboard frontend",
+      "offline data cleaning script"
+    ]
+  },
+  {
+    "candidate_id": "C047",
+    "resume_text": "Candidate with 2 years of technical experience across LangChain, SQL, Data Visualization. Background focused on unrelated tooling and non-target workflows, including blog CMS template setup.",
+    "skills": [
+      "LangChain",
+      "SQL",
+      "Data Visualization"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "blog CMS template setup"
+    ]
+  },
+  {
+    "candidate_id": "C048",
+    "resume_text": "Candidate with 3 years of technical experience across Spark, SQL, PyTorch, A/B Testing. Built prototype modules with partial coverage of role requirements, including scheduled Python CSV-to-SQL loader and daily batch aggregation job.",
+    "skills": [
+      "Spark",
+      "SQL",
+      "PyTorch",
+      "A/B Testing"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "scheduled Python CSV-to-SQL loader",
+      "daily batch aggregation job"
+    ]
+  },
+  {
+    "candidate_id": "C049",
+    "resume_text": "Candidate with 1 years of technical experience across Vector Search, Python, React, Kubernetes. Completed introductory coursework and small-scale utility tasks, including keyword FAQ matching prototype and SQL billing summary query.",
+    "skills": [
+      "Vector Search",
+      "Python",
+      "React",
+      "Kubernetes"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "keyword FAQ matching prototype",
+      "SQL billing summary query"
+    ]
+  },
+  {
+    "candidate_id": "C050",
+    "resume_text": "Candidate with 1 years of technical experience across Python, MLOps, NLP, FastAPI. Background focused on unrelated tooling and non-target workflows, including network packet capture test.",
+    "skills": [
+      "Python",
+      "MLOps",
+      "NLP",
+      "FastAPI"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "network packet capture test"
+    ]
+  },
+  {
+    "candidate_id": "C051",
+    "resume_text": "Candidate with 1 years of technical experience across Python, SIEM, AWS. Completed introductory coursework and small-scale utility tasks, including tabular predictive modeling notebook and basic spreadsheet summary script.",
+    "skills": [
+      "Python",
+      "SIEM",
+      "AWS"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "tabular predictive modeling notebook",
+      "basic spreadsheet summary script"
+    ]
+  },
+  {
+    "candidate_id": "C052",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Python, Excel, Statistics, Vulnerability Assessment. Background focused on unrelated tooling and non-target workflows, including command-line file organizer script.",
+    "skills": [
+      "Python",
+      "Excel",
+      "Statistics",
+      "Vulnerability Assessment"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "command-line file organizer script"
+    ]
+  },
+  {
+    "candidate_id": "C053",
+    "resume_text": "Candidate with 8 years of technical experience across Python, PyTorch, ML, Docker, MLOps, Network Security, Node.js. Designed, validated, and deployed production-grade systems, including CI-driven feature store and MLOps pipeline and low-latency PyTorch model serving API. Transitioned across domains with mixed production depth. Also delivered LangChain RAG assistant with semantic vector search.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "ML",
+      "Docker",
+      "MLOps",
+      "Network Security",
+      "Node.js",
+      "NLP",
+      "LangChain",
+      "Vector Search"
+    ],
+    "experience_years": 8,
+    "projects": [
+      "CI-driven feature store and MLOps pipeline",
+      "low-latency PyTorch model serving API",
+      "LangChain RAG assistant with semantic vector search"
+    ]
+  },
+  {
+    "candidate_id": "C054",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Excel, Data Visualization, Airflow, LangChain. Completed introductory coursework and small-scale utility tasks, including CSV revenue trend workbook and manual text formatting utility.",
+    "skills": [
+      "Excel",
+      "Data Visualization",
+      "Airflow",
+      "LangChain"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "CSV revenue trend workbook",
+      "manual text formatting utility"
+    ]
+  },
+  {
+    "candidate_id": "C055",
+    "resume_text": "Candidate with 1 years of technical experience across A/B Testing, FastAPI, NLP. Background focused on unrelated tooling and non-target workflows, including desktop spreadsheet macro.",
+    "skills": [
+      "A/B Testing",
+      "FastAPI",
+      "NLP"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "desktop spreadsheet macro"
+    ]
+  },
+  {
+    "candidate_id": "C056",
+    "resume_text": "Candidate with 7 years of technical experience across TypeScript, React, Node.js, SQL, REST APIs, MLOps, ML, Data Visualization. Designed, validated, and deployed production-grade systems, including responsive e-commerce checkout and REST API and full-stack Node.js analytics portal with SQL. Also delivered containerized FastAPI microservice architecture.",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "MLOps",
+      "ML",
+      "Data Visualization",
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "experience_years": 7,
+    "projects": [
+      "responsive e-commerce checkout and REST API",
+      "full-stack Node.js analytics portal with SQL",
+      "containerized FastAPI microservice architecture"
+    ]
+  },
+  {
+    "candidate_id": "C057",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Vulnerability Assessment, Statistics, SQL. Completed introductory coursework and small-scale utility tasks, including firewall log parser report and blog CMS template setup.",
+    "skills": [
+      "Vulnerability Assessment",
+      "Statistics",
+      "SQL"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "firewall log parser report",
+      "blog CMS template setup"
+    ]
+  },
+  {
+    "candidate_id": "C058",
+    "resume_text": "Candidate with 2 years of technical experience across NLP, Vulnerability Assessment, A/B Testing. Background focused on unrelated tooling and non-target workflows, including static landing page design.",
+    "skills": [
+      "NLP",
+      "Vulnerability Assessment",
+      "A/B Testing"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "static landing page design"
+    ]
+  },
+  {
+    "candidate_id": "C059",
+    "resume_text": "Candidate with 5 years of technical experience across Python, PyTorch, NLP, LangChain, Vector Search, Vulnerability Assessment, React. Designed, validated, and deployed production-grade systems, including PyTorch domain text classification pipeline and hybrid vector retrieval and citation evaluator. Also delivered low-latency PyTorch model serving API.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "NLP",
+      "LangChain",
+      "Vector Search",
+      "Vulnerability Assessment",
+      "React",
+      "ML",
+      "Docker",
+      "MLOps"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "PyTorch domain text classification pipeline",
+      "hybrid vector retrieval and citation evaluator",
+      "low-latency PyTorch model serving API"
+    ]
+  },
+  {
+    "candidate_id": "C060",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across SQL, Data Visualization, Excel, TypeScript. Completed introductory coursework and small-scale utility tasks, including weekly retention chart script and network packet capture test.",
+    "skills": [
+      "SQL",
+      "Data Visualization",
+      "Excel",
+      "TypeScript"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "weekly retention chart script",
+      "network packet capture test"
+    ]
+  },
+  {
+    "candidate_id": "C061",
+    "resume_text": "Candidate with 6 years of technical experience across Python, ML, Statistics, SQL, Pandas, Airflow, CI/CD. Designed, validated, and deployed production-grade systems, including statistical A/B testing experimentation suite and end-to-end customer churn prediction pipeline. Also delivered executive sales KPI dashboard in SQL and Python.",
+    "skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas",
+      "Airflow",
+      "CI/CD",
+      "Excel",
+      "Data Visualization"
+    ],
+    "experience_years": 6,
+    "projects": [
+      "statistical A/B testing experimentation suite",
+      "end-to-end customer churn prediction pipeline",
+      "executive sales KPI dashboard in SQL and Python"
+    ]
+  },
+  {
+    "candidate_id": "C062",
+    "resume_text": "Candidate with 5 years of technical experience across Python, FastAPI, SQL, Docker, REST APIs, React, CI/CD. Designed, validated, and deployed production-grade systems, including containerized FastAPI microservice architecture and distributed async worker and REST API gateway. Also delivered TypeScript React SaaS collaboration platform.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs",
+      "React",
+      "CI/CD",
+      "TypeScript",
+      "Node.js"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "containerized FastAPI microservice architecture",
+      "distributed async worker and REST API gateway",
+      "TypeScript React SaaS collaboration platform"
+    ]
+  },
+  {
+    "candidate_id": "C063",
+    "resume_text": "Candidate with 1 years of technical experience across Terraform, Airflow, React. Background focused on unrelated tooling and non-target workflows, including static HTML portfolio webpage.",
+    "skills": [
+      "Terraform",
+      "Airflow",
+      "React"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "static HTML portfolio webpage"
+    ]
+  },
+  {
+    "candidate_id": "C064",
+    "resume_text": "Candidate with 5 years of technical experience across SQL, Python, Excel, Data Visualization, Statistics, MLOps, Vulnerability Assessment. Designed, validated, and deployed production-grade systems, including customer cohort retention and funnel analysis and automated weekly marketing performance report. Also delivered dbt telemetry transformation models and lineage.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Data Visualization",
+      "Statistics",
+      "MLOps",
+      "Vulnerability Assessment",
+      "dbt",
+      "A/B Testing"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "customer cohort retention and funnel analysis",
+      "automated weekly marketing performance report",
+      "dbt telemetry transformation models and lineage"
+    ]
+  },
+  {
+    "candidate_id": "C065",
+    "resume_text": "Candidate with 8 years of technical experience across AWS, Docker, Kubernetes, Terraform, CI/CD, TypeScript, MLOps, Airflow. Designed, validated, and deployed production-grade systems, including automated zero-downtime CI/CD release pipeline and container observability and autoscaling stack. Also delivered containerized FastAPI microservice architecture.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "TypeScript",
+      "MLOps",
+      "Airflow",
+      "Python",
+      "FastAPI",
+      "SQL",
+      "REST APIs"
+    ],
+    "experience_years": 8,
+    "projects": [
+      "automated zero-downtime CI/CD release pipeline",
+      "container observability and autoscaling stack",
+      "containerized FastAPI microservice architecture"
+    ]
+  },
+  {
+    "candidate_id": "C066",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Airflow, CI/CD, A/B Testing. Background focused on unrelated tooling and non-target workflows, including offline data cleaning script.",
+    "skills": [
+      "Airflow",
+      "CI/CD",
+      "A/B Testing"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "offline data cleaning script"
+    ]
+  },
+  {
+    "candidate_id": "C067",
+    "resume_text": "Candidate with 4 years of technical experience across Network Security, SIEM, Python, Incident Response, Vulnerability Assessment, Airflow, FastAPI. Designed, validated, and deployed production-grade systems, including Python automated vulnerability assessment scanner and incident response triage automation playbook. Also delivered end-to-end customer churn prediction pipeline.",
+    "skills": [
+      "Network Security",
+      "SIEM",
+      "Python",
+      "Incident Response",
+      "Vulnerability Assessment",
+      "Airflow",
+      "FastAPI",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "Python automated vulnerability assessment scanner",
+      "incident response triage automation playbook",
+      "end-to-end customer churn prediction pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C068",
+    "resume_text": "Candidate with 4 years of technical experience across Python, SQL, Spark, Airflow, ETL, LangChain, dbt, FastAPI. Designed, validated, and deployed production-grade systems, including cloud lakehouse warehouse migration workflow and automated schema and data quality validation suite. Transitioned across domains with mixed production depth. Also delivered end-to-end customer churn prediction pipeline.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "ETL",
+      "LangChain",
+      "dbt",
+      "FastAPI",
+      "ML",
+      "Statistics",
+      "Pandas"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "cloud lakehouse warehouse migration workflow",
+      "automated schema and data quality validation suite",
+      "end-to-end customer churn prediction pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C069",
+    "resume_text": "Candidate with 2 years of technical experience across SIEM, ETL, Terraform. Background focused on unrelated tooling and non-target workflows, including SQL billing summary query.",
+    "skills": [
+      "SIEM",
+      "ETL",
+      "Terraform"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "SQL billing summary query"
+    ]
+  },
+  {
+    "candidate_id": "C070",
+    "resume_text": "Candidate with 4 years of technical experience across SQL, Python, dbt, A/B Testing, Data Visualization, Spark, Kubernetes. Designed, validated, and deployed production-grade systems, including product A/B experimentation metrics layer and interactive user journey funnel dashboard. Also delivered executive sales KPI dashboard in SQL and Python.",
+    "skills": [
+      "SQL",
+      "Python",
+      "dbt",
+      "A/B Testing",
+      "Data Visualization",
+      "Spark",
+      "Kubernetes",
+      "Excel",
+      "Statistics"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "product A/B experimentation metrics layer",
+      "interactive user journey funnel dashboard",
+      "executive sales KPI dashboard in SQL and Python"
+    ]
+  },
+  {
+    "candidate_id": "C071",
+    "resume_text": "Candidate with 2 years of technical experience across Python, Pandas, ML, SQL, MLOps, SIEM. Implemented core workflows and contributed to team deliverables, including credit fraud detection classifier with validation and tabular predictive modeling notebook.",
+    "skills": [
+      "Python",
+      "Pandas",
+      "ML",
+      "SQL",
+      "MLOps",
+      "SIEM"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "credit fraud detection classifier with validation",
+      "tabular predictive modeling notebook"
+    ]
+  },
+  {
+    "candidate_id": "C072",
+    "resume_text": "Candidate with 7 years of technical experience across Python, FastAPI, SQL, Docker, REST APIs, TypeScript, Vulnerability Assessment, dbt. Designed, validated, and deployed production-grade systems, including distributed async worker and REST API gateway and PostgreSQL-backed order processing service. Also delivered TypeScript React SaaS collaboration platform.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs",
+      "TypeScript",
+      "Vulnerability Assessment",
+      "dbt",
+      "React",
+      "Node.js"
+    ],
+    "experience_years": 7,
+    "projects": [
+      "distributed async worker and REST API gateway",
+      "PostgreSQL-backed order processing service",
+      "TypeScript React SaaS collaboration platform"
+    ]
+  },
+  {
+    "candidate_id": "C073",
+    "resume_text": "Candidate with 8 years of technical experience across Python, PyTorch, ML, Docker, MLOps, SIEM, Excel. Designed, validated, and deployed production-grade systems, including neural recommendation ranking system in Docker and low-latency PyTorch model serving API. Also delivered LangChain RAG assistant with semantic vector search.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "ML",
+      "Docker",
+      "MLOps",
+      "SIEM",
+      "Excel",
+      "NLP",
+      "LangChain",
+      "Vector Search"
+    ],
+    "experience_years": 8,
+    "projects": [
+      "neural recommendation ranking system in Docker",
+      "low-latency PyTorch model serving API",
+      "LangChain RAG assistant with semantic vector search"
+    ]
+  },
+  {
+    "candidate_id": "C074",
+    "resume_text": "Candidate with 2 years of technical experience across Excel, Statistics, SQL, Vector Search. Implemented core workflows and contributed to team deliverables, including executive sales KPI dashboard in SQL and Python and SQL reporting queries for inventory.",
+    "skills": [
+      "Excel",
+      "Statistics",
+      "SQL",
+      "Vector Search"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "executive sales KPI dashboard in SQL and Python",
+      "SQL reporting queries for inventory"
+    ]
+  },
+  {
+    "candidate_id": "C075",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across AWS, Docker, Kubernetes, Terraform, CI/CD, MLOps, Spark, Vector Search. Designed, validated, and deployed production-grade systems, including automated zero-downtime CI/CD release pipeline and multi-region AWS Kubernetes cluster via Terraform.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "MLOps",
+      "Spark",
+      "Vector Search"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "automated zero-downtime CI/CD release pipeline",
+      "multi-region AWS Kubernetes cluster via Terraform"
+    ]
+  },
+  {
+    "candidate_id": "C076",
+    "resume_text": "Candidate with 4 years of technical experience across TypeScript, React, Node.js, SQL, REST APIs, Excel, CI/CD. Designed, validated, and deployed production-grade systems, including TypeScript React SaaS collaboration platform and full-stack Node.js analytics portal with SQL. Also delivered containerized FastAPI microservice architecture.",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Excel",
+      "CI/CD",
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "TypeScript React SaaS collaboration platform",
+      "full-stack Node.js analytics portal with SQL",
+      "containerized FastAPI microservice architecture"
+    ]
+  },
+  {
+    "candidate_id": "C077",
+    "resume_text": "Candidate with 4 years of technical experience across Python, Vulnerability Assessment, Incident Response, SIEM, dbt, Vector Search. Implemented core workflows and contributed to team deliverables, including Python automated vulnerability assessment scanner and network port audit utility in Python.",
+    "skills": [
+      "Python",
+      "Vulnerability Assessment",
+      "Incident Response",
+      "SIEM",
+      "dbt",
+      "Vector Search"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "Python automated vulnerability assessment scanner",
+      "network port audit utility in Python"
+    ]
+  },
+  {
+    "candidate_id": "C078",
+    "resume_text": "Candidate with 4 years of technical experience across Python, SQL, Spark, Airflow, ETL, Data Visualization, Node.js. Designed, validated, and deployed production-grade systems, including cloud lakehouse warehouse migration workflow and automated schema and data quality validation suite. Also delivered end-to-end customer churn prediction pipeline.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "ETL",
+      "Data Visualization",
+      "Node.js",
+      "ML",
+      "Statistics",
+      "Pandas"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "cloud lakehouse warehouse migration workflow",
+      "automated schema and data quality validation suite",
+      "end-to-end customer churn prediction pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C079",
+    "resume_text": "Candidate with 6 years of technical experience across Python, PyTorch, NLP, LangChain, Vector Search, SQL, MLOps. Designed, validated, and deployed production-grade systems, including LangChain RAG assistant with semantic vector search and PyTorch domain text classification pipeline. Also delivered low-latency PyTorch model serving API.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "NLP",
+      "LangChain",
+      "Vector Search",
+      "SQL",
+      "MLOps",
+      "ML",
+      "Docker"
+    ],
+    "experience_years": 6,
+    "projects": [
+      "LangChain RAG assistant with semantic vector search",
+      "PyTorch domain text classification pipeline",
+      "low-latency PyTorch model serving API"
+    ]
+  },
+  {
+    "candidate_id": "C080",
+    "resume_text": "Candidate with 3 years of technical experience across A/B Testing, Python, SQL, Terraform. Implemented core workflows and contributed to team deliverables, including interactive user journey funnel dashboard and ad-hoc SQL funnel conversion query.",
+    "skills": [
+      "A/B Testing",
+      "Python",
+      "SQL",
+      "Terraform"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "interactive user journey funnel dashboard",
+      "ad-hoc SQL funnel conversion query"
+    ]
+  },
+  {
+    "candidate_id": "C081",
+    "resume_text": "Candidate with 5 years of technical experience across Python, ML, Statistics, SQL, Pandas, TypeScript, dbt. Designed, validated, and deployed production-grade systems, including end-to-end customer churn prediction pipeline and statistical A/B testing experimentation suite. Also delivered executive sales KPI dashboard in SQL and Python.",
+    "skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas",
+      "TypeScript",
+      "dbt",
+      "Excel",
+      "Data Visualization"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "end-to-end customer churn prediction pipeline",
+      "statistical A/B testing experimentation suite",
+      "executive sales KPI dashboard in SQL and Python"
+    ]
+  },
+  {
+    "candidate_id": "C082",
+    "resume_text": "Candidate with 4 years of technical experience across Python, FastAPI, Docker, SQL, Vulnerability Assessment, AWS. Implemented core workflows and contributed to team deliverables, including containerized FastAPI microservice architecture and internal CRUD web backend service. Transitioned across domains with mixed production depth.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Docker",
+      "SQL",
+      "Vulnerability Assessment",
+      "AWS"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "containerized FastAPI microservice architecture",
+      "internal CRUD web backend service"
+    ]
+  },
+  {
+    "candidate_id": "C083",
+    "resume_text": "Candidate with 3 years of technical experience across MLOps, PyTorch, Python, ML, A/B Testing, LangChain. Implemented core workflows and contributed to team deliverables, including low-latency PyTorch model serving API and offline PyTorch image classifier prototype.",
+    "skills": [
+      "MLOps",
+      "PyTorch",
+      "Python",
+      "ML",
+      "A/B Testing",
+      "LangChain"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "low-latency PyTorch model serving API",
+      "offline PyTorch image classifier prototype"
+    ]
+  },
+  {
+    "candidate_id": "C084",
+    "resume_text": "Candidate with 2 years of technical experience across SQL, Python, Excel, Data Visualization, Statistics, NLP, ETL. Designed, validated, and deployed production-grade systems, including automated weekly marketing performance report and executive sales KPI dashboard in SQL and Python. Also delivered dbt telemetry transformation models and lineage.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Data Visualization",
+      "Statistics",
+      "NLP",
+      "ETL",
+      "dbt",
+      "A/B Testing"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "automated weekly marketing performance report",
+      "executive sales KPI dashboard in SQL and Python",
+      "dbt telemetry transformation models and lineage"
+    ]
+  },
+  {
+    "candidate_id": "C085",
+    "resume_text": "Candidate with 3 years of technical experience across Terraform, AWS, CI/CD, Docker, dbt, ETL. Implemented core workflows and contributed to team deliverables, including multi-region AWS Kubernetes cluster via Terraform and shell script for server backups.",
+    "skills": [
+      "Terraform",
+      "AWS",
+      "CI/CD",
+      "Docker",
+      "dbt",
+      "ETL"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "multi-region AWS Kubernetes cluster via Terraform",
+      "shell script for server backups"
+    ]
+  },
+  {
+    "candidate_id": "C086",
+    "resume_text": "Candidate with 4 years of technical experience across TypeScript, Node.js, REST APIs, ETL. Implemented core workflows and contributed to team deliverables, including responsive e-commerce checkout and REST API and Node.js form submission server.",
+    "skills": [
+      "TypeScript",
+      "Node.js",
+      "REST APIs",
+      "ETL"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "responsive e-commerce checkout and REST API",
+      "Node.js form submission server"
+    ]
+  },
+  {
+    "candidate_id": "C087",
+    "resume_text": "Candidate with 4 years of technical experience across Network Security, SIEM, Python, Incident Response, Vulnerability Assessment, Statistics, AWS, Data Visualization. Designed, validated, and deployed production-grade systems, including Python automated vulnerability assessment scanner and incident response triage automation playbook. Also delivered end-to-end customer churn prediction pipeline.",
+    "skills": [
+      "Network Security",
+      "SIEM",
+      "Python",
+      "Incident Response",
+      "Vulnerability Assessment",
+      "Statistics",
+      "AWS",
+      "Data Visualization",
+      "ML",
+      "SQL",
+      "Pandas"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "Python automated vulnerability assessment scanner",
+      "incident response triage automation playbook",
+      "end-to-end customer churn prediction pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C088",
+    "resume_text": "Candidate with 2 years of technical experience across Python, ETL, SQL, Spark, REST APIs, Statistics. Implemented core workflows and contributed to team deliverables, including Spark and Airflow streaming ETL data pipeline and daily batch aggregation job.",
+    "skills": [
+      "Python",
+      "ETL",
+      "SQL",
+      "Spark",
+      "REST APIs",
+      "Statistics"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "Spark and Airflow streaming ETL data pipeline",
+      "daily batch aggregation job"
+    ]
+  },
+  {
+    "candidate_id": "C089",
+    "resume_text": "Candidate with 1 years of technical experience across LangChain, NLP, Vector Search, PyTorch, Statistics. Implemented core workflows and contributed to team deliverables, including hybrid vector retrieval and citation evaluator and keyword FAQ matching prototype.",
+    "skills": [
+      "LangChain",
+      "NLP",
+      "Vector Search",
+      "PyTorch",
+      "Statistics"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "hybrid vector retrieval and citation evaluator",
+      "keyword FAQ matching prototype"
+    ]
+  },
+  {
+    "candidate_id": "C090",
+    "resume_text": "Candidate with 3 years of technical experience across SQL, Python, dbt, A/B Testing, Data Visualization, Vector Search, Docker, AWS. Designed, validated, and deployed production-grade systems, including dbt telemetry transformation models and lineage and interactive user journey funnel dashboard. Also delivered executive sales KPI dashboard in SQL and Python.",
+    "skills": [
+      "SQL",
+      "Python",
+      "dbt",
+      "A/B Testing",
+      "Data Visualization",
+      "Vector Search",
+      "Docker",
+      "AWS",
+      "Excel",
+      "Statistics"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "dbt telemetry transformation models and lineage",
+      "interactive user journey funnel dashboard",
+      "executive sales KPI dashboard in SQL and Python"
+    ]
+  },
+  {
+    "candidate_id": "C091",
+    "resume_text": "Candidate with 4 years of technical experience across ML, Pandas, SQL, PyTorch, TypeScript. Implemented core workflows and contributed to team deliverables, including credit fraud detection classifier with validation and tabular predictive modeling notebook.",
+    "skills": [
+      "ML",
+      "Pandas",
+      "SQL",
+      "PyTorch",
+      "TypeScript"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "credit fraud detection classifier with validation",
+      "tabular predictive modeling notebook"
+    ]
+  },
+  {
+    "candidate_id": "C092",
+    "resume_text": "Candidate with 3 years of technical experience across SQL, REST APIs, Incident Response, Data Visualization. Built prototype modules with partial coverage of role requirements, including JSON REST endpoint wrapper for reporting and internal CRUD web backend service.",
+    "skills": [
+      "SQL",
+      "REST APIs",
+      "Incident Response",
+      "Data Visualization"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "JSON REST endpoint wrapper for reporting",
+      "internal CRUD web backend service"
+    ]
+  },
+  {
+    "candidate_id": "C093",
+    "resume_text": "Candidate with 5 years of technical experience across ML, PyTorch, MLOps, FastAPI. Implemented core workflows and contributed to team deliverables, including low-latency PyTorch model serving API and batch model scoring script.",
+    "skills": [
+      "ML",
+      "PyTorch",
+      "MLOps",
+      "FastAPI"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "low-latency PyTorch model serving API",
+      "batch model scoring script"
+    ]
+  },
+  {
+    "candidate_id": "C094",
+    "resume_text": "Candidate with 1 years of technical experience across SQL, Data Visualization, Python, CI/CD, Incident Response. Implemented core workflows and contributed to team deliverables, including executive sales KPI dashboard in SQL and Python and CSV revenue trend workbook.",
+    "skills": [
+      "SQL",
+      "Data Visualization",
+      "Python",
+      "CI/CD",
+      "Incident Response"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "executive sales KPI dashboard in SQL and Python",
+      "CSV revenue trend workbook"
+    ]
+  },
+  {
+    "candidate_id": "C095",
+    "resume_text": "Candidate with 3 years of technical experience across Kubernetes, AWS, Terraform, Python, Vector Search. Built prototype modules with partial coverage of role requirements, including shell script for server backups and single-node Docker Compose deployment setup.",
+    "skills": [
+      "Kubernetes",
+      "AWS",
+      "Terraform",
+      "Python",
+      "Vector Search"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "shell script for server backups",
+      "single-node Docker Compose deployment setup"
+    ]
+  },
+  {
+    "candidate_id": "C096",
+    "resume_text": "Candidate with 3 years of technical experience across TypeScript, Node.js, SQL, Vulnerability Assessment, Network Security. Implemented core workflows and contributed to team deliverables, including full-stack Node.js analytics portal with SQL and Node.js form submission server.",
+    "skills": [
+      "TypeScript",
+      "Node.js",
+      "SQL",
+      "Vulnerability Assessment",
+      "Network Security"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "full-stack Node.js analytics portal with SQL",
+      "Node.js form submission server"
+    ]
+  },
+  {
+    "candidate_id": "C097",
+    "resume_text": "Candidate with 3 years of technical experience across SIEM, Network Security, Incident Response, Terraform. Implemented core workflows and contributed to team deliverables, including Python automated vulnerability assessment scanner and network port audit utility in Python. Transitioned across domains with mixed production depth.",
+    "skills": [
+      "SIEM",
+      "Network Security",
+      "Incident Response",
+      "Terraform"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "Python automated vulnerability assessment scanner",
+      "network port audit utility in Python"
+    ]
+  },
+  {
+    "candidate_id": "C098",
+    "resume_text": "Candidate with 2 years of technical experience across SQL, ETL, Airflow, FastAPI, Vector Search. Built prototype modules with partial coverage of role requirements, including scheduled Python CSV-to-SQL loader and daily batch aggregation job.",
+    "skills": [
+      "SQL",
+      "ETL",
+      "Airflow",
+      "FastAPI",
+      "Vector Search"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "scheduled Python CSV-to-SQL loader",
+      "daily batch aggregation job"
+    ]
+  },
+  {
+    "candidate_id": "C099",
+    "resume_text": "Candidate with 1 years of technical experience across NLP, PyTorch, Python, Terraform. Implemented core workflows and contributed to team deliverables, including LangChain RAG assistant with semantic vector search and keyword FAQ matching prototype.",
+    "skills": [
+      "NLP",
+      "PyTorch",
+      "Python",
+      "Terraform"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "LangChain RAG assistant with semantic vector search",
+      "keyword FAQ matching prototype"
+    ]
+  },
+  {
+    "candidate_id": "C100",
+    "resume_text": "Candidate with 2 years of technical experience across A/B Testing, Data Visualization, dbt, React. Implemented core workflows and contributed to team deliverables, including product A/B experimentation metrics layer and ad-hoc SQL funnel conversion query.",
+    "skills": [
+      "A/B Testing",
+      "Data Visualization",
+      "dbt",
+      "React"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "product A/B experimentation metrics layer",
+      "ad-hoc SQL funnel conversion query"
+    ]
+  },
+  {
+    "candidate_id": "C101",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across ML, Python, FastAPI, LangChain. Completed introductory coursework and small-scale utility tasks, including exploratory data analysis on retail transactions and basic spreadsheet summary script.",
+    "skills": [
+      "ML",
+      "Python",
+      "FastAPI",
+      "LangChain"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "exploratory data analysis on retail transactions",
+      "basic spreadsheet summary script"
+    ]
+  },
+  {
+    "candidate_id": "C102",
+    "resume_text": "Candidate with 3 years of technical experience across REST APIs, SQL, FastAPI, Python, Node.js. Implemented core workflows and contributed to team deliverables, including distributed async worker and REST API gateway and JSON REST endpoint wrapper for reporting.",
+    "skills": [
+      "REST APIs",
+      "SQL",
+      "FastAPI",
+      "Python",
+      "Node.js"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "distributed async worker and REST API gateway",
+      "JSON REST endpoint wrapper for reporting"
+    ]
+  },
+  {
+    "candidate_id": "C103",
+    "resume_text": "Candidate with 4 years of technical experience across Docker, ML, CI/CD, Kubernetes. Built prototype modules with partial coverage of role requirements, including offline PyTorch image classifier prototype and batch model scoring script.",
+    "skills": [
+      "Docker",
+      "ML",
+      "CI/CD",
+      "Kubernetes"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "offline PyTorch image classifier prototype",
+      "batch model scoring script"
+    ]
+  },
+  {
+    "candidate_id": "C104",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Python, Statistics, Kubernetes, ML. Completed introductory coursework and small-scale utility tasks, including SQL reporting queries for inventory and manual text formatting utility.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Kubernetes",
+      "ML"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "SQL reporting queries for inventory",
+      "manual text formatting utility"
+    ]
+  },
+  {
+    "candidate_id": "C105",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across AWS, CI/CD, Terraform, Kubernetes, Network Security, Vector Search. Implemented core workflows and contributed to team deliverables, including container observability and autoscaling stack and shell script for server backups.",
+    "skills": [
+      "AWS",
+      "CI/CD",
+      "Terraform",
+      "Kubernetes",
+      "Network Security",
+      "Vector Search"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "container observability and autoscaling stack",
+      "shell script for server backups"
+    ]
+  },
+  {
+    "candidate_id": "C106",
+    "resume_text": "Candidate with 3 years of technical experience across React, Node.js, TypeScript, Excel, Data Visualization. Built prototype modules with partial coverage of role requirements, including Node.js form submission server and React single-page dashboard frontend.",
+    "skills": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "Excel",
+      "Data Visualization"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "Node.js form submission server",
+      "React single-page dashboard frontend"
+    ]
+  },
+  {
+    "candidate_id": "C107",
+    "resume_text": "Candidate with 2 years of technical experience across Python, Vector Search, AWS. Completed introductory coursework and small-scale utility tasks, including network port audit utility in Python and blog CMS template setup.",
+    "skills": [
+      "Python",
+      "Vector Search",
+      "AWS"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "network port audit utility in Python",
+      "blog CMS template setup"
+    ]
+  },
+  {
+    "candidate_id": "C108",
+    "resume_text": "Candidate with 2 years of technical experience across Python, Spark, Airflow, MLOps. Implemented core workflows and contributed to team deliverables, including cloud lakehouse warehouse migration workflow and daily batch aggregation job.",
+    "skills": [
+      "Python",
+      "Spark",
+      "Airflow",
+      "MLOps"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "cloud lakehouse warehouse migration workflow",
+      "daily batch aggregation job"
+    ]
+  },
+  {
+    "candidate_id": "C109",
+    "resume_text": "Candidate with 2 years of technical experience across PyTorch, Python, NLP, REST APIs, Spark. Built prototype modules with partial coverage of role requirements, including keyword FAQ matching prototype and basic sentiment polarity script.",
+    "skills": [
+      "PyTorch",
+      "Python",
+      "NLP",
+      "REST APIs",
+      "Spark"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "keyword FAQ matching prototype",
+      "basic sentiment polarity script"
+    ]
+  },
+  {
+    "candidate_id": "C110",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Python, A/B Testing, Node.js, Vulnerability Assessment. Completed introductory coursework and small-scale utility tasks, including ad-hoc SQL funnel conversion query and network packet capture test.",
+    "skills": [
+      "Python",
+      "A/B Testing",
+      "Node.js",
+      "Vulnerability Assessment"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "ad-hoc SQL funnel conversion query",
+      "network packet capture test"
+    ]
+  },
+  {
+    "candidate_id": "C111",
+    "resume_text": "Candidate with 3 years of technical experience across ML, SQL, Pandas, Kubernetes, React. Built prototype modules with partial coverage of role requirements, including tabular predictive modeling notebook and exploratory data analysis on retail transactions.",
+    "skills": [
+      "ML",
+      "SQL",
+      "Pandas",
+      "Kubernetes",
+      "React"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "tabular predictive modeling notebook",
+      "exploratory data analysis on retail transactions"
+    ]
+  },
+  {
+    "candidate_id": "C112",
+    "resume_text": "Candidate with 1 years of technical experience across SQL, Vector Search, CI/CD. Completed introductory coursework and small-scale utility tasks, including internal CRUD web backend service and command-line file organizer script. Transitioned across domains with mixed production depth.",
+    "skills": [
+      "SQL",
+      "Vector Search",
+      "CI/CD"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "internal CRUD web backend service",
+      "command-line file organizer script"
+    ]
+  },
+  {
+    "candidate_id": "C113",
+    "resume_text": "Candidate with 1 years of technical experience across PyTorch, Kubernetes, Network Security, React. Background focused on unrelated tooling and non-target workflows, including static HTML portfolio webpage.",
+    "skills": [
+      "PyTorch",
+      "Kubernetes",
+      "Network Security",
+      "React"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "static HTML portfolio webpage"
+    ]
+  },
+  {
+    "candidate_id": "C114",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across SQL, Python, LangChain, Incident Response. Built prototype modules with partial coverage of role requirements, including SQL reporting queries for inventory and CSV revenue trend workbook.",
+    "skills": [
+      "SQL",
+      "Python",
+      "LangChain",
+      "Incident Response"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "SQL reporting queries for inventory",
+      "CSV revenue trend workbook"
+    ]
+  },
+  {
+    "candidate_id": "C115",
+    "resume_text": "Candidate with 2 years of technical experience across Docker, REST APIs, Pandas. Completed introductory coursework and small-scale utility tasks, including shell script for server backups and desktop spreadsheet macro.",
+    "skills": [
+      "Docker",
+      "REST APIs",
+      "Pandas"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "shell script for server backups",
+      "desktop spreadsheet macro"
+    ]
+  },
+  {
+    "candidate_id": "C116",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Node.js, AWS, Pandas, MLOps. Background focused on unrelated tooling and non-target workflows, including offline data cleaning script.",
+    "skills": [
+      "Node.js",
+      "AWS",
+      "Pandas",
+      "MLOps"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "offline data cleaning script"
+    ]
+  },
+  {
+    "candidate_id": "C117",
+    "resume_text": "Candidate with 6 years of technical experience across Python, ML, Statistics, SQL, Pandas, Data Visualization, MLOps. Designed, validated, and deployed production-grade systems, including credit fraud detection classifier with validation and statistical A/B testing experimentation suite. Also delivered executive sales KPI dashboard in SQL and Python.",
+    "skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas",
+      "Data Visualization",
+      "MLOps",
+      "Excel"
+    ],
+    "experience_years": 6,
+    "projects": [
+      "credit fraud detection classifier with validation",
+      "statistical A/B testing experimentation suite",
+      "executive sales KPI dashboard in SQL and Python",
+      "customer cohort retention and funnel analysis"
+    ]
+  },
+  {
+    "candidate_id": "C118",
+    "resume_text": "Candidate with 6 years of technical experience across Python, FastAPI, SQL, Docker, REST APIs, Network Security, NLP, React. Designed, validated, and deployed production-grade systems, including distributed async worker and REST API gateway and PostgreSQL-backed order processing service. Also delivered TypeScript React SaaS collaboration platform.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs",
+      "Network Security",
+      "NLP",
+      "React",
+      "TypeScript",
+      "Node.js"
+    ],
+    "experience_years": 6,
+    "projects": [
+      "distributed async worker and REST API gateway",
+      "PostgreSQL-backed order processing service",
+      "TypeScript React SaaS collaboration platform",
+      "full-stack Node.js analytics portal with SQL"
+    ]
+  },
+  {
+    "candidate_id": "C119",
+    "resume_text": "Candidate with 4 years of technical experience across ML, MLOps, Docker, Pandas. Implemented core workflows and contributed to team deliverables, including CI-driven feature store and MLOps pipeline and batch model scoring script. Contributed to keyword FAQ matching prototype.",
+    "skills": [
+      "ML",
+      "MLOps",
+      "Docker",
+      "Pandas",
+      "Python",
+      "PyTorch",
+      "NLP"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "CI-driven feature store and MLOps pipeline",
+      "batch model scoring script",
+      "keyword FAQ matching prototype"
+    ]
+  },
+  {
+    "candidate_id": "C120",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Statistics, Python, Excel, A/B Testing, FastAPI. Implemented core workflows and contributed to team deliverables, including automated weekly marketing performance report and SQL reporting queries for inventory. Contributed to ad-hoc SQL funnel conversion query.",
+    "skills": [
+      "Statistics",
+      "Python",
+      "Excel",
+      "A/B Testing",
+      "FastAPI",
+      "SQL",
+      "dbt"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "automated weekly marketing performance report",
+      "SQL reporting queries for inventory",
+      "ad-hoc SQL funnel conversion query"
+    ]
+  },
+  {
+    "candidate_id": "C121",
+    "resume_text": "Candidate with 4 years of technical experience across Terraform, Docker, Kubernetes, PyTorch, ML. Built prototype modules with partial coverage of role requirements, including shell script for server backups and single-node Docker Compose deployment setup. Cross-functional experience with partial deployment ownership. Assisted with internal CRUD web backend service.",
+    "skills": [
+      "Terraform",
+      "Docker",
+      "Kubernetes",
+      "PyTorch",
+      "ML",
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "shell script for server backups",
+      "single-node Docker Compose deployment setup",
+      "internal CRUD web backend service"
+    ]
+  },
+  {
+    "candidate_id": "C122",
+    "resume_text": "Candidate with 1 years of technical experience across REST APIs, SQL, A/B Testing, Excel. Completed introductory coursework and small-scale utility tasks, including React single-page dashboard frontend and offline data cleaning script.",
+    "skills": [
+      "REST APIs",
+      "SQL",
+      "A/B Testing",
+      "Excel"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "React single-page dashboard frontend",
+      "offline data cleaning script"
+    ]
+  },
+  {
+    "candidate_id": "C123",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Incident Response, SQL, CI/CD, Docker. Background focused on unrelated tooling and non-target workflows, including blog CMS template setup.",
+    "skills": [
+      "Incident Response",
+      "SQL",
+      "CI/CD",
+      "Docker"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "blog CMS template setup"
+    ]
+  },
+  {
+    "candidate_id": "C124",
+    "resume_text": "Candidate with 5 years of technical experience across Python, SQL, Spark, Airflow, ETL, Vulnerability Assessment, PyTorch, AWS. Designed, validated, and deployed production-grade systems, including Spark and Airflow streaming ETL data pipeline and cloud lakehouse warehouse migration workflow. Also delivered end-to-end customer churn prediction pipeline.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "ETL",
+      "Vulnerability Assessment",
+      "PyTorch",
+      "AWS",
+      "ML",
+      "Statistics",
+      "Pandas"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "Spark and Airflow streaming ETL data pipeline",
+      "cloud lakehouse warehouse migration workflow",
+      "end-to-end customer churn prediction pipeline",
+      "credit fraud detection classifier with validation"
+    ]
+  },
+  {
+    "candidate_id": "C125",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Python, PyTorch, NLP, LangChain, Vector Search, ETL, Network Security. Designed, validated, and deployed production-grade systems, including PyTorch domain text classification pipeline and hybrid vector retrieval and citation evaluator.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "NLP",
+      "LangChain",
+      "Vector Search",
+      "ETL",
+      "Network Security"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "PyTorch domain text classification pipeline",
+      "hybrid vector retrieval and citation evaluator"
+    ]
+  },
+  {
+    "candidate_id": "C126",
+    "resume_text": "Candidate with 3 years of technical experience across dbt, Data Visualization, A/B Testing, Statistics. Implemented core workflows and contributed to team deliverables, including dbt telemetry transformation models and lineage and ad-hoc SQL funnel conversion query. Contributed to CSV revenue trend workbook.",
+    "skills": [
+      "dbt",
+      "Data Visualization",
+      "A/B Testing",
+      "Statistics",
+      "SQL",
+      "Python",
+      "Excel"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "dbt telemetry transformation models and lineage",
+      "ad-hoc SQL funnel conversion query",
+      "CSV revenue trend workbook"
+    ]
+  },
+  {
+    "candidate_id": "C127",
+    "resume_text": "Candidate with 3 years of technical experience across ML, Python, Statistics, Pandas, Node.js, FastAPI. Implemented core workflows and contributed to team deliverables, including statistical A/B testing experimentation suite and exploratory data analysis on retail transactions. Contributed to CSV revenue trend workbook.",
+    "skills": [
+      "ML",
+      "Python",
+      "Statistics",
+      "Pandas",
+      "Node.js",
+      "FastAPI",
+      "SQL",
+      "Excel"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "statistical A/B testing experimentation suite",
+      "exploratory data analysis on retail transactions",
+      "CSV revenue trend workbook"
+    ]
+  },
+  {
+    "candidate_id": "C128",
+    "resume_text": "Candidate with 3 years of technical experience across SQL, REST APIs, FastAPI, Node.js, Terraform. Built prototype modules with partial coverage of role requirements, including JSON REST endpoint wrapper for reporting and internal CRUD web backend service. Assisted with React single-page dashboard frontend.",
+    "skills": [
+      "SQL",
+      "REST APIs",
+      "FastAPI",
+      "Node.js",
+      "Terraform",
+      "TypeScript",
+      "React"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "JSON REST endpoint wrapper for reporting",
+      "internal CRUD web backend service",
+      "React single-page dashboard frontend"
+    ]
+  },
+  {
+    "candidate_id": "C129",
+    "resume_text": "Candidate with 1 years of technical experience across MLOps, ML, Pandas, AWS. Completed introductory coursework and small-scale utility tasks, including batch model scoring script and static HTML portfolio webpage.",
+    "skills": [
+      "MLOps",
+      "ML",
+      "Pandas",
+      "AWS"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "batch model scoring script",
+      "static HTML portfolio webpage"
+    ]
+  },
+  {
+    "candidate_id": "C130",
+    "resume_text": "Candidate with 2 years of technical experience across Vulnerability Assessment, Incident Response, FastAPI. Background focused on unrelated tooling and non-target workflows, including manual text formatting utility.",
+    "skills": [
+      "Vulnerability Assessment",
+      "Incident Response",
+      "FastAPI"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "manual text formatting utility"
+    ]
+  },
+  {
+    "candidate_id": "C131",
+    "resume_text": "Candidate with 7 years of technical experience across AWS, Docker, Kubernetes, Terraform, CI/CD, ETL, Node.js. Designed, validated, and deployed production-grade systems, including container observability and autoscaling stack and multi-region AWS Kubernetes cluster via Terraform. Also delivered containerized FastAPI microservice architecture.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "ETL",
+      "Node.js",
+      "Python",
+      "FastAPI",
+      "SQL",
+      "REST APIs"
+    ],
+    "experience_years": 7,
+    "projects": [
+      "container observability and autoscaling stack",
+      "multi-region AWS Kubernetes cluster via Terraform",
+      "containerized FastAPI microservice architecture",
+      "distributed async worker and REST API gateway"
+    ]
+  },
+  {
+    "candidate_id": "C132",
+    "resume_text": "Candidate with 7 years of technical experience across TypeScript, React, Node.js, SQL, REST APIs, Network Security, Statistics, Pandas. Designed, validated, and deployed production-grade systems, including full-stack Node.js analytics portal with SQL and responsive e-commerce checkout and REST API. Also delivered containerized FastAPI microservice architecture.",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Network Security",
+      "Statistics",
+      "Pandas",
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "experience_years": 7,
+    "projects": [
+      "full-stack Node.js analytics portal with SQL",
+      "responsive e-commerce checkout and REST API",
+      "containerized FastAPI microservice architecture",
+      "distributed async worker and REST API gateway"
+    ]
+  },
+  {
+    "candidate_id": "C133",
+    "resume_text": "Candidate with 2 years of technical experience across Incident Response, Vulnerability Assessment, SIEM, Pandas. Implemented core workflows and contributed to team deliverables, including Python automated vulnerability assessment scanner and network port audit utility in Python. Contributed to tabular predictive modeling notebook.",
+    "skills": [
+      "Incident Response",
+      "Vulnerability Assessment",
+      "SIEM",
+      "Pandas",
+      "Python",
+      "ML",
+      "Statistics"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "Python automated vulnerability assessment scanner",
+      "network port audit utility in Python",
+      "tabular predictive modeling notebook"
+    ]
+  },
+  {
+    "candidate_id": "C134",
+    "resume_text": "Candidate with 3 years of technical experience across Python, Spark, SQL, A/B Testing. Implemented core workflows and contributed to team deliverables, including automated schema and data quality validation suite and scheduled Python CSV-to-SQL loader. Cross-functional experience with partial deployment ownership. Contributed to tabular predictive modeling notebook.",
+    "skills": [
+      "Python",
+      "Spark",
+      "SQL",
+      "A/B Testing",
+      "ML",
+      "Statistics"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "automated schema and data quality validation suite",
+      "scheduled Python CSV-to-SQL loader",
+      "tabular predictive modeling notebook"
+    ]
+  },
+  {
+    "candidate_id": "C135",
+    "resume_text": "Candidate with 1 years of technical experience across PyTorch, Vector Search, dbt, Incident Response. Built prototype modules with partial coverage of role requirements, including basic sentiment polarity script and keyword FAQ matching prototype. Assisted with offline PyTorch image classifier prototype.",
+    "skills": [
+      "PyTorch",
+      "Vector Search",
+      "dbt",
+      "Incident Response",
+      "Python",
+      "ML",
+      "Docker"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "basic sentiment polarity script",
+      "keyword FAQ matching prototype",
+      "offline PyTorch image classifier prototype"
+    ]
+  },
+  {
+    "candidate_id": "C136",
+    "resume_text": "Candidate with 1 years of technical experience across Data Visualization, AWS, PyTorch. Completed introductory coursework and small-scale utility tasks, including weekly retention chart script and network packet capture test.",
+    "skills": [
+      "Data Visualization",
+      "AWS",
+      "PyTorch"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "weekly retention chart script",
+      "network packet capture test"
+    ]
+  },
+  {
+    "candidate_id": "C137",
+    "resume_text": "Candidate with 1 years of technical experience across ML, Airflow, dbt, React. Background focused on unrelated tooling and non-target workflows, including basic spreadsheet summary script.",
+    "skills": [
+      "ML",
+      "Airflow",
+      "dbt",
+      "React"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "basic spreadsheet summary script"
+    ]
+  },
+  {
+    "candidate_id": "C138",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Python, FastAPI, SQL, Docker, REST APIs, AWS, LangChain, ML. Designed, validated, and deployed production-grade systems, including PostgreSQL-backed order processing service and containerized FastAPI microservice architecture.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs",
+      "AWS",
+      "LangChain",
+      "ML"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "PostgreSQL-backed order processing service",
+      "containerized FastAPI microservice architecture"
+    ]
+  },
+  {
+    "candidate_id": "C139",
+    "resume_text": "Candidate with 5 years of technical experience across Python, PyTorch, ML, Docker, MLOps, Statistics, NLP. Designed, validated, and deployed production-grade systems, including neural recommendation ranking system in Docker and low-latency PyTorch model serving API. Also delivered LangChain RAG assistant with semantic vector search.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "ML",
+      "Docker",
+      "MLOps",
+      "Statistics",
+      "NLP",
+      "LangChain",
+      "Vector Search"
+    ],
+    "experience_years": 5,
+    "projects": [
+      "neural recommendation ranking system in Docker",
+      "low-latency PyTorch model serving API",
+      "LangChain RAG assistant with semantic vector search",
+      "PyTorch domain text classification pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C140",
+    "resume_text": "Candidate with 2 years of technical experience across Python, Statistics, Data Visualization, Excel, Incident Response, MLOps. Implemented core workflows and contributed to team deliverables, including automated weekly marketing performance report and CSV revenue trend workbook. Contributed to ad-hoc SQL funnel conversion query.",
+    "skills": [
+      "Python",
+      "Statistics",
+      "Data Visualization",
+      "Excel",
+      "Incident Response",
+      "MLOps",
+      "SQL",
+      "dbt"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "automated weekly marketing performance report",
+      "CSV revenue trend workbook",
+      "ad-hoc SQL funnel conversion query"
+    ]
+  },
+  {
+    "candidate_id": "C141",
+    "resume_text": "Candidate with 4 years of technical experience across CI/CD, Terraform, AWS, Kubernetes, PyTorch, dbt. Implemented core workflows and contributed to team deliverables, including container observability and autoscaling stack and single-node Docker Compose deployment setup. Contributed to internal CRUD web backend service.",
+    "skills": [
+      "CI/CD",
+      "Terraform",
+      "AWS",
+      "Kubernetes",
+      "PyTorch",
+      "dbt",
+      "Python",
+      "FastAPI",
+      "SQL"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "container observability and autoscaling stack",
+      "single-node Docker Compose deployment setup",
+      "internal CRUD web backend service"
+    ]
+  },
+  {
+    "candidate_id": "C142",
+    "resume_text": "Candidate with 1 years of technical experience across TypeScript, REST APIs, Statistics, Spark. Built prototype modules with partial coverage of role requirements, including Node.js form submission server and React single-page dashboard frontend. Cross-functional experience with partial deployment ownership.",
+    "skills": [
+      "TypeScript",
+      "REST APIs",
+      "Statistics",
+      "Spark"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "Node.js form submission server",
+      "React single-page dashboard frontend"
+    ]
+  },
+  {
+    "candidate_id": "C143",
+    "resume_text": "Candidate with 2 years of technical experience across Vulnerability Assessment, Network Security, REST APIs, Terraform. Completed introductory coursework and small-scale utility tasks, including network port audit utility in Python and blog CMS template setup.",
+    "skills": [
+      "Vulnerability Assessment",
+      "Network Security",
+      "REST APIs",
+      "Terraform"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "network port audit utility in Python",
+      "blog CMS template setup"
+    ]
+  },
+  {
+    "candidate_id": "C144",
+    "resume_text": "Candidate with 0 years (entry-level) of technical experience across Vulnerability Assessment, Node.js, Pandas. Background focused on unrelated tooling and non-target workflows, including static landing page design.",
+    "skills": [
+      "Vulnerability Assessment",
+      "Node.js",
+      "Pandas"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "static landing page design"
+    ]
+  },
+  {
+    "candidate_id": "C145",
+    "resume_text": "Candidate with 4 years of applied data science experience using Python, ML, Statistics, SQL, and Pandas. Built production customer churn prediction model and A/B experimentation analytics engine.",
+    "skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "customer churn prediction model",
+      "A/B experimentation analytics engine"
+    ]
+  },
+  {
+    "candidate_id": "C146",
+    "resume_text": "Candidate with 4 years of data science work in Python, ML, Statistics, SQL, and Pandas. Deployed fraud detection scoring pipeline and customer churn prediction model in production.",
+    "skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "fraud detection scoring pipeline",
+      "customer churn prediction model"
+    ]
+  },
+  {
+    "candidate_id": "C147",
+    "resume_text": "Candidate with 2 years of backend scripting using Python, SQL, and REST APIs. Built internal CRUD web backend service but lacks Docker and FastAPI production scale.",
+    "skills": [
+      "Python",
+      "SQL",
+      "REST APIs"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "internal CRUD web backend service"
+    ]
+  },
+  {
+    "candidate_id": "C148",
+    "resume_text": "Candidate with 2 years of backend development with Python, SQL, and REST APIs. Delivered JSON REST endpoint wrapper for reporting without Docker or FastAPI experience.",
+    "skills": [
+      "Python",
+      "SQL",
+      "REST APIs"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "JSON REST endpoint wrapper for reporting"
+    ]
+  },
+  {
+    "candidate_id": "C149",
+    "resume_text": "Candidate with 1 year of spreadsheet and basic BI work using Excel and SQL. Created static HTML portfolio webpage and basic revenue charts.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "static HTML portfolio webpage"
+    ]
+  },
+  {
+    "candidate_id": "C150",
+    "resume_text": "Candidate with 1 year of reporting experience using Excel and Data Visualization. Maintained static HTML portfolio webpage and CSV summary sheets.",
+    "skills": [
+      "Excel",
+      "Data Visualization"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "static HTML portfolio webpage"
+    ]
+  },
+  {
+    "candidate_id": "C151",
+    "resume_text": "Candidate with 3 years of data engineering experience in Python, SQL, Spark, Airflow, and ETL. Built streaming ETL data pipeline and automated data quality framework.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "ETL"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "streaming ETL data pipeline",
+      "automated data quality framework"
+    ]
+  },
+  {
+    "candidate_id": "C152",
+    "resume_text": "Candidate with 3 years of data platform engineering with Python, SQL, Spark, Airflow, and ETL. Led cloud data warehouse migration and streaming ETL data pipeline.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "ETL"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "cloud data warehouse migration",
+      "streaming ETL data pipeline"
+    ]
+  },
+  {
+    "candidate_id": "C153",
+    "resume_text": "Candidate with 2 years of cloud operations using AWS, Docker, and CI/CD. Managed single-node Docker Compose deployment setup without Kubernetes or Terraform.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "single-node Docker Compose deployment setup"
+    ]
+  },
+  {
+    "candidate_id": "C154",
+    "resume_text": "Candidate with 2 years of infrastructure support using AWS, Docker, and CI/CD. Automated server deployments via shell scripts, lacking Kubernetes and Terraform.",
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD"
+    ],
+    "experience_years": 2,
+    "projects": [
+      "shell script for server backups"
+    ]
+  },
+  {
+    "candidate_id": "C155",
+    "resume_text": "Candidate with 4 years of full stack engineering in TypeScript, React, Node.js, SQL, and REST APIs. Built SaaS team collaboration web app and interactive analytics web portal.",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs"
+    ],
+    "experience_years": 4,
+    "projects": [
+      "SaaS team collaboration web app",
+      "interactive analytics web portal"
+    ]
+  },
+  {
+    "candidate_id": "C156",
+    "resume_text": "Candidate with 1 year of frontend UI styling experience using React and TypeScript. Built brochure landing pages with no security or SIEM background.",
+    "skills": [
+      "React",
+      "TypeScript"
+    ],
+    "experience_years": 1,
+    "projects": [
+      "static landing page design"
+    ]
+  },
+  {
+    "candidate_id": "C157",
+    "resume_text": "Candidate with 0 years (entry-level) of industry experience but strong academic mastery of SQL, Python, Excel, Data Visualization, and Statistics. Built executive sales KPI reporting dashboard and cohort retention analysis.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "experience_years": 0,
+    "projects": [
+      "sales KPI reporting dashboard",
+      "cohort retention analysis"
+    ]
+  },
+  {
+    "candidate_id": "C158",
+    "resume_text": "Candidate with applied Python, ML, Statistics, and SQL experience building customer churn prediction model.",
+    "skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL"
+    ],
+    "experience_years": null,
+    "projects": [
+      "customer churn prediction model"
+    ]
+  },
+  {
+    "candidate_id": "C159",
+    "resume_text": "Candidate with 3 years of backend web development experience delivering APIs and services.",
+    "skills": [],
+    "experience_years": 3,
+    "projects": [
+      "scalable microservice backend"
+    ]
+  },
+  {
+    "candidate_id": "C160",
+    "resume_text": "",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "ML",
+      "Docker"
+    ],
+    "experience_years": 3,
+    "projects": [
+      "real-time neural model serving"
+    ]
+  }
+]

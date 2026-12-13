@@ -1,0 +1,143 @@
+{
+  "model": "HireDecisionFFN",
+  "architecture": "Linear(4,32)->ReLU->Dropout(0.15)->Linear(32,16)->ReLU->Linear(16,3)",
+  "features": [
+    "problem_solving",
+    "communication",
+    "technical_depth",
+    "fit_probability"
+  ],
+  "train_rows_total": 280,
+  "inner_train_rows": 223,
+  "inner_val_rows": 57,
+  "test_rows": 70,
+  "train_class_counts": {
+    "Hire": 94,
+    "Hold": 93,
+    "Reject": 93
+  },
+  "test_class_counts": {
+    "Hold": 24,
+    "Hire": 23,
+    "Reject": 23
+  },
+  "early_stopping": {
+    "best_epoch": 368,
+    "best_val_loss": 0.127036,
+    "patience": 30,
+    "inner_train_val_candidate_overlap": 0
+  },
+  "artifacts": {
+    "model_path": "C:\\Users\\NISHKA\\OneDrive\\Desktop\\HireMind\\artifacts\\ffn_decision.pt",
+    "scaler_path": "C:\\Users\\NISHKA\\OneDrive\\Desktop\\HireMind\\artifacts\\ffn_scaler.joblib"
+  },
+  "test_evaluation": {
+    "pytorch_ffn": {
+      "accuracy": 0.9714,
+      "macro_precision": 0.9716,
+      "macro_recall": 0.9716,
+      "macro_f1": 0.9716,
+      "weighted_f1": 0.9714,
+      "per_class": {
+        "Hire": {
+          "precision": 0.9565,
+          "recall": 0.9565,
+          "f1_score": 0.9565,
+          "support": 23
+        },
+        "Hold": {
+          "precision": 0.9583,
+          "recall": 0.9583,
+          "f1_score": 0.9583,
+          "support": 24
+        },
+        "Reject": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 23
+        }
+      },
+      "confusion_matrix_labels": [
+        "Hire",
+        "Hold",
+        "Reject"
+      ],
+      "confusion_matrix": [
+        [
+          22,
+          1,
+          0
+        ],
+        [
+          1,
+          23,
+          0
+        ],
+        [
+          0,
+          0,
+          23
+        ]
+      ],
+      "avg_latency_ms_per_sample": 0.028152,
+      "peak_memory_kb": 9.308,
+      "param_memory_bytes": 2956,
+      "artifact_size_bytes": 7032,
+      "measurement_method": "time.perf_counter() averaged over 200x70 predictions under torch.no_grad(); tracemalloc peak memory + model parameter bytes"
+    },
+    "interview_score_baseline": {
+      "accuracy": 0.8143,
+      "macro_precision": 0.8253,
+      "macro_recall": 0.8164,
+      "macro_f1": 0.8121,
+      "weighted_f1": 0.8106,
+      "per_class": {
+        "Hire": {
+          "precision": 0.9474,
+          "recall": 0.7826,
+          "f1_score": 0.8571,
+          "support": 23
+        },
+        "Hold": {
+          "precision": 0.7619,
+          "recall": 0.6667,
+          "f1_score": 0.7111,
+          "support": 24
+        },
+        "Reject": {
+          "precision": 0.7667,
+          "recall": 1.0,
+          "f1_score": 0.8679,
+          "support": 23
+        }
+      },
+      "confusion_matrix_labels": [
+        "Hire",
+        "Hold",
+        "Reject"
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          5,
+          0
+        ],
+        [
+          1,
+          16,
+          7
+        ],
+        [
+          0,
+          0,
+          23
+        ]
+      ],
+      "avg_latency_ms_per_sample": 0.059236,
+      "peak_memory_kb": 1.211,
+      "artifact_size_bytes": 0,
+      "measurement_method": "time.perf_counter() averaged over 200x70 predictions; tracemalloc peak traced memory"
+    }
+  }
+}

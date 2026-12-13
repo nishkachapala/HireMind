@@ -1,0 +1,1160 @@
+{
+  "generated_at_utc": "2026-12-06T15:58:54.566165+00:00",
+  "generation_method": "Deterministic Python synthetic generator (src/data_gen.py, seed=42) using domain-authored role templates and local Hugging Face embeddings (sentence-transformers/all-MiniLM-L6-v2) for project_similarity.",
+  "fit_probability_status": "provisional_day1_pending_day2_oof_lr \u2014 Day 2 will replace training fit_probability values with 5-fold StratifiedGroupKFold(groups=candidate_id) out-of-fold Logistic Regression predictions before FFN training.",
+  "labelling_method": {
+    "fit_train.csv": "Composite weighted function of skill_match_ratio, normalized experience_gap, and all-MiniLM-L6-v2 project_similarity plus Gaussian boundary noise.",
+    "interview_feedback.csv": "Jointly determined from simulated interview scores (1-5) and fit strength, including cross-signal Hold/borderline cases.",
+    "eval_cases.json": "Manually authored expected decisions and justifications created prior to model/system execution."
+  },
+  "record_counts": {
+    "candidates": 160,
+    "job_roles": 10,
+    "fit_train_rows": 350,
+    "fit_train_class_counts": {
+      "Strong Fit": 70,
+      "Moderate Fit": 70,
+      "Borderline": 70,
+      "Weak Fit": 70,
+      "Mismatch": 70
+    },
+    "fit_train_split_counts": {
+      "train": {
+        "Strong Fit": 56,
+        "Moderate Fit": 56,
+        "Borderline": 56,
+        "Weak Fit": 56,
+        "Mismatch": 56
+      },
+      "test": {
+        "Strong Fit": 14,
+        "Moderate Fit": 14,
+        "Borderline": 14,
+        "Weak Fit": 14,
+        "Mismatch": 14
+      }
+    },
+    "interview_feedback_rows": 350,
+    "interview_decision_counts": {
+      "Hire": 117,
+      "Hold": 117,
+      "Reject": 116
+    },
+    "interview_split_counts": {
+      "train": {
+        "Hire": 94,
+        "Hold": 93,
+        "Reject": 93
+      },
+      "test": {
+        "Hold": 24,
+        "Hire": 23,
+        "Reject": 23
+      }
+    },
+    "eval_cases": 16,
+    "similar_groups": {
+      "G1": 2,
+      "G2": 2,
+      "G3": 2,
+      "G4": 2,
+      "G5": 2
+    }
+  },
+  "special_and_noisy_records": {
+    "zero_experience_candidate_ids": [
+      "C015",
+      "C029",
+      "C040",
+      "C045",
+      "C052",
+      "C054",
+      "C057",
+      "C060",
+      "C066",
+      "C075",
+      "C101",
+      "C104",
+      "C105",
+      "C110",
+      "C114",
+      "C116",
+      "C123",
+      "C125",
+      "C138",
+      "C144",
+      "C157"
+    ],
+    "missing_info_candidate_ids": {
+      "null_experience_years": [
+        "C158"
+      ],
+      "empty_skills": [
+        "C159"
+      ],
+      "empty_resume_text": [
+        "C160"
+      ]
+    },
+    "noisy_candidate_ids": [
+      "C011",
+      "C024",
+      "C037",
+      "C053",
+      "C068",
+      "C082",
+      "C097",
+      "C112",
+      "C121",
+      "C134",
+      "C142"
+    ],
+    "borderline_candidate_ids": [
+      "C023",
+      "C026",
+      "C029",
+      "C031",
+      "C034",
+      "C037",
+      "C040",
+      "C042",
+      "C045",
+      "C048",
+      "C092",
+      "C095",
+      "C098",
+      "C103",
+      "C106",
+      "C109",
+      "C111",
+      "C114",
+      "C121",
+      "C128",
+      "C135",
+      "C142",
+      "C147",
+      "C148",
+      "C153",
+      "C154"
+    ],
+    "fit_train_noisy_or_borderline_rows": [
+      {
+        "row_index": 1,
+        "candidate_id": "C090",
+        "job_id": "J004",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 3,
+        "candidate_id": "C059",
+        "job_id": "J009",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 10,
+        "candidate_id": "C073",
+        "job_id": "J009",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 11,
+        "candidate_id": "C007",
+        "job_id": "J007",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 12,
+        "candidate_id": "C010",
+        "job_id": "J010",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 16,
+        "candidate_id": "C004",
+        "job_id": "J004",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 18,
+        "candidate_id": "C061",
+        "job_id": "J001",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 20,
+        "candidate_id": "C084",
+        "job_id": "J010",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 27,
+        "candidate_id": "C021",
+        "job_id": "J001",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 28,
+        "candidate_id": "C018",
+        "job_id": "J001",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 31,
+        "candidate_id": "C008",
+        "job_id": "J008",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 34,
+        "candidate_id": "C072",
+        "job_id": "J002",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 49,
+        "candidate_id": "C076",
+        "job_id": "J002",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 50,
+        "candidate_id": "C007",
+        "job_id": "J001",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 52,
+        "candidate_id": "C081",
+        "job_id": "J004",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 56,
+        "candidate_id": "C022",
+        "job_id": "J002",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 61,
+        "candidate_id": "C056",
+        "job_id": "J004",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 62,
+        "candidate_id": "C076",
+        "job_id": "J004",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 65,
+        "candidate_id": "C064",
+        "job_id": "J001",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 67,
+        "candidate_id": "C097",
+        "job_id": "J007",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 69,
+        "candidate_id": "C070",
+        "job_id": "J001",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 72,
+        "candidate_id": "C091",
+        "job_id": "J001",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 84,
+        "candidate_id": "C014",
+        "job_id": "J004",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 86,
+        "candidate_id": "C096",
+        "job_id": "J006",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 88,
+        "candidate_id": "C081",
+        "job_id": "J010",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 102,
+        "candidate_id": "C093",
+        "job_id": "J003",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 112,
+        "candidate_id": "C053",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 113,
+        "candidate_id": "C012",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 114,
+        "candidate_id": "C003",
+        "job_id": "J005",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 115,
+        "candidate_id": "C082",
+        "job_id": "J003",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 116,
+        "candidate_id": "C068",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 117,
+        "candidate_id": "C006",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 118,
+        "candidate_id": "C031",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 119,
+        "candidate_id": "C064",
+        "job_id": "J003",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 120,
+        "candidate_id": "C081",
+        "job_id": "J007",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 121,
+        "candidate_id": "C009",
+        "job_id": "J008",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 122,
+        "candidate_id": "C013",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 123,
+        "candidate_id": "C014",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 124,
+        "candidate_id": "C018",
+        "job_id": "J007",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 125,
+        "candidate_id": "C021",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 126,
+        "candidate_id": "C108",
+        "job_id": "J008",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 127,
+        "candidate_id": "C034",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 128,
+        "candidate_id": "C087",
+        "job_id": "J003",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 129,
+        "candidate_id": "C061",
+        "job_id": "J008",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 130,
+        "candidate_id": "C059",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 131,
+        "candidate_id": "C056",
+        "job_id": "J008",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 132,
+        "candidate_id": "C025",
+        "job_id": "J005",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 133,
+        "candidate_id": "C065",
+        "job_id": "J006",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 134,
+        "candidate_id": "C037",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 135,
+        "candidate_id": "C079",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 136,
+        "candidate_id": "C067",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 137,
+        "candidate_id": "C001",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 138,
+        "candidate_id": "C007",
+        "job_id": "J006",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 139,
+        "candidate_id": "C020",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 140,
+        "candidate_id": "C060",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 141,
+        "candidate_id": "C095",
+        "job_id": "J005",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 142,
+        "candidate_id": "C073",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 143,
+        "candidate_id": "C002",
+        "job_id": "J008",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 144,
+        "candidate_id": "C076",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 145,
+        "candidate_id": "C088",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 146,
+        "candidate_id": "C096",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 147,
+        "candidate_id": "C102",
+        "job_id": "J006",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 148,
+        "candidate_id": "C062",
+        "job_id": "J008",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 149,
+        "candidate_id": "C111",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 150,
+        "candidate_id": "C077",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 151,
+        "candidate_id": "C078",
+        "job_id": "J006",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 152,
+        "candidate_id": "C070",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 153,
+        "candidate_id": "C019",
+        "job_id": "J009",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 154,
+        "candidate_id": "C072",
+        "job_id": "J003",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 155,
+        "candidate_id": "C071",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 156,
+        "candidate_id": "C090",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 157,
+        "candidate_id": "C004",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 158,
+        "candidate_id": "C084",
+        "job_id": "J008",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 159,
+        "candidate_id": "C099",
+        "job_id": "J009",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 160,
+        "candidate_id": "C023",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 161,
+        "candidate_id": "C106",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 162,
+        "candidate_id": "C030",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 163,
+        "candidate_id": "C011",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 164,
+        "candidate_id": "C083",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 165,
+        "candidate_id": "C103",
+        "job_id": "J005",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 166,
+        "candidate_id": "C026",
+        "job_id": "J006",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 167,
+        "candidate_id": "C033",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 177,
+        "candidate_id": "C077",
+        "job_id": "J004",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 186,
+        "candidate_id": "C062",
+        "job_id": "J004",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 187,
+        "candidate_id": "C002",
+        "job_id": "J009",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 191,
+        "candidate_id": "C005",
+        "job_id": "J010",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 193,
+        "candidate_id": "C007",
+        "job_id": "J009",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 194,
+        "candidate_id": "C041",
+        "job_id": "J004",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 198,
+        "candidate_id": "C090",
+        "job_id": "J009",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 206,
+        "candidate_id": "C029",
+        "job_id": "J009",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 212,
+        "candidate_id": "C051",
+        "job_id": "J004",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 216,
+        "candidate_id": "C107",
+        "job_id": "J009",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 231,
+        "candidate_id": "C116",
+        "job_id": "J005",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 240,
+        "candidate_id": "C100",
+        "job_id": "J009",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 245,
+        "candidate_id": "C098",
+        "job_id": "J001",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 248,
+        "candidate_id": "C046",
+        "job_id": "J009",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 252,
+        "candidate_id": "C102",
+        "job_id": "J005",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 260,
+        "candidate_id": "C077",
+        "job_id": "J003",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 264,
+        "candidate_id": "C089",
+        "job_id": "J001",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 277,
+        "candidate_id": "C106",
+        "job_id": "J003",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 287,
+        "candidate_id": "C140",
+        "job_id": "J004",
+        "fit_label": "Strong Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 299,
+        "candidate_id": "C134",
+        "job_id": "J008",
+        "fit_label": "Moderate Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 308,
+        "candidate_id": "C117",
+        "job_id": "J003",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 309,
+        "candidate_id": "C127",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 310,
+        "candidate_id": "C133",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 311,
+        "candidate_id": "C118",
+        "job_id": "J003",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 312,
+        "candidate_id": "C135",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 313,
+        "candidate_id": "C124",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 314,
+        "candidate_id": "C128",
+        "job_id": "J002",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 315,
+        "candidate_id": "C140",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 316,
+        "candidate_id": "C131",
+        "job_id": "J006",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 317,
+        "candidate_id": "C134",
+        "job_id": "J004",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 318,
+        "candidate_id": "C126",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 319,
+        "candidate_id": "C121",
+        "job_id": "J001",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 320,
+        "candidate_id": "C132",
+        "job_id": "J003",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 321,
+        "candidate_id": "C141",
+        "job_id": "J010",
+        "fit_label": "Borderline",
+        "tag": "borderline"
+      },
+      {
+        "row_index": 335,
+        "candidate_id": "C143",
+        "job_id": "J007",
+        "fit_label": "Weak Fit",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 337,
+        "candidate_id": "C123",
+        "job_id": "J010",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      },
+      {
+        "row_index": 344,
+        "candidate_id": "C133",
+        "job_id": "J003",
+        "fit_label": "Mismatch",
+        "tag": "noisy_composite"
+      }
+    ],
+    "interview_feedback_noisy_or_borderline_rows": [
+      {
+        "row_index": 92,
+        "candidate_id": "C056",
+        "job_id": "J003",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 94,
+        "candidate_id": "C081",
+        "job_id": "J010",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 96,
+        "candidate_id": "C003",
+        "job_id": "J002",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 97,
+        "candidate_id": "C088",
+        "job_id": "J008",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 98,
+        "candidate_id": "C102",
+        "job_id": "J002",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 99,
+        "candidate_id": "C053",
+        "job_id": "J002",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 100,
+        "candidate_id": "C068",
+        "job_id": "J004",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 101,
+        "candidate_id": "C074",
+        "job_id": "J004",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 102,
+        "candidate_id": "C001",
+        "job_id": "J002",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 103,
+        "candidate_id": "C090",
+        "job_id": "J001",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 104,
+        "candidate_id": "C036",
+        "job_id": "J006",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 105,
+        "candidate_id": "C096",
+        "job_id": "J004",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 106,
+        "candidate_id": "C014",
+        "job_id": "J004",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 107,
+        "candidate_id": "C013",
+        "job_id": "J003",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 108,
+        "candidate_id": "C086",
+        "job_id": "J006",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 109,
+        "candidate_id": "C083",
+        "job_id": "J003",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 110,
+        "candidate_id": "C034",
+        "job_id": "J004",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 111,
+        "candidate_id": "C080",
+        "job_id": "J004",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 112,
+        "candidate_id": "C070",
+        "job_id": "J001",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 113,
+        "candidate_id": "C084",
+        "job_id": "J008",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 114,
+        "candidate_id": "C001",
+        "job_id": "J010",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 115,
+        "candidate_id": "C095",
+        "job_id": "J005",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 116,
+        "candidate_id": "C025",
+        "job_id": "J005",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 117,
+        "candidate_id": "C030",
+        "job_id": "J001",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      },
+      {
+        "row_index": 118,
+        "candidate_id": "C088",
+        "job_id": "J002",
+        "decision": "Hold",
+        "note": "Cross-signal or borderline interview/fit combination"
+      }
+    ]
+  },
+  "validation_summary": {
+    "zero_pii_passed": true,
+    "candidate_isolation_passed": true,
+    "errors": [],
+    "warnings": [],
+    "passed": true
+  }
+}

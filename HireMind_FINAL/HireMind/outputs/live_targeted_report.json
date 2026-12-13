@@ -1,0 +1,134 @@
+{
+  "status": "COMPLETED",
+  "executed": true,
+  "model_id": "openai/gpt-4o-mini",
+  "selected_scenarios": [
+    "6_zero_experience",
+    "11_stability_auditor_fragile"
+  ],
+  "trials": 1,
+  "trials_all_selected_passed": 1,
+  "trials_all_12_passed": null,
+  "scenario9_exact_one_retry_compliance": {
+    "status": "NOT_RUN",
+    "compliant_trials": 0,
+    "total_trials": 0,
+    "compliance_rate": null,
+    "note": "Scenario 9 was not included in the selected scenario subset."
+  },
+  "total_live_calls": 10,
+  "total_fallback_calls": 0,
+  "total_tokens": 9967,
+  "trial_reports": [
+    {
+      "trial": 1,
+      "passed_count": 2,
+      "total_scenarios": 2,
+      "all_scenarios_passed": true,
+      "scenario9_exact_one_retry_compliant": null,
+      "scenario9_recovery_status": "not_run",
+      "api_usage": {
+        "live_calls": 10,
+        "fallback_calls": 0,
+        "prompt_tokens": 8689,
+        "completion_tokens": 1278,
+        "total_tokens": 9967,
+        "per_node": {
+          "planner": {
+            "live_calls": 2,
+            "fallback_calls": 0,
+            "total_tokens": 268
+          },
+          "skill_analysis": {
+            "live_calls": 2,
+            "fallback_calls": 0,
+            "total_tokens": 413
+          },
+          "interview_simulation": {
+            "live_calls": 2,
+            "fallback_calls": 0,
+            "total_tokens": 1286
+          },
+          "reasoning": {
+            "live_calls": 2,
+            "fallback_calls": 0,
+            "total_tokens": 3022
+          },
+          "judge": {
+            "live_calls": 2,
+            "fallback_calls": 0,
+            "total_tokens": 4978
+          }
+        }
+      },
+      "scenarios": [
+        {
+          "scenario": "6_zero_experience",
+          "candidate_id": "C157",
+          "job_id": "J004",
+          "passed": true,
+          "checks": {
+            "zero_exp_not_missing": true,
+            "fit_level_present": true,
+            "simulated_flag": true,
+            "judge_passed": true,
+            "valid_decision": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "skills_match_record": true,
+            "no_invented_claims": true,
+            "scores_and_labels_consistent": true,
+            "simulated_properly_labelled": true,
+            "hypotheticals_properly_labelled": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "Hire",
+          "needs_human_review": true,
+          "employment_authorization_granted": false,
+          "stability_score": 0.5185,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 5,
+          "fallback_calls": 0,
+          "latency_ms": 14198.36
+        },
+        {
+          "scenario": "11_stability_auditor_fragile",
+          "candidate_id": "C_FRAGILE",
+          "job_id": "J002",
+          "passed": true,
+          "checks": {
+            "stability_below_0_55": true,
+            "fragile_flag_true": true,
+            "ffn_preserved": true,
+            "human_review_required": true,
+            "judge_passed": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "skills_match_record": true,
+            "no_invented_claims": true,
+            "scores_and_labels_consistent": true,
+            "simulated_properly_labelled": true,
+            "hypotheticals_properly_labelled": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "Hire",
+          "needs_human_review": true,
+          "employment_authorization_granted": false,
+          "stability_score": 0.5185,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 5,
+          "fallback_calls": 0,
+          "latency_ms": 11870.74
+        }
+      ]
+    }
+  ]
+}

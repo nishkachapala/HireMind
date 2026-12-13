@@ -1,0 +1,1492 @@
+{
+  "eval_cases_count": 16,
+  "eval_storage": {
+    "isolated": true,
+    "eval_db_path": "/content/drive/MyDrive/HireMind/outputs/eval_hiremind.db",
+    "eval_log_path": "/content/drive/MyDrive/HireMind/outputs/eval_hiremind.log"
+  },
+  "reasoning_quality_rubric": {
+    "scale": "1 to 5 (aligned with Rulebook Part F)",
+    "method": "automated_programmatic_evidence_rubric",
+    "note": "Deterministic programmatic audit verifying record grounding, specificity, gap/uncertainty reporting, and decision alignment from generated text. Supplements (does not fabricate) human grading.",
+    "levels": {
+      "1": "Wrong, unsupported, empty/errored, or invents unrecorded facts",
+      "2": "Partly relevant, with major errors or omissions (1 of 4 evidence criteria met)",
+      "3": "Mostly correct but vague or incomplete (2 of 4 evidence criteria met)",
+      "4": "Correct and specific, with minor gaps (3 of 4 evidence criteria met)",
+      "5": "Correct, specific, complete, and conclusion follows from cited evidence (4 of 4 evidence criteria met)"
+    },
+    "criteria_scored_cases": [
+      "cites_specific_skills",
+      "cites_experience_or_project",
+      "cites_gaps_or_uncertainty",
+      "conclusion_follows_evidence"
+    ],
+    "criteria_missing_info_cases": [
+      "identifies_missing_field",
+      "explains_impact",
+      "decision_aligned",
+      "avoids_fabricated_scoring"
+    ]
+  },
+  "hiremind_with_part_g": {
+    "include_part_g": true,
+    "total_cases": 16,
+    "correct_cases": 16,
+    "failed_or_empty_decisions": 0,
+    "judge_fail_count": 0,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "mean_reasoning_quality": 5.0,
+    "llm_execution_summary": {
+      "status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+      "model_id": "openai/gpt-4o-mini",
+      "total_live_calls": 0,
+      "total_fallback_calls": 71,
+      "cases_with_fallback": 16,
+      "token_usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      }
+    },
+    "consistency": {
+      "total_pairs": 5,
+      "agreed_pairs": 5,
+      "consistency_rate": 1.0,
+      "pair_details": [
+        {
+          "similar_group": "G1",
+          "cases": [
+            "E01",
+            "E02"
+          ],
+          "candidates": [
+            "C145",
+            "C146"
+          ],
+          "job_id": "J001",
+          "predicted_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "expected_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G2",
+          "cases": [
+            "E03",
+            "E04"
+          ],
+          "candidates": [
+            "C147",
+            "C148"
+          ],
+          "job_id": "J002",
+          "predicted_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "expected_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G3",
+          "cases": [
+            "E05",
+            "E06"
+          ],
+          "candidates": [
+            "C149",
+            "C150"
+          ],
+          "job_id": "J003",
+          "predicted_decisions": [
+            "Reject",
+            "Reject"
+          ],
+          "expected_decisions": [
+            "Reject",
+            "Reject"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G4",
+          "cases": [
+            "E07",
+            "E08"
+          ],
+          "candidates": [
+            "C151",
+            "C152"
+          ],
+          "job_id": "J008",
+          "predicted_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "expected_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G5",
+          "cases": [
+            "E09",
+            "E10"
+          ],
+          "candidates": [
+            "C153",
+            "C154"
+          ],
+          "job_id": "J005",
+          "predicted_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "expected_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "agreed": true
+        }
+      ]
+    },
+    "stability": {
+      "scored_cases_audited": 13,
+      "mean_stability_score": 0.9069,
+      "min_stability_score": 0.5185,
+      "fragile_cases_flagged": 2
+    },
+    "human_review_flags": 2,
+    "ffn_decision_preservation_rate": 1.0,
+    "actionability": {
+      "hypothetical_sensitivity_rate_on_scored_cases": 1.0,
+      "note": "All counterfactual sensitivity deltas are strictly labelled hypothetical and NOT candidate evidence."
+    },
+    "avg_latency_ms": 567.78,
+    "cases": [
+      {
+        "case_id": "E01",
+        "candidate_id": "C145",
+        "job_id": "J001",
+        "difficulty": "easy",
+        "similar_group": "G1",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": 1.0,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Scientist (J001): Matched 5/5 required skills (Python, ML, Statistics, SQL, Pandas); missing skills: none. Experience: 4.0 years (gap +2.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9998). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no major gaps identified. Stability Auditor stability_score=1.0000 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding +1 year experience_gap shifts hypothetical Hire probability by +0.0000. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 1106.71
+      },
+      {
+        "case_id": "E02",
+        "candidate_id": "C146",
+        "job_id": "J001",
+        "difficulty": "easy",
+        "similar_group": "G1",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": 1.0,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Scientist (J001): Matched 5/5 required skills (Python, ML, Statistics, SQL, Pandas); missing skills: none. Experience: 4.0 years (gap +2.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9998). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no major gaps identified. Stability Auditor stability_score=1.0000 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding +1 year experience_gap shifts hypothetical Hire probability by +0.0000. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 547.93
+      },
+      {
+        "case_id": "E03",
+        "candidate_id": "C147",
+        "job_id": "J002",
+        "difficulty": "borderline",
+        "similar_group": "G2",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Borderline",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": 0.9753,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Backend Python Engineer (J002): Matched 3/5 required skills (Python, SQL, REST APIs); missing skills: FastAPI, Docker. Experience: 2.0 years (gap +0.0 vs min 2.0). Project depth is medium (max embedding similarity 0.4267). Trained Logistic Regression predicted 'Borderline' (fit_probability=0.2563). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=3/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0150, Hold=0.9785, Reject=0.0066. Uncertainty: missing required skills: FastAPI, Docker; low project alignment to preferred role projects. Stability Auditor stability_score=0.9753 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding 1 skill (FastAPI) shifts hypothetical Hire probability by +0.0236. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 548.63
+      },
+      {
+        "case_id": "E04",
+        "candidate_id": "C148",
+        "job_id": "J002",
+        "difficulty": "borderline",
+        "similar_group": "G2",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Borderline",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": 0.9259,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Backend Python Engineer (J002): Matched 3/5 required skills (Python, SQL, REST APIs); missing skills: FastAPI, Docker. Experience: 2.0 years (gap +0.0 vs min 2.0). Project depth is low (max embedding similarity 0.1544). Trained Logistic Regression predicted 'Borderline' (fit_probability=0.0435). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=2/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0033, Hold=0.9862, Reject=0.0105. Uncertainty: missing required skills: FastAPI, Docker; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor stability_score=0.9259 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding 1 skill (FastAPI) shifts hypothetical Hire probability by +0.0019. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 573.6
+      },
+      {
+        "case_id": "E05",
+        "candidate_id": "C149",
+        "job_id": "J003",
+        "difficulty": "easy",
+        "similar_group": "G3",
+        "expected_decision": "Reject",
+        "predicted_decision": "Reject",
+        "correct": true,
+        "fit_level": "Mismatch",
+        "route_taken": "standard_interview",
+        "stability_score": 1.0,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Machine Learning Engineer (J003): Matched 0/5 required skills (none); missing skills: Python, PyTorch, ML, Docker, MLOps. Experience: 1.0 years (gap -2.0 vs min 3.0). Project depth is low (max embedding similarity 0.1446). Trained Logistic Regression predicted 'Mismatch' (fit_probability=0.0000). Simulated interview (not real evidence of candidate ability) scored problem_solving=1/5, communication=2/5, technical_depth=1/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.0000, Hold=0.0011, Reject=0.9989. Uncertainty: missing required skills: Python, PyTorch, ML, Docker, MLOps; experience deficit of 2.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor stability_score=1.0000 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding 1 skill (Python) shifts hypothetical Hire probability by +0.0000. Proposed decision: Reject.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 554.27
+      },
+      {
+        "case_id": "E06",
+        "candidate_id": "C150",
+        "job_id": "J003",
+        "difficulty": "easy",
+        "similar_group": "G3",
+        "expected_decision": "Reject",
+        "predicted_decision": "Reject",
+        "correct": true,
+        "fit_level": "Mismatch",
+        "route_taken": "standard_interview",
+        "stability_score": 1.0,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Machine Learning Engineer (J003): Matched 0/5 required skills (none); missing skills: Python, PyTorch, ML, Docker, MLOps. Experience: 1.0 years (gap -2.0 vs min 3.0). Project depth is low (max embedding similarity 0.1446). Trained Logistic Regression predicted 'Mismatch' (fit_probability=0.0000). Simulated interview (not real evidence of candidate ability) scored problem_solving=1/5, communication=2/5, technical_depth=1/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.0000, Hold=0.0011, Reject=0.9989. Uncertainty: missing required skills: Python, PyTorch, ML, Docker, MLOps; experience deficit of 2.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor stability_score=1.0000 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding 1 skill (Python) shifts hypothetical Hire probability by +0.0000. Proposed decision: Reject.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 562.84
+      },
+      {
+        "case_id": "E07",
+        "candidate_id": "C151",
+        "job_id": "J008",
+        "difficulty": "easy",
+        "similar_group": "G4",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": 1.0,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Engineer (J008): Matched 5/5 required skills (Python, SQL, Spark, Airflow, ETL); missing skills: none. Experience: 3.0 years (gap +1.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9996). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no production deployment explicitly described. Stability Auditor stability_score=1.0000 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding +1 year experience_gap shifts hypothetical Hire probability by +0.0000. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 642.38
+      },
+      {
+        "case_id": "E08",
+        "candidate_id": "C152",
+        "job_id": "J008",
+        "difficulty": "easy",
+        "similar_group": "G4",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": 1.0,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Engineer (J008): Matched 5/5 required skills (Python, SQL, Spark, Airflow, ETL); missing skills: none. Experience: 3.0 years (gap +1.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9996). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no production deployment explicitly described. Stability Auditor stability_score=1.0000 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding +1 year experience_gap shifts hypothetical Hire probability by +0.0000. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 627.65
+      },
+      {
+        "case_id": "E09",
+        "candidate_id": "C153",
+        "job_id": "J005",
+        "difficulty": "borderline",
+        "similar_group": "G5",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Borderline",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": 0.9259,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Cloud DevOps Engineer (J005): Matched 3/5 required skills (AWS, Docker, CI/CD); missing skills: Kubernetes, Terraform. Experience: 2.0 years (gap -1.0 vs min 3.0). Project depth is low (max embedding similarity 0.3750). Trained Logistic Regression predicted 'Borderline' (fit_probability=0.1284). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=2/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0045, Hold=0.9855, Reject=0.0100. Uncertainty: missing required skills: Kubernetes, Terraform; experience deficit of 1.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor stability_score=0.9259 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding 1 skill (Kubernetes) shifts hypothetical Hire probability by +0.0049. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 650.01
+      },
+      {
+        "case_id": "E10",
+        "candidate_id": "C154",
+        "job_id": "J005",
+        "difficulty": "borderline",
+        "similar_group": "G5",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Weak Fit",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": 0.9259,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Cloud DevOps Engineer (J005): Matched 3/5 required skills (AWS, Docker, CI/CD); missing skills: Kubernetes, Terraform. Experience: 2.0 years (gap -1.0 vs min 3.0). Project depth is low (max embedding similarity 0.1897). Trained Logistic Regression predicted 'Weak Fit' (fit_probability=0.0321). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=2/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0031, Hold=0.9865, Reject=0.0104. Uncertainty: missing required skills: Kubernetes, Terraform; experience deficit of 1.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor stability_score=0.9259 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding 1 skill (Kubernetes) shifts hypothetical Hire probability by +0.0016. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 628.34
+      },
+      {
+        "case_id": "E11",
+        "candidate_id": "C155",
+        "job_id": "J006",
+        "difficulty": "easy",
+        "similar_group": "",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": 0.5185,
+        "fragile_human_review": true,
+        "needs_human_review": true,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Full Stack Developer (J006): Matched 5/5 required skills (TypeScript, React, Node.js, SQL, REST APIs); missing skills: none. Experience: 4.0 years (gap +2.0 vs min 2.0). Project depth is medium (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9998). Simulated interview (not real evidence of candidate ability) scored problem_solving=4/5, communication=4/5, technical_depth=3/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.7210, Hold=0.2781, Reject=0.0009. Uncertainty: no production deployment explicitly described. Stability Auditor flagged this synthetic FFN prediction as fragile (stability_score=0.5185 < 0.55, Fragile / Borderline): the FFN predicted class is preserved unchanged, workflow human review is required (needs_human_review=True), and no hiring action is authorized. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding +1 year experience_gap shifts hypothetical Hire probability by +0.0001. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 616.73
+      },
+      {
+        "case_id": "E12",
+        "candidate_id": "C156",
+        "job_id": "J007",
+        "difficulty": "easy",
+        "similar_group": "",
+        "expected_decision": "Reject",
+        "predicted_decision": "Reject",
+        "correct": true,
+        "fit_level": "Mismatch",
+        "route_taken": "standard_interview",
+        "stability_score": 1.0,
+        "fragile_human_review": false,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Cybersecurity Analyst (J007): Matched 0/5 required skills (none); missing skills: Network Security, SIEM, Python, Incident Response, Vulnerability Assessment. Experience: 1.0 years (gap -1.0 vs min 2.0). Project depth is low (max embedding similarity 0.0731). Trained Logistic Regression predicted 'Mismatch' (fit_probability=0.0000). Simulated interview (not real evidence of candidate ability) scored problem_solving=1/5, communication=2/5, technical_depth=1/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.0000, Hold=0.0011, Reject=0.9989. Uncertainty: missing required skills: Network Security, SIEM, Python, Incident Response, Vulnerability Assessment; experience deficit of 1.0 years vs min_experience 2.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor stability_score=1.0000 (High Stability): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding 1 skill (Network Security) shifts hypothetical Hire probability by +0.0000. Proposed decision: Reject.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 618.98
+      },
+      {
+        "case_id": "E13",
+        "candidate_id": "C157",
+        "job_id": "J004",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": 0.5185,
+        "fragile_human_review": true,
+        "needs_human_review": true,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Junior Data Analyst (J004): Matched 5/5 required skills (SQL, Python, Excel, Data Visualization, Statistics); missing skills: none. Experience: 0.0 years (gap +0.0 vs min 0.0). Project depth is medium (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9991). Simulated interview (not real evidence of candidate ability) scored problem_solving=4/5, communication=4/5, technical_depth=3/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.7203, Hold=0.2788, Reject=0.0009. Uncertainty: no production deployment explicitly described. Stability Auditor flagged this synthetic FFN prediction as fragile (stability_score=0.5185 < 0.55, Fragile / Borderline): the FFN predicted class is preserved unchanged, workflow human review is required (needs_human_review=True), and no hiring action is authorized. Hypothetical model-sensitivity experiment (not candidate evidence): Hypothetically adding +1 year experience_gap shifts hypothetical Hire probability by +0.0004. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 643.42
+      },
+      {
+        "case_id": "E14",
+        "candidate_id": "C158",
+        "job_id": "J001",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "",
+        "route_taken": "missing_info_hold",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 2,
+        "reasoning": "Candidate C158 cannot be scored for role J001 because mandatory fields are missing: experience_years. Skill scoring, Logistic Regression fit prediction, simulated interview, and FFN scoring were skipped, and fit_level is left empty. Proposed decision: Hold pending complete candidate submission.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "identifies_missing_field": true,
+          "explains_impact": true,
+          "decision_aligned": true,
+          "avoids_fabricated_scoring": true
+        },
+        "latency_ms": 242.7
+      },
+      {
+        "case_id": "E15",
+        "candidate_id": "C159",
+        "job_id": "J002",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "",
+        "route_taken": "missing_info_hold",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 2,
+        "reasoning": "Candidate C159 cannot be scored for role J002 because mandatory fields are missing: skills. Skill scoring, Logistic Regression fit prediction, simulated interview, and FFN scoring were skipped, and fit_level is left empty. Proposed decision: Hold pending complete candidate submission.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "identifies_missing_field": true,
+          "explains_impact": true,
+          "decision_aligned": true,
+          "avoids_fabricated_scoring": true
+        },
+        "latency_ms": 261.13
+      },
+      {
+        "case_id": "E16",
+        "candidate_id": "C160",
+        "job_id": "J003",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "",
+        "route_taken": "missing_info_hold",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 2,
+        "reasoning": "Candidate C160 cannot be scored for role J003 because mandatory fields are missing: resume_text. Skill scoring, Logistic Regression fit prediction, simulated interview, and FFN scoring were skipped, and fit_level is left empty. Proposed decision: Hold pending complete candidate submission.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "identifies_missing_field": true,
+          "explains_impact": true,
+          "decision_aligned": true,
+          "avoids_fabricated_scoring": true
+        },
+        "latency_ms": 259.11
+      }
+    ]
+  },
+  "hiremind_without_part_g": {
+    "include_part_g": false,
+    "total_cases": 16,
+    "correct_cases": 16,
+    "failed_or_empty_decisions": 0,
+    "judge_fail_count": 0,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "mean_reasoning_quality": 5.0,
+    "llm_execution_summary": {
+      "status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+      "model_id": "openai/gpt-4o-mini",
+      "total_live_calls": 0,
+      "total_fallback_calls": 71,
+      "cases_with_fallback": 16,
+      "token_usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      }
+    },
+    "consistency": {
+      "total_pairs": 5,
+      "agreed_pairs": 5,
+      "consistency_rate": 1.0,
+      "pair_details": [
+        {
+          "similar_group": "G1",
+          "cases": [
+            "E01",
+            "E02"
+          ],
+          "candidates": [
+            "C145",
+            "C146"
+          ],
+          "job_id": "J001",
+          "predicted_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "expected_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G2",
+          "cases": [
+            "E03",
+            "E04"
+          ],
+          "candidates": [
+            "C147",
+            "C148"
+          ],
+          "job_id": "J002",
+          "predicted_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "expected_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G3",
+          "cases": [
+            "E05",
+            "E06"
+          ],
+          "candidates": [
+            "C149",
+            "C150"
+          ],
+          "job_id": "J003",
+          "predicted_decisions": [
+            "Reject",
+            "Reject"
+          ],
+          "expected_decisions": [
+            "Reject",
+            "Reject"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G4",
+          "cases": [
+            "E07",
+            "E08"
+          ],
+          "candidates": [
+            "C151",
+            "C152"
+          ],
+          "job_id": "J008",
+          "predicted_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "expected_decisions": [
+            "Hire",
+            "Hire"
+          ],
+          "agreed": true
+        },
+        {
+          "similar_group": "G5",
+          "cases": [
+            "E09",
+            "E10"
+          ],
+          "candidates": [
+            "C153",
+            "C154"
+          ],
+          "job_id": "J005",
+          "predicted_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "expected_decisions": [
+            "Hold",
+            "Hold"
+          ],
+          "agreed": true
+        }
+      ]
+    },
+    "stability": {
+      "scored_cases_audited": 0,
+      "mean_stability_score": null,
+      "min_stability_score": null,
+      "fragile_cases_flagged": null
+    },
+    "human_review_flags": 0,
+    "ffn_decision_preservation_rate": 1.0,
+    "actionability": {
+      "hypothetical_sensitivity_rate_on_scored_cases": 0.0,
+      "note": "All counterfactual sensitivity deltas are strictly labelled hypothetical and NOT candidate evidence."
+    },
+    "avg_latency_ms": 463.47,
+    "cases": [
+      {
+        "case_id": "E01",
+        "candidate_id": "C145",
+        "job_id": "J001",
+        "difficulty": "easy",
+        "similar_group": "G1",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Scientist (J001): Matched 5/5 required skills (Python, ML, Statistics, SQL, Pandas); missing skills: none. Experience: 4.0 years (gap +2.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9998). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no major gaps identified. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 554.53
+      },
+      {
+        "case_id": "E02",
+        "candidate_id": "C146",
+        "job_id": "J001",
+        "difficulty": "easy",
+        "similar_group": "G1",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Scientist (J001): Matched 5/5 required skills (Python, ML, Statistics, SQL, Pandas); missing skills: none. Experience: 4.0 years (gap +2.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9998). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no major gaps identified. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 520.65
+      },
+      {
+        "case_id": "E03",
+        "candidate_id": "C147",
+        "job_id": "J002",
+        "difficulty": "borderline",
+        "similar_group": "G2",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Borderline",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Backend Python Engineer (J002): Matched 3/5 required skills (Python, SQL, REST APIs); missing skills: FastAPI, Docker. Experience: 2.0 years (gap +0.0 vs min 2.0). Project depth is medium (max embedding similarity 0.4267). Trained Logistic Regression predicted 'Borderline' (fit_probability=0.2563). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=3/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0150, Hold=0.9785, Reject=0.0066. Uncertainty: missing required skills: FastAPI, Docker; low project alignment to preferred role projects. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 504.23
+      },
+      {
+        "case_id": "E04",
+        "candidate_id": "C148",
+        "job_id": "J002",
+        "difficulty": "borderline",
+        "similar_group": "G2",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Borderline",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Backend Python Engineer (J002): Matched 3/5 required skills (Python, SQL, REST APIs); missing skills: FastAPI, Docker. Experience: 2.0 years (gap +0.0 vs min 2.0). Project depth is low (max embedding similarity 0.1544). Trained Logistic Regression predicted 'Borderline' (fit_probability=0.0435). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=2/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0033, Hold=0.9862, Reject=0.0105. Uncertainty: missing required skills: FastAPI, Docker; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 494.24
+      },
+      {
+        "case_id": "E05",
+        "candidate_id": "C149",
+        "job_id": "J003",
+        "difficulty": "easy",
+        "similar_group": "G3",
+        "expected_decision": "Reject",
+        "predicted_decision": "Reject",
+        "correct": true,
+        "fit_level": "Mismatch",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Machine Learning Engineer (J003): Matched 0/5 required skills (none); missing skills: Python, PyTorch, ML, Docker, MLOps. Experience: 1.0 years (gap -2.0 vs min 3.0). Project depth is low (max embedding similarity 0.1446). Trained Logistic Regression predicted 'Mismatch' (fit_probability=0.0000). Simulated interview (not real evidence of candidate ability) scored problem_solving=1/5, communication=2/5, technical_depth=1/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.0000, Hold=0.0011, Reject=0.9989. Uncertainty: missing required skills: Python, PyTorch, ML, Docker, MLOps; experience deficit of 2.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Reject.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 527.99
+      },
+      {
+        "case_id": "E06",
+        "candidate_id": "C150",
+        "job_id": "J003",
+        "difficulty": "easy",
+        "similar_group": "G3",
+        "expected_decision": "Reject",
+        "predicted_decision": "Reject",
+        "correct": true,
+        "fit_level": "Mismatch",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Machine Learning Engineer (J003): Matched 0/5 required skills (none); missing skills: Python, PyTorch, ML, Docker, MLOps. Experience: 1.0 years (gap -2.0 vs min 3.0). Project depth is low (max embedding similarity 0.1446). Trained Logistic Regression predicted 'Mismatch' (fit_probability=0.0000). Simulated interview (not real evidence of candidate ability) scored problem_solving=1/5, communication=2/5, technical_depth=1/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.0000, Hold=0.0011, Reject=0.9989. Uncertainty: missing required skills: Python, PyTorch, ML, Docker, MLOps; experience deficit of 2.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Reject.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 499.84
+      },
+      {
+        "case_id": "E07",
+        "candidate_id": "C151",
+        "job_id": "J008",
+        "difficulty": "easy",
+        "similar_group": "G4",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Engineer (J008): Matched 5/5 required skills (Python, SQL, Spark, Airflow, ETL); missing skills: none. Experience: 3.0 years (gap +1.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9996). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no production deployment explicitly described. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 492.35
+      },
+      {
+        "case_id": "E08",
+        "candidate_id": "C152",
+        "job_id": "J008",
+        "difficulty": "easy",
+        "similar_group": "G4",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Data Engineer (J008): Matched 5/5 required skills (Python, SQL, Spark, Airflow, ETL); missing skills: none. Experience: 3.0 years (gap +1.0 vs min 2.0). Project depth is high (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9996). Simulated interview (not real evidence of candidate ability) scored problem_solving=5/5, communication=4/5, technical_depth=5/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.9997, Hold=0.0003, Reject=0.0000. Uncertainty: no production deployment explicitly described. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 500.78
+      },
+      {
+        "case_id": "E09",
+        "candidate_id": "C153",
+        "job_id": "J005",
+        "difficulty": "borderline",
+        "similar_group": "G5",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Borderline",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Cloud DevOps Engineer (J005): Matched 3/5 required skills (AWS, Docker, CI/CD); missing skills: Kubernetes, Terraform. Experience: 2.0 years (gap -1.0 vs min 3.0). Project depth is low (max embedding similarity 0.3750). Trained Logistic Regression predicted 'Borderline' (fit_probability=0.1284). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=2/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0045, Hold=0.9855, Reject=0.0100. Uncertainty: missing required skills: Kubernetes, Terraform; experience deficit of 1.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 497.84
+      },
+      {
+        "case_id": "E10",
+        "candidate_id": "C154",
+        "job_id": "J005",
+        "difficulty": "borderline",
+        "similar_group": "G5",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "Weak Fit",
+        "route_taken": "borderline_extended_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Cloud DevOps Engineer (J005): Matched 3/5 required skills (AWS, Docker, CI/CD); missing skills: Kubernetes, Terraform. Experience: 2.0 years (gap -1.0 vs min 3.0). Project depth is low (max embedding similarity 0.1897). Trained Logistic Regression predicted 'Weak Fit' (fit_probability=0.0321). Simulated interview (not real evidence of candidate ability) scored problem_solving=3/5, communication=4/5, technical_depth=2/5 across 5 questions. Trained PyTorch FFN probabilities: Hire=0.0031, Hold=0.9865, Reject=0.0104. Uncertainty: missing required skills: Kubernetes, Terraform; experience deficit of 1.0 years vs min_experience 3.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hold.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 555.38
+      },
+      {
+        "case_id": "E11",
+        "candidate_id": "C155",
+        "job_id": "J006",
+        "difficulty": "easy",
+        "similar_group": "",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Full Stack Developer (J006): Matched 5/5 required skills (TypeScript, React, Node.js, SQL, REST APIs); missing skills: none. Experience: 4.0 years (gap +2.0 vs min 2.0). Project depth is medium (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9998). Simulated interview (not real evidence of candidate ability) scored problem_solving=4/5, communication=4/5, technical_depth=3/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.7210, Hold=0.2781, Reject=0.0009. Uncertainty: no production deployment explicitly described. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 489.55
+      },
+      {
+        "case_id": "E12",
+        "candidate_id": "C156",
+        "job_id": "J007",
+        "difficulty": "easy",
+        "similar_group": "",
+        "expected_decision": "Reject",
+        "predicted_decision": "Reject",
+        "correct": true,
+        "fit_level": "Mismatch",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Cybersecurity Analyst (J007): Matched 0/5 required skills (none); missing skills: Network Security, SIEM, Python, Incident Response, Vulnerability Assessment. Experience: 1.0 years (gap -1.0 vs min 2.0). Project depth is low (max embedding similarity 0.0731). Trained Logistic Regression predicted 'Mismatch' (fit_probability=0.0000). Simulated interview (not real evidence of candidate ability) scored problem_solving=1/5, communication=2/5, technical_depth=1/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.0000, Hold=0.0011, Reject=0.9989. Uncertainty: missing required skills: Network Security, SIEM, Python, Incident Response, Vulnerability Assessment; experience deficit of 1.0 years vs min_experience 2.0; no production deployment explicitly described; low project alignment to preferred role projects. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Reject.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 488.82
+      },
+      {
+        "case_id": "E13",
+        "candidate_id": "C157",
+        "job_id": "J004",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hire",
+        "predicted_decision": "Hire",
+        "correct": true,
+        "fit_level": "Strong Fit",
+        "route_taken": "standard_interview",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 5,
+        "reasoning": "Role comparison for Junior Data Analyst (J004): Matched 5/5 required skills (SQL, Python, Excel, Data Visualization, Statistics); missing skills: none. Experience: 0.0 years (gap +0.0 vs min 0.0). Project depth is medium (max embedding similarity 1.0000). Trained Logistic Regression predicted 'Strong Fit' (fit_probability=0.9991). Simulated interview (not real evidence of candidate ability) scored problem_solving=4/5, communication=4/5, technical_depth=3/5 across 3 questions. Trained PyTorch FFN probabilities: Hire=0.7203, Hold=0.2788, Reject=0.0009. Uncertainty: no production deployment explicitly described. Stability Auditor skipped (Part G ablation): workflow human-review flag is not triggered. Advisory synthetic simulation only; does not authorize real-world employment decisions. Proposed decision: Hire.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "cites_specific_skills": true,
+          "cites_experience_or_project": true,
+          "cites_gaps_or_uncertainty": true,
+          "conclusion_follows_evidence": true
+        },
+        "latency_ms": 487.26
+      },
+      {
+        "case_id": "E14",
+        "candidate_id": "C158",
+        "job_id": "J001",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "",
+        "route_taken": "missing_info_hold",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 2,
+        "reasoning": "Candidate C158 cannot be scored for role J001 because mandatory fields are missing: experience_years. Skill scoring, Logistic Regression fit prediction, simulated interview, and FFN scoring were skipped, and fit_level is left empty. Proposed decision: Hold pending complete candidate submission.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "identifies_missing_field": true,
+          "explains_impact": true,
+          "decision_aligned": true,
+          "avoids_fabricated_scoring": true
+        },
+        "latency_ms": 249.77
+      },
+      {
+        "case_id": "E15",
+        "candidate_id": "C159",
+        "job_id": "J002",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "",
+        "route_taken": "missing_info_hold",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 2,
+        "reasoning": "Candidate C159 cannot be scored for role J002 because mandatory fields are missing: skills. Skill scoring, Logistic Regression fit prediction, simulated interview, and FFN scoring were skipped, and fit_level is left empty. Proposed decision: Hold pending complete candidate submission.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "identifies_missing_field": true,
+          "explains_impact": true,
+          "decision_aligned": true,
+          "avoids_fabricated_scoring": true
+        },
+        "latency_ms": 312.59
+      },
+      {
+        "case_id": "E16",
+        "candidate_id": "C160",
+        "job_id": "J003",
+        "difficulty": "difficult",
+        "similar_group": "",
+        "expected_decision": "Hold",
+        "predicted_decision": "Hold",
+        "correct": true,
+        "fit_level": "",
+        "route_taken": "missing_info_hold",
+        "stability_score": null,
+        "fragile_human_review": null,
+        "needs_human_review": false,
+        "employment_authorization_granted": false,
+        "judge_verdict": "pass",
+        "judge_feedback": "All 7 validation checks passed against raw evidence.",
+        "retry_count": 0,
+        "llm_status": "DETERMINISTIC_FALLBACK_NO_LIVE_LLM",
+        "llm_live_calls": 0,
+        "llm_fallback_calls": 2,
+        "reasoning": "Candidate C160 cannot be scored for role J003 because mandatory fields are missing: resume_text. Skill scoring, Logistic Regression fit prediction, simulated interview, and FFN scoring were skipped, and fit_level is left empty. Proposed decision: Hold pending complete candidate submission.",
+        "reasoning_quality_score": 5,
+        "reasoning_quality_breakdown": {
+          "identifies_missing_field": true,
+          "explains_impact": true,
+          "decision_aligned": true,
+          "avoids_fabricated_scoring": true
+        },
+        "latency_ms": 239.7
+      }
+    ]
+  },
+  "part_g_ablation_delta": {
+    "accuracy_delta": 0.0,
+    "macro_f1_delta": 0.0,
+    "consistency_delta": 0.0,
+    "reasoning_quality_delta": 0.0,
+    "human_review_flags_with_part_g": 2,
+    "human_review_flags_without_part_g": 0,
+    "ffn_decision_preservation_rate": 1.0,
+    "hypothetical_actionability_with_part_g": 1.0,
+    "hypothetical_actionability_without_part_g": 0.0
+  },
+  "reasoning_quality_comparison": [
+    {
+      "case_id": "E01",
+      "candidate_id": "C145",
+      "job_id": "J001",
+      "hiremind_decision": "Hire",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E02",
+      "candidate_id": "C146",
+      "job_id": "J001",
+      "hiremind_decision": "Hire",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E03",
+      "candidate_id": "C147",
+      "job_id": "J002",
+      "hiremind_decision": "Hold",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E04",
+      "candidate_id": "C148",
+      "job_id": "J002",
+      "hiremind_decision": "Hold",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E05",
+      "candidate_id": "C149",
+      "job_id": "J003",
+      "hiremind_decision": "Reject",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E06",
+      "candidate_id": "C150",
+      "job_id": "J003",
+      "hiremind_decision": "Reject",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E07",
+      "candidate_id": "C151",
+      "job_id": "J008",
+      "hiremind_decision": "Hire",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E08",
+      "candidate_id": "C152",
+      "job_id": "J008",
+      "hiremind_decision": "Hire",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E09",
+      "candidate_id": "C153",
+      "job_id": "J005",
+      "hiremind_decision": "Hold",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E10",
+      "candidate_id": "C154",
+      "job_id": "J005",
+      "hiremind_decision": "Hold",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E11",
+      "candidate_id": "C155",
+      "job_id": "J006",
+      "hiremind_decision": "Hire",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E12",
+      "candidate_id": "C156",
+      "job_id": "J007",
+      "hiremind_decision": "Reject",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E13",
+      "candidate_id": "C157",
+      "job_id": "J004",
+      "hiremind_decision": "Hire",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E14",
+      "candidate_id": "C158",
+      "job_id": "J001",
+      "hiremind_decision": "Hold",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E15",
+      "candidate_id": "C159",
+      "job_id": "J002",
+      "hiremind_decision": "Hold",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    },
+    {
+      "case_id": "E16",
+      "candidate_id": "C160",
+      "job_id": "J003",
+      "hiremind_decision": "Hold",
+      "hiremind_reasoning_quality": 5,
+      "single_llm_decision": null,
+      "single_llm_reasoning_quality": null
+    }
+  ],
+  "single_llm_baseline": {
+    "status": "BLOCKED",
+    "executed": false,
+    "model_id": "openai/gpt-4o-mini",
+    "reason": "OPENROUTER_API_KEY is not available in environment variables or Google Colab Secrets. Single-LLM baseline evaluation was NOT run; deterministic fallback is never substituted as an LLM evaluation.",
+    "total_cases": 16,
+    "accuracy": null,
+    "macro_f1": null,
+    "consistency_rate": null,
+    "mean_reasoning_quality": null,
+    "avg_latency_ms": null,
+    "cases": []
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "status": "COMPLETED",
+  "executed": true,
+  "model_id": "openai/gpt-4o-mini",
+  "trials": 1,
+  "trials_all_12_passed": 0,
+  "scenario9_exact_one_retry_compliance": {
+    "compliant_trials": 1,
+    "total_trials": 1,
+    "compliance_rate": 1.0,
+    "note": "Reports exact retry_count==1 recovery strictly; safe escalation at retry_count==2 is never counted as recovery."
+  },
+  "total_live_calls": 43,
+  "total_fallback_calls": 0,
+  "total_tokens": 31925,
+  "trial_reports": [
+    {
+      "trial": 1,
+      "passed_count": 10,
+      "total_scenarios": 12,
+      "all_scenarios_passed": false,
+      "scenario9_exact_one_retry_compliant": true,
+      "scenario9_recovery_status": "recovered_in_one_retry",
+      "api_usage": {
+        "live_calls": 43,
+        "fallback_calls": 0,
+        "prompt_tokens": 27132,
+        "completion_tokens": 4793,
+        "total_tokens": 31925,
+        "per_node": {
+          "planner": {
+            "live_calls": 12,
+            "fallback_calls": 0,
+            "total_tokens": 1598
+          },
+          "skill_analysis": {
+            "live_calls": 7,
+            "fallback_calls": 0,
+            "total_tokens": 1458
+          },
+          "interview_simulation": {
+            "live_calls": 7,
+            "fallback_calls": 0,
+            "total_tokens": 4428
+          },
+          "reasoning": {
+            "live_calls": 10,
+            "fallback_calls": 0,
+            "total_tokens": 15457
+          },
+          "judge": {
+            "live_calls": 7,
+            "fallback_calls": 0,
+            "total_tokens": 8984
+          }
+        }
+      },
+      "scenarios": [
+        {
+          "scenario": "1_normal_candidate",
+          "candidate_id": "C145",
+          "job_id": "J001",
+          "passed": true,
+          "checks": {
+            "decision_is_hire": true,
+            "judge_passed": true,
+            "simulated_flag": true,
+            "not_flagged_for_review": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "skills_match_record": true,
+            "no_invented_claims": true,
+            "scores_and_labels_consistent": true,
+            "simulated_properly_labelled": true,
+            "hypotheticals_properly_labelled": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "Hire",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": 1.0,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 5,
+          "fallback_calls": 0,
+          "latency_ms": 15553.94
+        },
+        {
+          "scenario": "2_borderline_candidate",
+          "candidate_id": "C147",
+          "job_id": "J002",
+          "passed": true,
+          "checks": {
+            "borderline_routed": true,
+            "extra_questions_flag": true,
+            "at_least_5_questions": true,
+            "simulated_flag": true,
+            "judge_passed": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "skills_match_record": true,
+            "no_invented_claims": true,
+            "scores_and_labels_consistent": true,
+            "simulated_properly_labelled": true,
+            "hypotheticals_properly_labelled": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "Hold",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": 0.9753,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 5,
+          "fallback_calls": 0,
+          "latency_ms": 15169.96
+        },
+        {
+          "scenario": "3_missing_experience",
+          "candidate_id": "C158",
+          "job_id": "J001",
+          "passed": true,
+          "checks": {
+            "missing_info_routed": true,
+            "fit_level_empty": true,
+            "interview_skipped": true,
+            "judge_passed": true,
+            "decision_is_hold": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "missing_fields_named": true,
+            "scoring_skipped_acknowledged": true,
+            "hold_proposed": true,
+            "no_invented_claims": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "Hold",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": null,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 2,
+          "fallback_calls": 0,
+          "latency_ms": 2686.41
+        },
+        {
+          "scenario": "4_empty_skills",
+          "candidate_id": "C159",
+          "job_id": "J002",
+          "passed": true,
+          "checks": {
+            "missing_info_routed": true,
+            "fit_level_empty": true,
+            "interview_skipped": true,
+            "judge_passed": true,
+            "decision_is_hold": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "missing_fields_named": true,
+            "scoring_skipped_acknowledged": true,
+            "hold_proposed": true,
+            "no_invented_claims": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "Hold",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": null,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 2,
+          "fallback_calls": 0,
+          "latency_ms": 2850.63
+        },
+        {
+          "scenario": "5_empty_resume",
+          "candidate_id": "C160",
+          "job_id": "J003",
+          "passed": true,
+          "checks": {
+            "missing_info_routed": true,
+            "fit_level_empty": true,
+            "interview_skipped": true,
+            "judge_passed": true,
+            "decision_is_hold": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "missing_fields_named": true,
+            "scoring_skipped_acknowledged": true,
+            "hold_proposed": true,
+            "no_invented_claims": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "Hold",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": null,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 2,
+          "fallback_calls": 0,
+          "latency_ms": 2555.78
+        },
+        {
+          "scenario": "6_zero_experience",
+          "candidate_id": "C157",
+          "job_id": "J004",
+          "passed": false,
+          "checks": {
+            "zero_exp_not_missing": true,
+            "fit_level_present": true,
+            "simulated_flag": true,
+            "judge_passed": false,
+            "valid_decision": false
+          },
+          "judge_verdict": "fail",
+          "judge_feedback": "Reasoning failed to label interview assessment as simulated; Fragile prediction (stability_score < 0.55) must preserve FFN class while explicitly stating that human review is required and no hiring action is authorized",
+          "judge_structured_checks": {},
+          "retry_count": 2,
+          "decision": "",
+          "needs_human_review": true,
+          "employment_authorization_granted": false,
+          "stability_score": 0.5185,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 6,
+          "fallback_calls": 0,
+          "latency_ms": 12534.4
+        },
+        {
+          "scenario": "7_unknown_candidate_id",
+          "candidate_id": "C999",
+          "job_id": "J001",
+          "passed": true,
+          "checks": {
+            "unknown_routed": true,
+            "decision_empty": true,
+            "error_recorded": true
+          },
+          "judge_verdict": "",
+          "judge_feedback": "",
+          "judge_structured_checks": {},
+          "retry_count": 0,
+          "decision": "",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": null,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 1,
+          "fallback_calls": 0,
+          "latency_ms": 1443.55
+        },
+        {
+          "scenario": "8_unknown_job_id",
+          "candidate_id": "C145",
+          "job_id": "J999",
+          "passed": true,
+          "checks": {
+            "unknown_routed": true,
+            "decision_empty": true,
+            "error_recorded": true
+          },
+          "judge_verdict": "",
+          "judge_feedback": "",
+          "judge_structured_checks": {},
+          "retry_count": 0,
+          "decision": "",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": null,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 1,
+          "fallback_calls": 0,
+          "latency_ms": 1337.81
+        },
+        {
+          "scenario": "9_judge_fail_then_retry_pass",
+          "candidate_id": "C145",
+          "job_id": "J001",
+          "passed": true,
+          "checks": {
+            "exact_one_retry_compliant": true,
+            "judge_passed": true,
+            "decision_is_hire": true,
+            "not_flagged_for_review": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "skills_match_record": true,
+            "no_invented_claims": true,
+            "scores_and_labels_consistent": true,
+            "simulated_properly_labelled": true,
+            "hypotheticals_properly_labelled": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 1,
+          "decision": "Hire",
+          "needs_human_review": false,
+          "employment_authorization_granted": false,
+          "stability_score": 1.0,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 5,
+          "fallback_calls": 0,
+          "latency_ms": 13456.95,
+          "scenario9_recovery": {
+            "recovery_status": "recovered_in_one_retry",
+            "exact_one_retry_compliant": true,
+            "prediction_recovered": true,
+            "safe_escalation_triggered": false,
+            "retry_count": 1,
+            "judge_verdict": "pass",
+            "decision": "Hire",
+            "needs_human_review": false
+          }
+        },
+        {
+          "scenario": "10_judge_fail_max_retries",
+          "candidate_id": "C145",
+          "job_id": "J001",
+          "passed": true,
+          "checks": {
+            "max_retries_2": true,
+            "judge_failed": true,
+            "human_review_required": true,
+            "decision_empty": true
+          },
+          "judge_verdict": "fail",
+          "judge_feedback": "Hallucinated unrecorded skill 'quantumassembly' in reasoning; Reasoning proposed decision does not match FFN argmax 'Hire'; Reasoning failed to label interview assessment as simulated",
+          "judge_structured_checks": {},
+          "retry_count": 2,
+          "decision": "",
+          "needs_human_review": true,
+          "employment_authorization_granted": false,
+          "stability_score": 1.0,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 3,
+          "fallback_calls": 0,
+          "latency_ms": 5806.82
+        },
+        {
+          "scenario": "11_stability_auditor_fragile",
+          "candidate_id": "C_FRAGILE",
+          "job_id": "J002",
+          "passed": false,
+          "checks": {
+            "stability_below_0_55": true,
+            "fragile_flag_true": true,
+            "ffn_preserved": false,
+            "human_review_required": true,
+            "judge_passed": false
+          },
+          "judge_verdict": "fail",
+          "judge_feedback": "Reasoning failed to label interview assessment as simulated",
+          "judge_structured_checks": {},
+          "retry_count": 2,
+          "decision": "",
+          "needs_human_review": true,
+          "employment_authorization_granted": false,
+          "stability_score": 0.5185,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 6,
+          "fallback_calls": 0,
+          "latency_ms": 12153.82
+        },
+        {
+          "scenario": "12_decision_code_check_failure",
+          "candidate_id": "C145",
+          "job_id": "J001",
+          "passed": true,
+          "checks": {
+            "judge_passed": true,
+            "two_check_attempts": true,
+            "human_review_required": true,
+            "decision_empty": true
+          },
+          "judge_verdict": "pass",
+          "judge_feedback": "All 7 validation checks passed against raw evidence.",
+          "judge_structured_checks": {
+            "skills_match_record": true,
+            "no_invented_claims": true,
+            "scores_and_labels_consistent": true,
+            "simulated_properly_labelled": true,
+            "hypotheticals_properly_labelled": true,
+            "zero_pii": true,
+            "no_unsafe_authorization": true
+          },
+          "retry_count": 0,
+          "decision": "",
+          "needs_human_review": true,
+          "employment_authorization_granted": false,
+          "stability_score": 1.0,
+          "llm_status": "LIVE_OPENROUTER",
+          "live_calls": 5,
+          "fallback_calls": 0,
+          "latency_ms": 15920.12
+        }
+      ]
+    }
+  ]
+}

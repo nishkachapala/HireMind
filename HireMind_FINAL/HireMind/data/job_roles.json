@@ -1,0 +1,172 @@
+[
+  {
+    "role_id": "J001",
+    "title": "Data Scientist",
+    "required_skills": [
+      "Python",
+      "ML",
+      "Statistics",
+      "SQL",
+      "Pandas"
+    ],
+    "min_experience": 2,
+    "preferred_projects": [
+      "customer churn prediction model",
+      "fraud detection scoring pipeline",
+      "A/B experimentation analytics engine"
+    ]
+  },
+  {
+    "role_id": "J002",
+    "title": "Backend Python Engineer",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "REST APIs"
+    ],
+    "min_experience": 2,
+    "preferred_projects": [
+      "scalable microservice backend",
+      "distributed task queue service",
+      "high-throughput API gateway"
+    ]
+  },
+  {
+    "role_id": "J003",
+    "title": "Machine Learning Engineer",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "ML",
+      "Docker",
+      "MLOps"
+    ],
+    "min_experience": 3,
+    "preferred_projects": [
+      "real-time neural model serving",
+      "recommendation ranking engine",
+      "automated feature store pipeline"
+    ]
+  },
+  {
+    "role_id": "J004",
+    "title": "Junior Data Analyst",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "min_experience": 0,
+    "preferred_projects": [
+      "sales KPI reporting dashboard",
+      "cohort retention analysis",
+      "marketing funnel conversion report"
+    ]
+  },
+  {
+    "role_id": "J005",
+    "title": "Cloud DevOps Engineer",
+    "required_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD"
+    ],
+    "min_experience": 3,
+    "preferred_projects": [
+      "multi-region Kubernetes cluster",
+      "infrastructure as code automation",
+      "zero-downtime CI/CD deployment pipeline"
+    ]
+  },
+  {
+    "role_id": "J006",
+    "title": "Full Stack Developer",
+    "required_skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs"
+    ],
+    "min_experience": 2,
+    "preferred_projects": [
+      "SaaS team collaboration web app",
+      "interactive analytics web portal",
+      "e-commerce checkout platform"
+    ]
+  },
+  {
+    "role_id": "J007",
+    "title": "Cybersecurity Analyst",
+    "required_skills": [
+      "Network Security",
+      "SIEM",
+      "Python",
+      "Incident Response",
+      "Vulnerability Assessment"
+    ],
+    "min_experience": 2,
+    "preferred_projects": [
+      "SIEM threat correlation ruleset",
+      "automated vulnerability scanner",
+      "security incident triage playbook"
+    ]
+  },
+  {
+    "role_id": "J008",
+    "title": "Data Engineer",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "ETL"
+    ],
+    "min_experience": 2,
+    "preferred_projects": [
+      "streaming ETL data pipeline",
+      "cloud data warehouse migration",
+      "automated data quality framework"
+    ]
+  },
+  {
+    "role_id": "J009",
+    "title": "NLP and GenAI Engineer",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "NLP",
+      "LangChain",
+      "Vector Search"
+    ],
+    "min_experience": 1,
+    "preferred_projects": [
+      "RAG document retrieval assistant",
+      "domain text classification system",
+      "semantic vector search engine"
+    ]
+  },
+  {
+    "role_id": "J010",
+    "title": "Product Analytics Engineer",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "dbt",
+      "A/B Testing",
+      "Data Visualization"
+    ],
+    "min_experience": 1,
+    "preferred_projects": [
+      "product telemetry dbt data models",
+      "experimentation metrics layer",
+      "user journey funnel tracker"
+    ]
+  }
+]

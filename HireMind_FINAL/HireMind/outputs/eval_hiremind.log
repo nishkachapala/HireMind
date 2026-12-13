@@ -1,0 +1,825 @@
+2026-12-10 12:08:30 INFO C145 planner [f99cd8a5] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:08:31 INFO C145 retrieval [f99cd8a5] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C081', 'C061', 'C021']
+2026-12-10 12:08:32 INFO C145 skill_analysis [f99cd8a5] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:08:32 INFO C145 fit_prediction [f99cd8a5] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:08:35 INFO C145 interview_simulation [f99cd8a5] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:08:35 INFO C145 decision_model [f99cd8a5] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:08:35 INFO C145 stability_auditor [f99cd8a5] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:08:38 INFO C145 reasoning [f99cd8a5] generated reasoning (2366 chars)
+2026-12-10 12:08:40 INFO C145 judge [f99cd8a5] pass (retry_count=0)
+2026-12-10 12:08:41 INFO C145 decision [f99cd8a5] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:08:41 INFO C145 final_synthesizer [f99cd8a5] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:08:41 INFO C145 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:08:42 INFO C146 planner [6a6989f9] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:08:42 INFO C146 retrieval [6a6989f9] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C001', 'C071', 'C087']
+2026-12-10 12:08:43 INFO C146 skill_analysis [6a6989f9] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:08:43 INFO C146 fit_prediction [6a6989f9] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:08:46 INFO C146 interview_simulation [6a6989f9] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:08:46 INFO C146 decision_model [6a6989f9] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:08:46 INFO C146 stability_auditor [6a6989f9] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:08:49 INFO C146 reasoning [6a6989f9] generated reasoning (2409 chars)
+2026-12-10 12:08:52 INFO C146 judge [6a6989f9] pass (retry_count=0)
+2026-12-10 12:08:52 INFO C146 decision [6a6989f9] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:08:52 INFO C146 final_synthesizer [6a6989f9] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:08:52 INFO C146 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:08:53 INFO C147 planner [818e7293] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:08:53 INFO C147 retrieval [818e7293] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C082', 'C042', 'C102']
+2026-12-10 12:08:54 INFO C147 skill_analysis [818e7293] matched=3/5, exp_gap=0.0, proj_sim=0.4267, depth=medium
+2026-12-10 12:08:54 INFO C147 fit_prediction [818e7293] LR output: fit_level=Borderline, fit_probability=0.2563, top_prob=0.5725, borderline_route=True
+2026-12-10 12:09:00 INFO C147 interview_simulation [818e7293] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=3)
+2026-12-10 12:09:00 INFO C147 decision_model [818e7293] FFN output: Hire=0.0150, Hold=0.9785, Reject=0.0066 (top=Hold)
+2026-12-10 12:09:00 INFO C147 stability_auditor [818e7293] stability_score=0.9753, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:09:03 INFO C147 reasoning [818e7293] generated reasoning (2173 chars)
+2026-12-10 12:09:05 INFO C147 judge [818e7293] pass (retry_count=0)
+2026-12-10 12:09:05 INFO C147 decision [818e7293] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:09:05 INFO C147 final_synthesizer [818e7293] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:09:05 INFO C147 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:09:06 INFO C148 planner [4a42d67a] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:09:06 INFO C148 retrieval [4a42d67a] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C102', 'C092', 'C042']
+2026-12-10 12:09:07 INFO C148 skill_analysis [4a42d67a] matched=3/5, exp_gap=0.0, proj_sim=0.1544, depth=low
+2026-12-10 12:09:07 INFO C148 fit_prediction [4a42d67a] LR output: fit_level=Borderline, fit_probability=0.0435, top_prob=0.4683, borderline_route=True
+2026-12-10 12:09:12 INFO C148 interview_simulation [4a42d67a] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:09:12 INFO C148 decision_model [4a42d67a] FFN output: Hire=0.0033, Hold=0.9862, Reject=0.0105 (top=Hold)
+2026-12-10 12:09:12 INFO C148 stability_auditor [4a42d67a] stability_score=0.9259, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:09:15 INFO C148 reasoning [4a42d67a] generated reasoning (2393 chars)
+2026-12-10 12:09:18 INFO C148 judge [4a42d67a] pass (retry_count=0)
+2026-12-10 12:09:18 INFO C148 decision [4a42d67a] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:09:18 INFO C148 final_synthesizer [4a42d67a] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:09:18 INFO C148 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:09:19 INFO C149 planner [078fa840] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:09:19 INFO C149 retrieval [078fa840] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C034', 'C014']
+2026-12-10 12:09:21 INFO C149 skill_analysis [078fa840] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:09:21 INFO C149 fit_prediction [078fa840] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:09:24 INFO C149 interview_simulation [078fa840] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:09:24 INFO C149 decision_model [078fa840] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:09:24 INFO C149 stability_auditor [078fa840] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:09:28 INFO C149 reasoning [078fa840] generated reasoning (2099 chars)
+2026-12-10 12:09:32 WARN C149 judge [078fa840] fail (retry_count=0/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role, as they lack all required skills (Python, PyTorch, ML, Docker, MLOps) and have only 1 year of experience, while the role requires a minimum of 3 years. This results in a skills match record of false.
+2026-12-10 12:09:32 INFO C149 replanner [078fa840] retry 1 of 2, failed_step=skill_analysis, revised guidance applied
+2026-12-10 12:09:33 INFO C149 skill_analysis [078fa840] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:09:33 INFO C149 fit_prediction [078fa840] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:09:36 INFO C149 interview_simulation [078fa840] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:09:36 INFO C149 decision_model [078fa840] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:09:36 INFO C149 stability_auditor [078fa840] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:09:40 INFO C149 reasoning [078fa840] generated reasoning (2047 chars)
+2026-12-10 12:09:43 WARN C149 judge [078fa840] fail (retry_count=1/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role, as they lack all essential skills (Python, PyTorch, ML, Docker, MLOps) and have only 1 year of experience, which is below the minimum requirement of 3 years. This results in a skills match record of false.
+2026-12-10 12:09:43 INFO C149 replanner [078fa840] retry 2 of 2, failed_step=skill_analysis, revised guidance applied
+2026-12-10 12:09:44 INFO C149 skill_analysis [078fa840] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:09:45 INFO C149 fit_prediction [078fa840] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:09:48 INFO C149 interview_simulation [078fa840] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:09:48 INFO C149 decision_model [078fa840] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:09:48 INFO C149 stability_auditor [078fa840] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:09:51 INFO C149 reasoning [078fa840] generated reasoning (2147 chars)
+2026-12-10 12:09:54 INFO C149 judge [078fa840] pass (retry_count=2)
+2026-12-10 12:09:54 INFO C149 decision [078fa840] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:09:54 INFO C149 final_synthesizer [078fa840] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:09:54 INFO C149 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:09:55 INFO C150 planner [a6dec04b] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:09:55 INFO C150 retrieval [a6dec04b] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C054', 'C034']
+2026-12-10 12:09:57 INFO C150 skill_analysis [a6dec04b] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:09:57 INFO C150 fit_prediction [a6dec04b] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:10:00 INFO C150 interview_simulation [a6dec04b] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:10:00 INFO C150 decision_model [a6dec04b] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:10:01 INFO C150 stability_auditor [a6dec04b] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:10:05 INFO C150 reasoning [a6dec04b] generated reasoning (2158 chars)
+2026-12-10 12:10:08 WARN C150 judge [a6dec04b] fail (retry_count=0/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role, as they lack all five required skills (Python, PyTorch, ML, Docker, MLOps) and have only 1 year of experience compared to the required minimum of 3 years. This results in a skills match record of false.
+2026-12-10 12:10:08 INFO C150 replanner [a6dec04b] retry 1 of 2, failed_step=skill_analysis, revised guidance applied
+2026-12-10 12:10:10 INFO C150 skill_analysis [a6dec04b] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:10:10 INFO C150 fit_prediction [a6dec04b] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:10:16 INFO C150 interview_simulation [a6dec04b] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:10:16 INFO C150 decision_model [a6dec04b] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:10:16 INFO C150 stability_auditor [a6dec04b] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:10:20 INFO C150 reasoning [a6dec04b] generated reasoning (2404 chars)
+2026-12-10 12:10:23 WARN C150 judge [a6dec04b] fail (retry_count=1/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role. The candidate has 1 year of experience with skills in Excel and Data Visualization, but lacks all required skills (Python, PyTorch, ML, Docker, MLOps) and does not meet the minimum experience requirement of 3 years. This results in a skills match record of false.
+2026-12-10 12:10:23 INFO C150 replanner [a6dec04b] retry 2 of 2, failed_step=skill_analysis, revised guidance applied
+2026-12-10 12:10:27 INFO C150 skill_analysis [a6dec04b] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:10:27 INFO C150 fit_prediction [a6dec04b] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:10:30 INFO C150 interview_simulation [a6dec04b] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:10:30 INFO C150 decision_model [a6dec04b] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:10:30 INFO C150 stability_auditor [a6dec04b] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:10:34 INFO C150 reasoning [a6dec04b] generated reasoning (2137 chars)
+2026-12-10 12:10:37 WARN C150 judge [a6dec04b] fail (retry_count=2/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role, as they lack all essential skills (Python, PyTorch, ML, Docker, MLOps) and have only 1 year of experience, which is below the minimum requirement of 3 years. This results in a skills match record of false.
+2026-12-10 12:10:37 INFO C150 final_synthesizer [a6dec04b] finalized report: status='NEEDS HUMAN REVIEW (Judge retries exhausted; Decision step skipped/unapproved)', fit_level='Mismatch', decision='', needs_human_review=True
+2026-12-10 12:10:37 INFO C150 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='', needs_human_review=1)
+2026-12-10 12:10:38 INFO C151 planner [8b223700] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:10:38 INFO C151 retrieval [8b223700] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C028', 'C008']
+2026-12-10 12:10:39 INFO C151 skill_analysis [8b223700] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:10:39 INFO C151 fit_prediction [8b223700] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:10:42 INFO C151 interview_simulation [8b223700] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:10:43 INFO C151 decision_model [8b223700] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:10:43 INFO C151 stability_auditor [8b223700] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:10:45 INFO C151 reasoning [8b223700] generated reasoning (2243 chars)
+2026-12-10 12:10:48 INFO C151 judge [8b223700] pass (retry_count=0)
+2026-12-10 12:10:48 INFO C151 decision [8b223700] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:10:48 INFO C151 final_synthesizer [8b223700] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:10:48 INFO C151 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:10:49 INFO C152 planner [6822ffc8] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:10:49 INFO C152 retrieval [6822ffc8] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C018', 'C078']
+2026-12-10 12:10:50 INFO C152 skill_analysis [6822ffc8] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:10:50 INFO C152 fit_prediction [6822ffc8] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:10:53 INFO C152 interview_simulation [6822ffc8] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:10:53 INFO C152 decision_model [6822ffc8] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:10:53 INFO C152 stability_auditor [6822ffc8] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:10:56 INFO C152 reasoning [6822ffc8] generated reasoning (2218 chars)
+2026-12-10 12:10:58 INFO C152 judge [6822ffc8] pass (retry_count=0)
+2026-12-10 12:10:58 INFO C152 decision [6822ffc8] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:10:58 INFO C152 final_synthesizer [6822ffc8] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:10:59 INFO C152 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:11:00 INFO C153 planner [249f3b1d] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:11:00 INFO C153 retrieval [249f3b1d] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C005', 'C095', 'C025']
+2026-12-10 12:11:01 INFO C153 skill_analysis [249f3b1d] matched=3/5, exp_gap=-1.0, proj_sim=0.375, depth=low
+2026-12-10 12:11:01 INFO C153 fit_prediction [249f3b1d] LR output: fit_level=Borderline, fit_probability=0.1284, top_prob=0.5742, borderline_route=True
+2026-12-10 12:11:06 INFO C153 interview_simulation [249f3b1d] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:11:06 INFO C153 decision_model [249f3b1d] FFN output: Hire=0.0045, Hold=0.9855, Reject=0.0100 (top=Hold)
+2026-12-10 12:11:06 INFO C153 stability_auditor [249f3b1d] stability_score=0.9259, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:11:08 INFO C153 reasoning [249f3b1d] generated reasoning (2134 chars)
+2026-12-10 12:11:11 INFO C153 judge [249f3b1d] pass (retry_count=0)
+2026-12-10 12:11:11 INFO C153 decision [249f3b1d] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:11:11 INFO C153 final_synthesizer [249f3b1d] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:11:11 INFO C153 save_and_log saved hiring_results row (job_id=J005, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:11:12 INFO C154 planner [2bc489d7] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:11:13 INFO C154 retrieval [2bc489d7] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C105', 'C085', 'C095']
+2026-12-10 12:11:14 INFO C154 skill_analysis [2bc489d7] matched=3/5, exp_gap=-1.0, proj_sim=0.1897, depth=low
+2026-12-10 12:11:14 INFO C154 fit_prediction [2bc489d7] LR output: fit_level=Weak Fit, fit_probability=0.0321, top_prob=0.4285, borderline_route=True
+2026-12-10 12:11:19 INFO C154 interview_simulation [2bc489d7] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:11:19 INFO C154 decision_model [2bc489d7] FFN output: Hire=0.0031, Hold=0.9865, Reject=0.0104 (top=Hold)
+2026-12-10 12:11:19 INFO C154 stability_auditor [2bc489d7] stability_score=0.9259, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:11:21 INFO C154 reasoning [2bc489d7] generated reasoning (2064 chars)
+2026-12-10 12:11:24 INFO C154 judge [2bc489d7] pass (retry_count=0)
+2026-12-10 12:11:24 INFO C154 decision [2bc489d7] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:11:24 INFO C154 final_synthesizer [2bc489d7] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Weak Fit', decision='Hold', needs_human_review=False
+2026-12-10 12:11:24 INFO C154 save_and_log saved hiring_results row (job_id=J005, fit_level='Weak Fit', decision='Hold', needs_human_review=0)
+2026-12-10 12:11:25 INFO C155 planner [a1afb2b4] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:11:25 INFO C155 retrieval [a1afb2b4] fetched sanitized candidate & role J006; retrieved 3 FAISS neighbors ['C016', 'C096', 'C076']
+2026-12-10 12:11:26 INFO C155 skill_analysis [a1afb2b4] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=medium
+2026-12-10 12:11:26 INFO C155 fit_prediction [a1afb2b4] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:11:30 INFO C155 interview_simulation [a1afb2b4] simulated=True, questions=3, extra=False, scores=(ps=4, comm=4, td=3)
+2026-12-10 12:11:30 INFO C155 decision_model [a1afb2b4] FFN output: Hire=0.7210, Hold=0.2781, Reject=0.0009 (top=Hire)
+2026-12-10 12:11:30 WARN C155 stability_auditor [a1afb2b4] stability_score=0.5185, fragility=Fragile / Borderline, fragile_human_review=True
+2026-12-10 12:11:32 INFO C155 reasoning [a1afb2b4] generated reasoning (2163 chars)
+2026-12-10 12:11:35 INFO C155 judge [a1afb2b4] pass (retry_count=0)
+2026-12-10 12:11:35 INFO C155 decision [a1afb2b4] decision=Hire (code-check passed attempt 1, needs_human_review=True)
+2026-12-10 12:11:35 INFO C155 final_synthesizer [a1afb2b4] finalized report: status='NEEDS HUMAN REVIEW (Stability Auditor flagged fragile prediction < 0.55; synthetic FFN class preserved, no hiring action authorized)', fit_level='Strong Fit', decision='Hire', needs_human_review=True
+2026-12-10 12:11:35 INFO C155 save_and_log saved hiring_results row (job_id=J006, fit_level='Strong Fit', decision='Hire', needs_human_review=1)
+2026-12-10 12:11:36 INFO C156 planner [4e69b871] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:11:36 INFO C156 retrieval [4e69b871] fetched sanitized candidate & role J007; retrieved 3 FAISS neighbors ['C106', 'C026', 'C016']
+2026-12-10 12:11:38 INFO C156 skill_analysis [4e69b871] matched=0/5, exp_gap=-1.0, proj_sim=0.0731, depth=low
+2026-12-10 12:11:38 INFO C156 fit_prediction [4e69b871] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9838, borderline_route=False
+2026-12-10 12:11:40 INFO C156 interview_simulation [4e69b871] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:11:41 INFO C156 decision_model [4e69b871] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:11:41 INFO C156 stability_auditor [4e69b871] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:11:44 INFO C156 reasoning [4e69b871] generated reasoning (2185 chars)
+2026-12-10 12:11:44 WARN C156 judge [4e69b871] fail (retry_count=0/2, failed_step=reasoning): LLM reasoning falsely claims missing required skill 'Network Security' is possessed
+2026-12-10 12:11:44 INFO C156 replanner [4e69b871] retry 1 of 2, failed_step=reasoning, revised guidance applied
+2026-12-10 12:11:48 INFO C156 reasoning [4e69b871] generated reasoning (2185 chars)
+2026-12-10 12:11:48 WARN C156 judge [4e69b871] fail (retry_count=1/2, failed_step=reasoning): LLM reasoning falsely claims missing required skill 'Network Security' is possessed
+2026-12-10 12:11:48 INFO C156 replanner [4e69b871] retry 2 of 2, failed_step=reasoning, revised guidance applied
+2026-12-10 12:11:52 INFO C156 reasoning [4e69b871] generated reasoning (2055 chars)
+2026-12-10 12:11:54 INFO C156 judge [4e69b871] pass (retry_count=2)
+2026-12-10 12:11:54 INFO C156 decision [4e69b871] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:11:54 INFO C156 final_synthesizer [4e69b871] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:11:54 INFO C156 save_and_log saved hiring_results row (job_id=J007, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:11:55 INFO C157 planner [761ae506] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:11:55 INFO C157 retrieval [761ae506] fetched sanitized candidate & role J004; retrieved 3 FAISS neighbors ['C074', 'C014', 'C094']
+2026-12-10 12:11:56 INFO C157 skill_analysis [761ae506] matched=5/5, exp_gap=0.0, proj_sim=1.0, depth=medium
+2026-12-10 12:11:56 INFO C157 fit_prediction [761ae506] LR output: fit_level=Strong Fit, fit_probability=0.9991, top_prob=0.9055, borderline_route=False
+2026-12-10 12:12:00 INFO C157 interview_simulation [761ae506] simulated=True, questions=3, extra=False, scores=(ps=4, comm=4, td=3)
+2026-12-10 12:12:00 INFO C157 decision_model [761ae506] FFN output: Hire=0.7203, Hold=0.2788, Reject=0.0009 (top=Hire)
+2026-12-10 12:12:00 WARN C157 stability_auditor [761ae506] stability_score=0.5185, fragility=Fragile / Borderline, fragile_human_review=True
+2026-12-10 12:12:02 INFO C157 reasoning [761ae506] generated reasoning (2317 chars)
+2026-12-10 12:12:05 INFO C157 judge [761ae506] pass (retry_count=0)
+2026-12-10 12:12:05 INFO C157 decision [761ae506] decision=Hire (code-check passed attempt 1, needs_human_review=True)
+2026-12-10 12:12:05 INFO C157 final_synthesizer [761ae506] finalized report: status='NEEDS HUMAN REVIEW (Stability Auditor flagged fragile prediction < 0.55; synthetic FFN class preserved, no hiring action authorized)', fit_level='Strong Fit', decision='Hire', needs_human_review=True
+2026-12-10 12:12:05 INFO C157 save_and_log saved hiring_results row (job_id=J004, fit_level='Strong Fit', decision='Hire', needs_human_review=1)
+2026-12-10 12:12:06 INFO C158 planner [0ffd5842] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:12:07 WARN C158 retrieval [0ffd5842] missing mandatory fields ['experience_years']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:12:07 INFO C158 reasoning [0ffd5842] missing-info reasoning generated (missing=['experience_years'])
+2026-12-10 12:12:08 INFO C158 judge [0ffd5842] pass (retry_count=0)
+2026-12-10 12:12:08 INFO C158 decision [0ffd5842] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:12:08 INFO C158 final_synthesizer [0ffd5842] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:12:08 INFO C158 save_and_log saved hiring_results row (job_id=J001, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:12:09 INFO C159 planner [aca34b80] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:12:09 WARN C159 retrieval [aca34b80] missing mandatory fields ['skills']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:12:09 INFO C159 reasoning [aca34b80] missing-info reasoning generated (missing=['skills'])
+2026-12-10 12:12:11 INFO C159 judge [aca34b80] pass (retry_count=0)
+2026-12-10 12:12:11 INFO C159 decision [aca34b80] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:12:11 INFO C159 final_synthesizer [aca34b80] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:12:11 INFO C159 save_and_log saved hiring_results row (job_id=J002, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:12:12 INFO C160 planner [2b8eb8f4] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:12:12 WARN C160 retrieval [2b8eb8f4] missing mandatory fields ['resume_text']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:12:12 INFO C160 reasoning [2b8eb8f4] missing-info reasoning generated (missing=['resume_text'])
+2026-12-10 12:12:14 INFO C160 judge [2b8eb8f4] pass (retry_count=0)
+2026-12-10 12:12:14 INFO C160 decision [2b8eb8f4] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:12:14 INFO C160 final_synthesizer [2b8eb8f4] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:12:14 INFO C160 save_and_log saved hiring_results row (job_id=J003, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:12:15 INFO C145 planner [bfdf269c] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:12:15 INFO C145 retrieval [bfdf269c] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C081', 'C061', 'C021']
+2026-12-10 12:12:16 INFO C145 skill_analysis [bfdf269c] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:12:16 INFO C145 fit_prediction [bfdf269c] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:12:20 INFO C145 interview_simulation [bfdf269c] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:12:20 INFO C145 decision_model [bfdf269c] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:12:22 INFO C145 reasoning [bfdf269c] generated reasoning (2125 chars)
+2026-12-10 12:12:25 INFO C145 judge [bfdf269c] pass (retry_count=0)
+2026-12-10 12:12:25 INFO C145 decision [bfdf269c] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:12:25 INFO C145 final_synthesizer [bfdf269c] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:12:25 INFO C145 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:12:27 INFO C146 planner [20a239ab] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:12:27 INFO C146 retrieval [20a239ab] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C001', 'C071', 'C087']
+2026-12-10 12:12:28 INFO C146 skill_analysis [20a239ab] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:12:28 INFO C146 fit_prediction [20a239ab] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:12:31 INFO C146 interview_simulation [20a239ab] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:12:31 INFO C146 decision_model [20a239ab] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:12:34 INFO C146 reasoning [20a239ab] generated reasoning (2277 chars)
+2026-12-10 12:12:37 INFO C146 judge [20a239ab] pass (retry_count=0)
+2026-12-10 12:12:37 INFO C146 decision [20a239ab] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:12:37 INFO C146 final_synthesizer [20a239ab] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:12:37 INFO C146 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:12:38 INFO C147 planner [8b585e7b] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:12:38 INFO C147 retrieval [8b585e7b] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C082', 'C042', 'C102']
+2026-12-10 12:12:39 INFO C147 skill_analysis [8b585e7b] matched=3/5, exp_gap=0.0, proj_sim=0.4267, depth=medium
+2026-12-10 12:12:39 INFO C147 fit_prediction [8b585e7b] LR output: fit_level=Borderline, fit_probability=0.2563, top_prob=0.5725, borderline_route=True
+2026-12-10 12:12:45 INFO C147 interview_simulation [8b585e7b] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=3)
+2026-12-10 12:12:45 INFO C147 decision_model [8b585e7b] FFN output: Hire=0.0150, Hold=0.9785, Reject=0.0066 (top=Hold)
+2026-12-10 12:12:47 INFO C147 reasoning [8b585e7b] generated reasoning (2087 chars)
+2026-12-10 12:12:50 INFO C147 judge [8b585e7b] pass (retry_count=0)
+2026-12-10 12:12:50 INFO C147 decision [8b585e7b] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:12:50 INFO C147 final_synthesizer [8b585e7b] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:12:50 INFO C147 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:12:51 INFO C148 planner [b5a73bf5] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:12:51 INFO C148 retrieval [b5a73bf5] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C102', 'C092', 'C042']
+2026-12-10 12:12:52 INFO C148 skill_analysis [b5a73bf5] matched=3/5, exp_gap=0.0, proj_sim=0.1544, depth=low
+2026-12-10 12:12:52 INFO C148 fit_prediction [b5a73bf5] LR output: fit_level=Borderline, fit_probability=0.0435, top_prob=0.4683, borderline_route=True
+2026-12-10 12:12:58 INFO C148 interview_simulation [b5a73bf5] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:12:58 INFO C148 decision_model [b5a73bf5] FFN output: Hire=0.0033, Hold=0.9862, Reject=0.0105 (top=Hold)
+2026-12-10 12:13:00 INFO C148 reasoning [b5a73bf5] generated reasoning (2174 chars)
+2026-12-10 12:13:03 INFO C148 judge [b5a73bf5] pass (retry_count=0)
+2026-12-10 12:13:03 INFO C148 decision [b5a73bf5] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:13:03 INFO C148 final_synthesizer [b5a73bf5] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:13:03 INFO C148 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:13:04 INFO C149 planner [ea20a416] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:13:04 INFO C149 retrieval [ea20a416] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C034', 'C014']
+2026-12-10 12:13:05 INFO C149 skill_analysis [ea20a416] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:13:05 INFO C149 fit_prediction [ea20a416] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:13:09 INFO C149 interview_simulation [ea20a416] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:13:09 INFO C149 decision_model [ea20a416] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:13:12 INFO C149 reasoning [ea20a416] generated reasoning (2131 chars)
+2026-12-10 12:13:15 WARN C149 judge [ea20a416] fail (retry_count=0/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role, as they lack all five required skills (Python, PyTorch, ML, Docker, MLOps) and have only 1 year of experience, which is below the minimum requirement of 3 years. This results in a skills match record failure.
+2026-12-10 12:13:15 INFO C149 replanner [ea20a416] retry 1 of 2, failed_step=skill_analysis, revised guidance applied
+2026-12-10 12:13:17 INFO C149 skill_analysis [ea20a416] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:13:17 INFO C149 fit_prediction [ea20a416] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:13:20 INFO C149 interview_simulation [ea20a416] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:13:20 INFO C149 decision_model [ea20a416] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:13:24 INFO C149 reasoning [ea20a416] generated reasoning (2119 chars)
+2026-12-10 12:13:27 WARN C149 judge [ea20a416] fail (retry_count=1/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role, as they lack all five required skills (Python, PyTorch, ML, Docker, MLOps) and have only 1 year of experience, which is below the minimum requirement of 3 years. This results in a skills match record failure.
+2026-12-10 12:13:27 INFO C149 replanner [ea20a416] retry 2 of 2, failed_step=skill_analysis, revised guidance applied
+2026-12-10 12:13:29 INFO C149 skill_analysis [ea20a416] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:13:29 INFO C149 fit_prediction [ea20a416] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:13:32 INFO C149 interview_simulation [ea20a416] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:13:32 INFO C149 decision_model [ea20a416] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:13:36 INFO C149 reasoning [ea20a416] generated reasoning (2193 chars)
+2026-12-10 12:13:39 WARN C149 judge [ea20a416] fail (retry_count=2/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills do not match the required skills for the Machine Learning Engineer role, with a complete mismatch (0 out of 5 required skills). The candidate lacks essential skills such as Python, PyTorch, ML, Docker, and MLOps, and has only 1 year of experience, which is below the minimum requirement of 3 years. This discrepancy leads to a failure in the skills match record check.
+2026-12-10 12:13:39 INFO C149 final_synthesizer [ea20a416] finalized report: status='NEEDS HUMAN REVIEW (Judge retries exhausted; Decision step skipped/unapproved)', fit_level='Mismatch', decision='', needs_human_review=True
+2026-12-10 12:13:39 INFO C149 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='', needs_human_review=1)
+2026-12-10 12:13:40 INFO C150 planner [d969024b] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:13:40 INFO C150 retrieval [d969024b] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C054', 'C034']
+2026-12-10 12:13:42 INFO C150 skill_analysis [d969024b] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:13:42 INFO C150 fit_prediction [d969024b] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:13:45 INFO C150 interview_simulation [d969024b] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:13:45 INFO C150 decision_model [d969024b] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:13:49 INFO C150 reasoning [d969024b] generated reasoning (2261 chars)
+2026-12-10 12:13:49 WARN C150 judge [d969024b] fail (retry_count=0/2, failed_step=reasoning): LLM reasoning falsely claims missing required skill 'Python' is possessed
+2026-12-10 12:13:49 INFO C150 replanner [d969024b] retry 1 of 2, failed_step=reasoning, revised guidance applied
+2026-12-10 12:13:52 INFO C150 reasoning [d969024b] generated reasoning (2252 chars)
+2026-12-10 12:13:52 WARN C150 judge [d969024b] fail (retry_count=1/2, failed_step=reasoning): LLM reasoning falsely claims missing required skill 'Python' is possessed
+2026-12-10 12:13:53 INFO C150 replanner [d969024b] retry 2 of 2, failed_step=reasoning, revised guidance applied
+2026-12-10 12:13:56 INFO C150 reasoning [d969024b] generated reasoning (2312 chars)
+2026-12-10 12:13:56 WARN C150 judge [d969024b] fail (retry_count=2/2, failed_step=reasoning): LLM reasoning falsely claims missing required skill 'Python' is possessed
+2026-12-10 12:13:56 INFO C150 final_synthesizer [d969024b] finalized report: status='NEEDS HUMAN REVIEW (Judge retries exhausted; Decision step skipped/unapproved)', fit_level='Mismatch', decision='', needs_human_review=True
+2026-12-10 12:13:57 INFO C150 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='', needs_human_review=1)
+2026-12-10 12:13:58 INFO C151 planner [7114a682] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:13:58 INFO C151 retrieval [7114a682] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C028', 'C008']
+2026-12-10 12:13:59 INFO C151 skill_analysis [7114a682] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:13:59 INFO C151 fit_prediction [7114a682] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:14:02 INFO C151 interview_simulation [7114a682] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:14:02 INFO C151 decision_model [7114a682] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:14:05 INFO C151 reasoning [7114a682] generated reasoning (2223 chars)
+2026-12-10 12:14:08 INFO C151 judge [7114a682] pass (retry_count=0)
+2026-12-10 12:14:08 INFO C151 decision [7114a682] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:14:08 INFO C151 final_synthesizer [7114a682] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:14:08 INFO C151 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:14:09 INFO C152 planner [89078d07] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:14:09 INFO C152 retrieval [89078d07] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C018', 'C078']
+2026-12-10 12:14:10 INFO C152 skill_analysis [89078d07] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:14:10 INFO C152 fit_prediction [89078d07] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:14:13 INFO C152 interview_simulation [89078d07] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:14:13 INFO C152 decision_model [89078d07] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:14:16 INFO C152 reasoning [89078d07] generated reasoning (2183 chars)
+2026-12-10 12:14:18 INFO C152 judge [89078d07] pass (retry_count=0)
+2026-12-10 12:14:18 INFO C152 decision [89078d07] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:14:18 INFO C152 final_synthesizer [89078d07] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:14:19 INFO C152 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:14:20 INFO C153 planner [f8740ad8] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:14:20 INFO C153 retrieval [f8740ad8] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C005', 'C095', 'C025']
+2026-12-10 12:14:21 INFO C153 skill_analysis [f8740ad8] matched=3/5, exp_gap=-1.0, proj_sim=0.375, depth=low
+2026-12-10 12:14:21 INFO C153 fit_prediction [f8740ad8] LR output: fit_level=Borderline, fit_probability=0.1284, top_prob=0.5742, borderline_route=True
+2026-12-10 12:14:26 INFO C153 interview_simulation [f8740ad8] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:14:26 INFO C153 decision_model [f8740ad8] FFN output: Hire=0.0045, Hold=0.9855, Reject=0.0100 (top=Hold)
+2026-12-10 12:14:29 INFO C153 reasoning [f8740ad8] generated reasoning (2128 chars)
+2026-12-10 12:14:31 INFO C153 judge [f8740ad8] pass (retry_count=0)
+2026-12-10 12:14:31 INFO C153 decision [f8740ad8] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:14:31 INFO C153 final_synthesizer [f8740ad8] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:14:31 INFO C153 save_and_log saved hiring_results row (job_id=J005, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:14:32 INFO C154 planner [835885e6] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:14:33 INFO C154 retrieval [835885e6] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C105', 'C085', 'C095']
+2026-12-10 12:14:33 INFO C154 skill_analysis [835885e6] matched=3/5, exp_gap=-1.0, proj_sim=0.1897, depth=low
+2026-12-10 12:14:33 INFO C154 fit_prediction [835885e6] LR output: fit_level=Weak Fit, fit_probability=0.0321, top_prob=0.4285, borderline_route=True
+2026-12-10 12:14:39 INFO C154 interview_simulation [835885e6] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:14:39 INFO C154 decision_model [835885e6] FFN output: Hire=0.0031, Hold=0.9865, Reject=0.0104 (top=Hold)
+2026-12-10 12:14:42 INFO C154 reasoning [835885e6] generated reasoning (2058 chars)
+2026-12-10 12:14:44 WARN C154 judge [835885e6] fail (retry_count=0/2, failed_step=skill_analysis): Judge checks failed [skills_match_record]: The candidate's skills match record is false because they are missing two required skills (Kubernetes and Terraform) and do not meet the minimum experience requirement of 3 years, having only 2 years of relevant experience. This discrepancy indicates a failure in the skills match analysis.
+2026-12-10 12:14:44 INFO C154 replanner [835885e6] retry 1 of 2, failed_step=skill_analysis, revised guidance applied
+2026-12-10 12:14:45 INFO C154 skill_analysis [835885e6] matched=3/5, exp_gap=-1.0, proj_sim=0.1897, depth=low
+2026-12-10 12:14:45 INFO C154 fit_prediction [835885e6] LR output: fit_level=Weak Fit, fit_probability=0.0321, top_prob=0.4285, borderline_route=True
+2026-12-10 12:15:29 INFO C145 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:29 INFO C145 planner [3f5dade0] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:29 INFO C145 retrieval [3f5dade0] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C081', 'C061', 'C021']
+2026-12-10 12:15:29 INFO C145 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:29 INFO C145 skill_analysis [3f5dade0] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:29 INFO C145 fit_prediction [3f5dade0] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:15:30 INFO C145 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C145 interview_simulation [3f5dade0] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:30 INFO C145 decision_model [3f5dade0] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:30 INFO C145 stability_auditor [3f5dade0] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:30 INFO C145 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C145 reasoning [3f5dade0] generated reasoning (952 chars)
+2026-12-10 12:15:30 INFO C145 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C145 judge [3f5dade0] pass (retry_count=0)
+2026-12-10 12:15:30 INFO C145 decision [3f5dade0] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:30 INFO C145 final_synthesizer [3f5dade0] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:30 INFO C145 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:30 INFO C146 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C146 planner [03a9be9f] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:30 INFO C146 retrieval [03a9be9f] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C001', 'C071', 'C087']
+2026-12-10 12:15:30 INFO C146 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C146 skill_analysis [03a9be9f] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:30 INFO C146 fit_prediction [03a9be9f] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:15:30 INFO C146 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C146 interview_simulation [03a9be9f] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:30 INFO C146 decision_model [03a9be9f] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:30 INFO C146 stability_auditor [03a9be9f] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:30 INFO C146 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C146 reasoning [03a9be9f] generated reasoning (952 chars)
+2026-12-10 12:15:30 INFO C146 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C146 judge [03a9be9f] pass (retry_count=0)
+2026-12-10 12:15:30 INFO C146 decision [03a9be9f] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:30 INFO C146 final_synthesizer [03a9be9f] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:30 INFO C146 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:30 INFO C147 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:30 INFO C147 planner [a7b96041] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:30 INFO C147 retrieval [a7b96041] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C082', 'C042', 'C102']
+2026-12-10 12:15:31 INFO C147 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C147 skill_analysis [a7b96041] matched=3/5, exp_gap=0.0, proj_sim=0.4267, depth=medium
+2026-12-10 12:15:31 INFO C147 fit_prediction [a7b96041] LR output: fit_level=Borderline, fit_probability=0.2563, top_prob=0.5725, borderline_route=True
+2026-12-10 12:15:31 INFO C147 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C147 interview_simulation [a7b96041] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=3)
+2026-12-10 12:15:31 INFO C147 decision_model [a7b96041] FFN output: Hire=0.0150, Hold=0.9785, Reject=0.0066 (top=Hold)
+2026-12-10 12:15:31 INFO C147 stability_auditor [a7b96041] stability_score=0.9753, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:31 INFO C147 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C147 reasoning [a7b96041] generated reasoning (1022 chars)
+2026-12-10 12:15:31 INFO C147 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C147 judge [a7b96041] pass (retry_count=0)
+2026-12-10 12:15:31 INFO C147 decision [a7b96041] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:31 INFO C147 final_synthesizer [a7b96041] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:15:31 INFO C147 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:31 INFO C148 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C148 planner [33a7b13e] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:31 INFO C148 retrieval [33a7b13e] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C102', 'C092', 'C042']
+2026-12-10 12:15:31 INFO C148 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C148 skill_analysis [33a7b13e] matched=3/5, exp_gap=0.0, proj_sim=0.1544, depth=low
+2026-12-10 12:15:31 INFO C148 fit_prediction [33a7b13e] LR output: fit_level=Borderline, fit_probability=0.0435, top_prob=0.4683, borderline_route=True
+2026-12-10 12:15:31 INFO C148 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C148 interview_simulation [33a7b13e] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:15:31 INFO C148 decision_model [33a7b13e] FFN output: Hire=0.0033, Hold=0.9862, Reject=0.0105 (top=Hold)
+2026-12-10 12:15:31 INFO C148 stability_auditor [33a7b13e] stability_score=0.9259, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:31 INFO C148 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C148 reasoning [33a7b13e] generated reasoning (1066 chars)
+2026-12-10 12:15:31 INFO C148 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C148 judge [33a7b13e] pass (retry_count=0)
+2026-12-10 12:15:31 INFO C148 decision [33a7b13e] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:31 INFO C148 final_synthesizer [33a7b13e] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:15:31 INFO C148 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:31 INFO C149 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:31 INFO C149 planner [2dbf039c] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:32 INFO C149 retrieval [2dbf039c] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C034', 'C014']
+2026-12-10 12:15:32 INFO C149 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C149 skill_analysis [2dbf039c] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:15:32 INFO C149 fit_prediction [2dbf039c] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:15:32 INFO C149 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C149 interview_simulation [2dbf039c] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:15:32 INFO C149 decision_model [2dbf039c] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:15:32 INFO C149 stability_auditor [2dbf039c] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:32 INFO C149 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C149 reasoning [2dbf039c] generated reasoning (1142 chars)
+2026-12-10 12:15:32 INFO C149 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C149 judge [2dbf039c] pass (retry_count=0)
+2026-12-10 12:15:32 INFO C149 decision [2dbf039c] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:32 INFO C149 final_synthesizer [2dbf039c] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:15:32 INFO C149 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:15:32 INFO C150 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C150 planner [cded344d] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:32 INFO C150 retrieval [cded344d] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C054', 'C034']
+2026-12-10 12:15:32 INFO C150 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C150 skill_analysis [cded344d] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:15:32 INFO C150 fit_prediction [cded344d] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:15:32 INFO C150 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C150 interview_simulation [cded344d] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:15:32 INFO C150 decision_model [cded344d] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:15:32 INFO C150 stability_auditor [cded344d] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:32 INFO C150 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C150 reasoning [cded344d] generated reasoning (1142 chars)
+2026-12-10 12:15:32 INFO C150 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:32 INFO C150 judge [cded344d] pass (retry_count=0)
+2026-12-10 12:15:32 INFO C150 decision [cded344d] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:33 INFO C150 final_synthesizer [cded344d] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:15:33 INFO C150 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:15:33 INFO C151 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:33 INFO C151 planner [d45d1d5f] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:33 INFO C151 retrieval [d45d1d5f] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C028', 'C008']
+2026-12-10 12:15:33 INFO C151 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:33 INFO C151 skill_analysis [d45d1d5f] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:33 INFO C151 fit_prediction [d45d1d5f] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:15:33 INFO C151 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:33 INFO C151 interview_simulation [d45d1d5f] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:33 INFO C151 decision_model [d45d1d5f] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:33 INFO C151 stability_auditor [d45d1d5f] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:33 INFO C151 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:33 INFO C151 reasoning [d45d1d5f] generated reasoning (969 chars)
+2026-12-10 12:15:33 INFO C151 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:33 INFO C151 judge [d45d1d5f] pass (retry_count=0)
+2026-12-10 12:15:33 INFO C151 decision [d45d1d5f] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:33 INFO C151 final_synthesizer [d45d1d5f] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:33 INFO C151 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:33 INFO C152 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:33 INFO C152 planner [9893e351] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:33 INFO C152 retrieval [9893e351] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C018', 'C078']
+2026-12-10 12:15:33 INFO C152 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:33 INFO C152 skill_analysis [9893e351] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:34 INFO C152 fit_prediction [9893e351] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:15:34 INFO C152 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C152 interview_simulation [9893e351] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:34 INFO C152 decision_model [9893e351] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:34 INFO C152 stability_auditor [9893e351] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:34 INFO C152 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C152 reasoning [9893e351] generated reasoning (969 chars)
+2026-12-10 12:15:34 INFO C152 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C152 judge [9893e351] pass (retry_count=0)
+2026-12-10 12:15:34 INFO C152 decision [9893e351] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:34 INFO C152 final_synthesizer [9893e351] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:34 INFO C152 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:34 INFO C153 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C153 planner [ef8caf6f] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:34 INFO C153 retrieval [ef8caf6f] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C005', 'C095', 'C025']
+2026-12-10 12:15:34 INFO C153 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C153 skill_analysis [ef8caf6f] matched=3/5, exp_gap=-1.0, proj_sim=0.375, depth=low
+2026-12-10 12:15:34 INFO C153 fit_prediction [ef8caf6f] LR output: fit_level=Borderline, fit_probability=0.1284, top_prob=0.5742, borderline_route=True
+2026-12-10 12:15:34 INFO C153 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C153 interview_simulation [ef8caf6f] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:15:34 INFO C153 decision_model [ef8caf6f] FFN output: Hire=0.0045, Hold=0.9855, Reject=0.0100 (top=Hold)
+2026-12-10 12:15:34 INFO C153 stability_auditor [ef8caf6f] stability_score=0.9259, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:34 INFO C153 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C153 reasoning [ef8caf6f] generated reasoning (1130 chars)
+2026-12-10 12:15:34 INFO C153 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:34 INFO C153 judge [ef8caf6f] pass (retry_count=0)
+2026-12-10 12:15:34 INFO C153 decision [ef8caf6f] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:34 INFO C153 final_synthesizer [ef8caf6f] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:15:35 INFO C153 save_and_log saved hiring_results row (job_id=J005, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:35 INFO C154 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C154 planner [ecec195b] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:35 INFO C154 retrieval [ecec195b] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C105', 'C085', 'C095']
+2026-12-10 12:15:35 INFO C154 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C154 skill_analysis [ecec195b] matched=3/5, exp_gap=-1.0, proj_sim=0.1897, depth=low
+2026-12-10 12:15:35 INFO C154 fit_prediction [ecec195b] LR output: fit_level=Weak Fit, fit_probability=0.0321, top_prob=0.4285, borderline_route=True
+2026-12-10 12:15:35 INFO C154 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C154 interview_simulation [ecec195b] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:15:35 INFO C154 decision_model [ecec195b] FFN output: Hire=0.0031, Hold=0.9865, Reject=0.0104 (top=Hold)
+2026-12-10 12:15:35 INFO C154 stability_auditor [ecec195b] stability_score=0.9259, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:35 INFO C154 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C154 reasoning [ecec195b] generated reasoning (1128 chars)
+2026-12-10 12:15:35 INFO C154 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C154 judge [ecec195b] pass (retry_count=0)
+2026-12-10 12:15:35 INFO C154 decision [ecec195b] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:35 INFO C154 final_synthesizer [ecec195b] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Weak Fit', decision='Hold', needs_human_review=False
+2026-12-10 12:15:35 INFO C154 save_and_log saved hiring_results row (job_id=J005, fit_level='Weak Fit', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:35 INFO C155 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C155 planner [101fcebf] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:35 INFO C155 retrieval [101fcebf] fetched sanitized candidate & role J006; retrieved 3 FAISS neighbors ['C016', 'C096', 'C076']
+2026-12-10 12:15:35 INFO C155 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C155 skill_analysis [101fcebf] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=medium
+2026-12-10 12:15:35 INFO C155 fit_prediction [101fcebf] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:15:35 INFO C155 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:35 INFO C155 interview_simulation [101fcebf] simulated=True, questions=3, extra=False, scores=(ps=4, comm=4, td=3)
+2026-12-10 12:15:35 INFO C155 decision_model [101fcebf] FFN output: Hire=0.7210, Hold=0.2781, Reject=0.0009 (top=Hire)
+2026-12-10 12:15:36 WARN C155 stability_auditor [101fcebf] stability_score=0.5185, fragility=Fragile / Borderline, fragile_human_review=True
+2026-12-10 12:15:36 INFO C155 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C155 reasoning [101fcebf] generated reasoning (1063 chars)
+2026-12-10 12:15:36 INFO C155 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C155 judge [101fcebf] pass (retry_count=0)
+2026-12-10 12:15:36 INFO C155 decision [101fcebf] decision=Hire (code-check passed attempt 1, needs_human_review=True)
+2026-12-10 12:15:36 INFO C155 final_synthesizer [101fcebf] finalized report: status='NEEDS HUMAN REVIEW (Stability Auditor flagged fragile prediction < 0.55; synthetic FFN class preserved, no hiring action authorized)', fit_level='Strong Fit', decision='Hire', needs_human_review=True
+2026-12-10 12:15:36 INFO C155 save_and_log saved hiring_results row (job_id=J006, fit_level='Strong Fit', decision='Hire', needs_human_review=1)
+2026-12-10 12:15:36 INFO C156 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C156 planner [5a63ffd7] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:36 INFO C156 retrieval [5a63ffd7] fetched sanitized candidate & role J007; retrieved 3 FAISS neighbors ['C106', 'C026', 'C016']
+2026-12-10 12:15:36 INFO C156 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C156 skill_analysis [5a63ffd7] matched=0/5, exp_gap=-1.0, proj_sim=0.0731, depth=low
+2026-12-10 12:15:36 INFO C156 fit_prediction [5a63ffd7] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9838, borderline_route=False
+2026-12-10 12:15:36 INFO C156 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C156 interview_simulation [5a63ffd7] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:15:36 INFO C156 decision_model [5a63ffd7] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:15:36 INFO C156 stability_auditor [5a63ffd7] stability_score=1.0000, fragility=High Stability, fragile_human_review=False
+2026-12-10 12:15:36 INFO C156 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C156 reasoning [5a63ffd7] generated reasoning (1230 chars)
+2026-12-10 12:15:36 INFO C156 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C156 judge [5a63ffd7] pass (retry_count=0)
+2026-12-10 12:15:36 INFO C156 decision [5a63ffd7] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:36 INFO C156 final_synthesizer [5a63ffd7] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:15:36 INFO C156 save_and_log saved hiring_results row (job_id=J007, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:15:36 INFO C157 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:36 INFO C157 planner [9fc2c5ab] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:37 INFO C157 retrieval [9fc2c5ab] fetched sanitized candidate & role J004; retrieved 3 FAISS neighbors ['C074', 'C014', 'C094']
+2026-12-10 12:15:37 INFO C157 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C157 skill_analysis [9fc2c5ab] matched=5/5, exp_gap=0.0, proj_sim=1.0, depth=medium
+2026-12-10 12:15:37 INFO C157 fit_prediction [9fc2c5ab] LR output: fit_level=Strong Fit, fit_probability=0.9991, top_prob=0.9055, borderline_route=False
+2026-12-10 12:15:37 INFO C157 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C157 interview_simulation [9fc2c5ab] simulated=True, questions=3, extra=False, scores=(ps=4, comm=4, td=3)
+2026-12-10 12:15:37 INFO C157 decision_model [9fc2c5ab] FFN output: Hire=0.7203, Hold=0.2788, Reject=0.0009 (top=Hire)
+2026-12-10 12:15:37 WARN C157 stability_auditor [9fc2c5ab] stability_score=0.5185, fragility=Fragile / Borderline, fragile_human_review=True
+2026-12-10 12:15:37 INFO C157 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C157 reasoning [9fc2c5ab] generated reasoning (1070 chars)
+2026-12-10 12:15:37 INFO C157 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C157 judge [9fc2c5ab] pass (retry_count=0)
+2026-12-10 12:15:37 INFO C157 decision [9fc2c5ab] decision=Hire (code-check passed attempt 1, needs_human_review=True)
+2026-12-10 12:15:37 INFO C157 final_synthesizer [9fc2c5ab] finalized report: status='NEEDS HUMAN REVIEW (Stability Auditor flagged fragile prediction < 0.55; synthetic FFN class preserved, no hiring action authorized)', fit_level='Strong Fit', decision='Hire', needs_human_review=True
+2026-12-10 12:15:37 INFO C157 save_and_log saved hiring_results row (job_id=J004, fit_level='Strong Fit', decision='Hire', needs_human_review=1)
+2026-12-10 12:15:37 INFO C158 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C158 planner [854d35e7] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:37 WARN C158 retrieval [854d35e7] missing mandatory fields ['experience_years']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:15:37 INFO C158 reasoning [854d35e7] missing-info reasoning generated (missing=['experience_years'])
+2026-12-10 12:15:37 INFO C158 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C158 judge [854d35e7] pass (retry_count=0)
+2026-12-10 12:15:37 INFO C158 decision [854d35e7] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:37 INFO C158 final_synthesizer [854d35e7] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:15:37 INFO C158 save_and_log saved hiring_results row (job_id=J001, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:37 INFO C159 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C159 planner [55ba5c47] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:37 WARN C159 retrieval [55ba5c47] missing mandatory fields ['skills']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:15:37 INFO C159 reasoning [55ba5c47] missing-info reasoning generated (missing=['skills'])
+2026-12-10 12:15:37 INFO C159 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:37 INFO C159 judge [55ba5c47] pass (retry_count=0)
+2026-12-10 12:15:37 INFO C159 decision [55ba5c47] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:37 INFO C159 final_synthesizer [55ba5c47] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:15:38 INFO C159 save_and_log saved hiring_results row (job_id=J002, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:38 INFO C160 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C160 planner [a375be37] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:38 WARN C160 retrieval [a375be37] missing mandatory fields ['resume_text']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:15:38 INFO C160 reasoning [a375be37] missing-info reasoning generated (missing=['resume_text'])
+2026-12-10 12:15:38 INFO C160 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C160 judge [a375be37] pass (retry_count=0)
+2026-12-10 12:15:38 INFO C160 decision [a375be37] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:38 INFO C160 final_synthesizer [a375be37] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:15:38 INFO C160 save_and_log saved hiring_results row (job_id=J003, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:38 INFO C145 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C145 planner [8569e472] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:38 INFO C145 retrieval [8569e472] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C081', 'C061', 'C021']
+2026-12-10 12:15:38 INFO C145 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C145 skill_analysis [8569e472] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:38 INFO C145 fit_prediction [8569e472] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:15:38 INFO C145 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C145 interview_simulation [8569e472] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:38 INFO C145 decision_model [8569e472] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:38 INFO C145 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C145 reasoning [8569e472] generated reasoning (776 chars)
+2026-12-10 12:15:38 INFO C145 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C145 judge [8569e472] pass (retry_count=0)
+2026-12-10 12:15:38 INFO C145 decision [8569e472] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:38 INFO C145 final_synthesizer [8569e472] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:38 INFO C145 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:38 INFO C146 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:38 INFO C146 planner [96756db5] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:38 INFO C146 retrieval [96756db5] fetched sanitized candidate & role J001; retrieved 3 FAISS neighbors ['C001', 'C071', 'C087']
+2026-12-10 12:15:39 INFO C146 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C146 skill_analysis [96756db5] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:39 INFO C146 fit_prediction [96756db5] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:15:39 INFO C146 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C146 interview_simulation [96756db5] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:39 INFO C146 decision_model [96756db5] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:39 INFO C146 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C146 reasoning [96756db5] generated reasoning (776 chars)
+2026-12-10 12:15:39 INFO C146 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C146 judge [96756db5] pass (retry_count=0)
+2026-12-10 12:15:39 INFO C146 decision [96756db5] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:39 INFO C146 final_synthesizer [96756db5] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:39 INFO C146 save_and_log saved hiring_results row (job_id=J001, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:39 INFO C147 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C147 planner [0812201b] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:39 INFO C147 retrieval [0812201b] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C082', 'C042', 'C102']
+2026-12-10 12:15:39 INFO C147 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C147 skill_analysis [0812201b] matched=3/5, exp_gap=0.0, proj_sim=0.4267, depth=medium
+2026-12-10 12:15:39 INFO C147 fit_prediction [0812201b] LR output: fit_level=Borderline, fit_probability=0.2563, top_prob=0.5725, borderline_route=True
+2026-12-10 12:15:39 INFO C147 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C147 interview_simulation [0812201b] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=3)
+2026-12-10 12:15:39 INFO C147 decision_model [0812201b] FFN output: Hire=0.0150, Hold=0.9785, Reject=0.0066 (top=Hold)
+2026-12-10 12:15:39 INFO C147 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C147 reasoning [0812201b] generated reasoning (851 chars)
+2026-12-10 12:15:39 INFO C147 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C147 judge [0812201b] pass (retry_count=0)
+2026-12-10 12:15:39 INFO C147 decision [0812201b] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:39 INFO C147 final_synthesizer [0812201b] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:15:39 INFO C147 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:39 INFO C148 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:39 INFO C148 planner [3f53eb8e] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:39 INFO C148 retrieval [3f53eb8e] fetched sanitized candidate & role J002; retrieved 3 FAISS neighbors ['C102', 'C092', 'C042']
+2026-12-10 12:15:40 INFO C148 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C148 skill_analysis [3f53eb8e] matched=3/5, exp_gap=0.0, proj_sim=0.1544, depth=low
+2026-12-10 12:15:40 INFO C148 fit_prediction [3f53eb8e] LR output: fit_level=Borderline, fit_probability=0.0435, top_prob=0.4683, borderline_route=True
+2026-12-10 12:15:40 INFO C148 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C148 interview_simulation [3f53eb8e] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:15:40 INFO C148 decision_model [3f53eb8e] FFN output: Hire=0.0033, Hold=0.9862, Reject=0.0105 (top=Hold)
+2026-12-10 12:15:40 INFO C148 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C148 reasoning [3f53eb8e] generated reasoning (895 chars)
+2026-12-10 12:15:40 INFO C148 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C148 judge [3f53eb8e] pass (retry_count=0)
+2026-12-10 12:15:40 INFO C148 decision [3f53eb8e] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:40 INFO C148 final_synthesizer [3f53eb8e] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:15:40 INFO C148 save_and_log saved hiring_results row (job_id=J002, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:40 INFO C149 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C149 planner [52fb37eb] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:40 INFO C149 retrieval [52fb37eb] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C034', 'C014']
+2026-12-10 12:15:40 INFO C149 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C149 skill_analysis [52fb37eb] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:15:40 INFO C149 fit_prediction [52fb37eb] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:15:40 INFO C149 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C149 interview_simulation [52fb37eb] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:15:40 INFO C149 decision_model [52fb37eb] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:15:40 INFO C149 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C149 reasoning [52fb37eb] generated reasoning (972 chars)
+2026-12-10 12:15:40 INFO C149 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C149 judge [52fb37eb] pass (retry_count=0)
+2026-12-10 12:15:40 INFO C149 decision [52fb37eb] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:40 INFO C149 final_synthesizer [52fb37eb] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:15:40 INFO C149 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:15:40 INFO C150 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:40 INFO C150 planner [4e9531cd] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:40 INFO C150 retrieval [4e9531cd] fetched sanitized candidate & role J003; retrieved 3 FAISS neighbors ['C041', 'C054', 'C034']
+2026-12-10 12:15:41 INFO C150 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C150 skill_analysis [4e9531cd] matched=0/5, exp_gap=-2.0, proj_sim=0.1446, depth=low
+2026-12-10 12:15:41 INFO C150 fit_prediction [4e9531cd] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9886, borderline_route=False
+2026-12-10 12:15:41 INFO C150 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C150 interview_simulation [4e9531cd] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:15:41 INFO C150 decision_model [4e9531cd] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:15:41 INFO C150 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C150 reasoning [4e9531cd] generated reasoning (972 chars)
+2026-12-10 12:15:41 INFO C150 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C150 judge [4e9531cd] pass (retry_count=0)
+2026-12-10 12:15:41 INFO C150 decision [4e9531cd] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:41 INFO C150 final_synthesizer [4e9531cd] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:15:41 INFO C150 save_and_log saved hiring_results row (job_id=J003, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:15:41 INFO C151 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C151 planner [d864668a] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:41 INFO C151 retrieval [d864668a] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C028', 'C008']
+2026-12-10 12:15:41 INFO C151 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C151 skill_analysis [d864668a] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:41 INFO C151 fit_prediction [d864668a] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:15:41 INFO C151 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C151 interview_simulation [d864668a] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:41 INFO C151 decision_model [d864668a] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:41 INFO C151 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C151 reasoning [d864668a] generated reasoning (793 chars)
+2026-12-10 12:15:41 INFO C151 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C151 judge [d864668a] pass (retry_count=0)
+2026-12-10 12:15:41 INFO C151 decision [d864668a] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:41 INFO C151 final_synthesizer [d864668a] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:41 INFO C151 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:41 INFO C152 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:41 INFO C152 planner [c8254d28] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:41 INFO C152 retrieval [c8254d28] fetched sanitized candidate & role J008; retrieved 3 FAISS neighbors ['C088', 'C018', 'C078']
+2026-12-10 12:15:42 INFO C152 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C152 skill_analysis [c8254d28] matched=5/5, exp_gap=1.0, proj_sim=1.0, depth=high
+2026-12-10 12:15:42 INFO C152 fit_prediction [c8254d28] LR output: fit_level=Strong Fit, fit_probability=0.9996, top_prob=0.9408, borderline_route=False
+2026-12-10 12:15:42 INFO C152 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C152 interview_simulation [c8254d28] simulated=True, questions=3, extra=False, scores=(ps=5, comm=4, td=5)
+2026-12-10 12:15:42 INFO C152 decision_model [c8254d28] FFN output: Hire=0.9997, Hold=0.0003, Reject=0.0000 (top=Hire)
+2026-12-10 12:15:42 INFO C152 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C152 reasoning [c8254d28] generated reasoning (793 chars)
+2026-12-10 12:15:42 INFO C152 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C152 judge [c8254d28] pass (retry_count=0)
+2026-12-10 12:15:42 INFO C152 decision [c8254d28] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:42 INFO C152 final_synthesizer [c8254d28] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:42 INFO C152 save_and_log saved hiring_results row (job_id=J008, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:42 INFO C153 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C153 planner [a13e470a] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:42 INFO C153 retrieval [a13e470a] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C005', 'C095', 'C025']
+2026-12-10 12:15:42 INFO C153 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C153 skill_analysis [a13e470a] matched=3/5, exp_gap=-1.0, proj_sim=0.375, depth=low
+2026-12-10 12:15:42 INFO C153 fit_prediction [a13e470a] LR output: fit_level=Borderline, fit_probability=0.1284, top_prob=0.5742, borderline_route=True
+2026-12-10 12:15:42 INFO C153 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C153 interview_simulation [a13e470a] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:15:42 INFO C153 decision_model [a13e470a] FFN output: Hire=0.0045, Hold=0.9855, Reject=0.0100 (top=Hold)
+2026-12-10 12:15:42 INFO C153 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C153 reasoning [a13e470a] generated reasoning (956 chars)
+2026-12-10 12:15:42 INFO C153 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C153 judge [a13e470a] pass (retry_count=0)
+2026-12-10 12:15:42 INFO C153 decision [a13e470a] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:42 INFO C153 final_synthesizer [a13e470a] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Borderline', decision='Hold', needs_human_review=False
+2026-12-10 12:15:42 INFO C153 save_and_log saved hiring_results row (job_id=J005, fit_level='Borderline', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:42 INFO C154 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:42 INFO C154 planner [b73e1f90] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:43 INFO C154 retrieval [b73e1f90] fetched sanitized candidate & role J005; retrieved 3 FAISS neighbors ['C105', 'C085', 'C095']
+2026-12-10 12:15:43 INFO C154 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C154 skill_analysis [b73e1f90] matched=3/5, exp_gap=-1.0, proj_sim=0.1897, depth=low
+2026-12-10 12:15:43 INFO C154 fit_prediction [b73e1f90] LR output: fit_level=Weak Fit, fit_probability=0.0321, top_prob=0.4285, borderline_route=True
+2026-12-10 12:15:43 INFO C154 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C154 interview_simulation [b73e1f90] simulated=True, questions=5, extra=True, scores=(ps=3, comm=4, td=2)
+2026-12-10 12:15:43 INFO C154 decision_model [b73e1f90] FFN output: Hire=0.0031, Hold=0.9865, Reject=0.0104 (top=Hold)
+2026-12-10 12:15:43 INFO C154 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C154 reasoning [b73e1f90] generated reasoning (954 chars)
+2026-12-10 12:15:43 INFO C154 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C154 judge [b73e1f90] pass (retry_count=0)
+2026-12-10 12:15:43 INFO C154 decision [b73e1f90] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:43 INFO C154 final_synthesizer [b73e1f90] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Weak Fit', decision='Hold', needs_human_review=False
+2026-12-10 12:15:43 INFO C154 save_and_log saved hiring_results row (job_id=J005, fit_level='Weak Fit', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:43 INFO C155 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C155 planner [5e5994fb] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:43 INFO C155 retrieval [5e5994fb] fetched sanitized candidate & role J006; retrieved 3 FAISS neighbors ['C016', 'C096', 'C076']
+2026-12-10 12:15:43 INFO C155 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C155 skill_analysis [5e5994fb] matched=5/5, exp_gap=2.0, proj_sim=1.0, depth=medium
+2026-12-10 12:15:43 INFO C155 fit_prediction [5e5994fb] LR output: fit_level=Strong Fit, fit_probability=0.9998, top_prob=0.9634, borderline_route=False
+2026-12-10 12:15:43 INFO C155 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C155 interview_simulation [5e5994fb] simulated=True, questions=3, extra=False, scores=(ps=4, comm=4, td=3)
+2026-12-10 12:15:43 INFO C155 decision_model [5e5994fb] FFN output: Hire=0.7210, Hold=0.2781, Reject=0.0009 (top=Hire)
+2026-12-10 12:15:43 INFO C155 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C155 reasoning [5e5994fb] generated reasoning (812 chars)
+2026-12-10 12:15:43 INFO C155 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C155 judge [5e5994fb] pass (retry_count=0)
+2026-12-10 12:15:43 INFO C155 decision [5e5994fb] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:43 INFO C155 final_synthesizer [5e5994fb] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:43 INFO C155 save_and_log saved hiring_results row (job_id=J006, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:43 INFO C156 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:43 INFO C156 planner [1f63a826] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:44 INFO C156 retrieval [1f63a826] fetched sanitized candidate & role J007; retrieved 3 FAISS neighbors ['C106', 'C026', 'C016']
+2026-12-10 12:15:44 INFO C156 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C156 skill_analysis [1f63a826] matched=0/5, exp_gap=-1.0, proj_sim=0.0731, depth=low
+2026-12-10 12:15:44 INFO C156 fit_prediction [1f63a826] LR output: fit_level=Mismatch, fit_probability=0.0000, top_prob=0.9838, borderline_route=False
+2026-12-10 12:15:44 INFO C156 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C156 interview_simulation [1f63a826] simulated=True, questions=3, extra=False, scores=(ps=1, comm=2, td=1)
+2026-12-10 12:15:44 INFO C156 decision_model [1f63a826] FFN output: Hire=0.0000, Hold=0.0011, Reject=0.9989 (top=Reject)
+2026-12-10 12:15:44 INFO C156 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C156 reasoning [1f63a826] generated reasoning (1050 chars)
+2026-12-10 12:15:44 INFO C156 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C156 judge [1f63a826] pass (retry_count=0)
+2026-12-10 12:15:44 INFO C156 decision [1f63a826] decision=Reject (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:44 INFO C156 final_synthesizer [1f63a826] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Reject — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Mismatch', decision='Reject', needs_human_review=False
+2026-12-10 12:15:44 INFO C156 save_and_log saved hiring_results row (job_id=J007, fit_level='Mismatch', decision='Reject', needs_human_review=0)
+2026-12-10 12:15:44 INFO C157 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C157 planner [d823db14] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:44 INFO C157 retrieval [d823db14] fetched sanitized candidate & role J004; retrieved 3 FAISS neighbors ['C074', 'C014', 'C094']
+2026-12-10 12:15:44 INFO C157 skill_analysis OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C157 skill_analysis [d823db14] matched=5/5, exp_gap=0.0, proj_sim=1.0, depth=medium
+2026-12-10 12:15:44 INFO C157 fit_prediction [d823db14] LR output: fit_level=Strong Fit, fit_probability=0.9991, top_prob=0.9055, borderline_route=False
+2026-12-10 12:15:44 INFO C157 interview_simulation OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C157 interview_simulation [d823db14] simulated=True, questions=3, extra=False, scores=(ps=4, comm=4, td=3)
+2026-12-10 12:15:44 INFO C157 decision_model [d823db14] FFN output: Hire=0.7203, Hold=0.2788, Reject=0.0009 (top=Hire)
+2026-12-10 12:15:44 INFO C157 reasoning OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C157 reasoning [d823db14] generated reasoning (819 chars)
+2026-12-10 12:15:44 INFO C157 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C157 judge [d823db14] pass (retry_count=0)
+2026-12-10 12:15:44 INFO C157 decision [d823db14] decision=Hire (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:44 INFO C157 final_synthesizer [d823db14] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hire — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='Strong Fit', decision='Hire', needs_human_review=False
+2026-12-10 12:15:44 INFO C157 save_and_log saved hiring_results row (job_id=J004, fit_level='Strong Fit', decision='Hire', needs_human_review=0)
+2026-12-10 12:15:44 INFO C158 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:44 INFO C158 planner [7c4b43b1] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:44 WARN C158 retrieval [7c4b43b1] missing mandatory fields ['experience_years']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:15:44 INFO C158 reasoning [7c4b43b1] missing-info reasoning generated (missing=['experience_years'])
+2026-12-10 12:15:45 INFO C158 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:45 INFO C158 judge [7c4b43b1] pass (retry_count=0)
+2026-12-10 12:15:45 INFO C158 decision [7c4b43b1] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:45 INFO C158 final_synthesizer [7c4b43b1] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:15:45 INFO C158 save_and_log saved hiring_results row (job_id=J001, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:45 INFO C159 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:45 INFO C159 planner [a3fadfba] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:45 WARN C159 retrieval [a3fadfba] missing mandatory fields ['skills']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:15:45 INFO C159 reasoning [a3fadfba] missing-info reasoning generated (missing=['skills'])
+2026-12-10 12:15:45 INFO C159 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:45 INFO C159 judge [a3fadfba] pass (retry_count=0)
+2026-12-10 12:15:45 INFO C159 decision [a3fadfba] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:45 INFO C159 final_synthesizer [a3fadfba] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:15:45 INFO C159 save_and_log saved hiring_results row (job_id=J002, fit_level='', decision='Hold', needs_human_review=0)
+2026-12-10 12:15:45 INFO C160 planner OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:45 INFO C160 planner [1879cfd9] plan created (11 steps): retrieval -> skill_analysis -> fit_prediction -> interview_simulation -> decision_model -> stability_auditor -> reasoning -> judge -> replanner -> decision -> final_synthesizer
+2026-12-10 12:15:45 WARN C160 retrieval [1879cfd9] missing mandatory fields ['resume_text']; skipping scoring and interview, fit_level left empty
+2026-12-10 12:15:45 INFO C160 reasoning [1879cfd9] missing-info reasoning generated (missing=['resume_text'])
+2026-12-10 12:15:45 INFO C160 judge OPENROUTER_API_KEY not configured; using deterministic fallback (NOT live LLM).
+2026-12-10 12:15:45 INFO C160 judge [1879cfd9] pass (retry_count=0)
+2026-12-10 12:15:45 INFO C160 decision [1879cfd9] decision=Hold (code-check passed attempt 1, needs_human_review=False)
+2026-12-10 12:15:45 INFO C160 final_synthesizer [1879cfd9] finalized report: status='SYNTHETIC ADVISORY RECOMMENDATION (JUDGE PASSED): Hold — NOT AN AUTHORIZED EMPLOYMENT DECISION', fit_level='', decision='Hold', needs_human_review=False
+2026-12-10 12:15:45 INFO C160 save_and_log saved hiring_results row (job_id=J003, fit_level='', decision='Hold', needs_human_review=0)
